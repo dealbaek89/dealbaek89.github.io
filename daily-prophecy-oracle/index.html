@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Cosmic Prophecy — K-Fortune Oracle | Free Daily Fortune Generator</title>
+<meta name="description" content="Type your name, birthday and today's mood, and get a pop, witty daily cosmic prophecy card: your prediction of the day, lucky number, lucky colour, power hour, today's move, compatibility and a K-fortune whisper. Free, no sign-up, copy and share your card.">
+<meta name="keywords" content="daily prophecy, daily fortune, fortune generator, K-fortune, Korean fortune telling, cosmic oracle, zodiac fortune today, lucky number, lucky color, horoscope today, saju, birth fortune, prophecy card">
+<meta name="theme-color" content="#07041a">
+<link rel="canonical" href="https://dealbaek89.github.io/daily-prophecy-oracle/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daily Cosmic Prophecy">
+<meta property="og:title" content="Daily Cosmic Prophecy — K-Fortune Oracle">
+<meta property="og:description" content="Name, birthday, mood. Get today's pop prophecy card: lucky number, colour, power hour, today's move and compatibility. Copy and share.">
+<meta property="og:url" content="https://dealbaek89.github.io/daily-prophecy-oracle/">
+<meta property="og:image" content="https://dealbaek89.github.io/assets/og-prophecy.png">
+<meta property="og:image:alt" content="Daily Cosmic Prophecy — K-Fortune Oracle">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daily Cosmic Prophecy — K-Fortune Oracle">
+<meta name="twitter:description" content="Your daily pop prophecy card: lucky number, lucky colour, power hour, today's move and a K-fortune whisper.">
+<meta name="twitter:image" content="https://dealbaek89.github.io/assets/og-prophecy.png">
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700;1,9..144,900&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6324500821646919" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Daily Cosmic Prophecy — K-Fortune Oracle",
+  "url": "https://dealbaek89.github.io/daily-prophecy-oracle/",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "description": "A free daily prophecy and K-fortune card generator. Enter your name, birthday, mood and today's question to get a witty daily prophecy, lucky number, lucky colour, power hour, action guidance and compatibility. Copy or share your result card.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "inLanguage": "en",
+  "publisher": { "@type": "Organization", "name": "Dealbaek Lab", "url": "https://dealbaek89.github.io/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How does the Daily Cosmic Prophecy oracle work?", "acceptedAnswer": {"@type": "Answer", "text": "It combines your name, birthday, mood and today's date into a deterministic seed, then draws from curated pools of prophecies, actions, lucky items and K-fortune lines. The same inputs on the same day always give the same card, and tomorrow gives you a fresh one. Everything is calculated in your browser; nothing is uploaded or stored."}},
+    {"@type": "Question", "name": "What is K-fortune in this oracle?", "acceptedAnswer": {"@type": "Answer", "text": "K-fortune is a playful take on Korean daily fortune (오늘의 운세). The oracle maps your birth year to its Korean heavenly stem and zodiac animal (for example a Metal Horse) using the solar year that begins at Ipchun in early February, adds your Western sun sign, and gives you a daily '기운' whisper in Korean with an English translation."}},
+    {"@type": "Question", "name": "Will my prophecy be the same if I come back later today?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each card is tied to your local calendar date, so refreshing the page or reopening the shared link gives the same prophecy for that day. Change your question or mood and you will get a different reading; come back tomorrow for a new card."}},
+    {"@type": "Question", "name": "Can I share or copy my prophecy card?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Press Copy prophecy to copy the full card as formatted text, or press Share to use your phone's share sheet. The share link contains your name, birthday, question and mood so whoever opens it sees the same card. Nothing is posted publicly unless you share it yourself."}},
+    {"@type": "Question", "name": "Is this a real prediction or fortune-telling service?", "acceptedAnswer": {"@type": "Answer", "text": "No. Daily Cosmic Prophecy is an entertainment and reflection toy inspired by Korean fortune-telling traditions. It does not predict events and is not medical, legal, financial or psychological advice. Enjoy it as a daily nudge, not a life plan."}},
+    {"@type": "Question", "name": "Do I need to sign up or pay?", "acceptedAnswer": {"@type": "Answer", "text": "No. The oracle is completely free, needs no account, and stores nothing about you. The page is a static site funded by advertising."}}
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#07041a;--ink-2:#0c0726;--surface:#140d36;--surface-2:#1b1248;
+    --line:rgba(247,241,255,.16);--line-soft:rgba(247,241,255,.09);
+    --cream:#f7f1ff;--muted:#a79ac9;--pink:#ff4fd8;--cyan:#59f2ff;--gold:#ffd166;--violet:#8b6bff;--mint:#5bffb0;--rose:#ff8ab5;
+    --display:"Fraunces",Georgia,"Times New Roman",serif;
+    --ui:"Space Grotesk","Helvetica Neue",system-ui,-apple-system,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ink);color:var(--cream);font-family:var(--ui);font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;font-synthesis:none;overflow-x:hidden;
+    background-image:
+      radial-gradient(60rem 42rem at 10% -8%,rgba(255,79,216,.20),transparent 60%),
+      radial-gradient(52rem 38rem at 94% 2%,rgba(89,242,255,.15),transparent 62%),
+      radial-gradient(46rem 44rem at 50% 112%,rgba(139,107,255,.20),transparent 60%);
+    background-attachment:fixed;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.55;
+    background-image:
+      radial-gradient(1.4px 1.4px at 12% 22%,#fff 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 31% 68%,#fff 50%,transparent 51%),
+      radial-gradient(1.6px 1.6px at 52% 14%,#ffd9fa 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 68% 48%,#fff 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 84% 26%,#c9fbff 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 76% 78%,#fff 50%,transparent 51%),
+      radial-gradient(1.4px 1.4px at 24% 88%,#fff 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 44% 42%,#fff 50%,transparent 51%),
+      radial-gradient(1.3px 1.3px at 92% 64%,#fff 50%,transparent 51%),
+      radial-gradient(1.1px 1.1px at 6% 56%,#fff 50%,transparent 51%);
+    background-size:280px 280px;animation:twinkle 7s ease-in-out infinite alternate;
+  }
+  @keyframes twinkle{from{opacity:.35}to{opacity:.7}}
+  @media(prefers-reduced-motion:reduce){body::before{animation:none}}
+  a{color:var(--cream);text-decoration-color:rgba(247,241,255,.32);text-underline-offset:3px}
+  a:hover{text-decoration-color:var(--pink)}
+  .wrap{width:min(1120px,100% - 2.4rem);margin-inline:auto;position:relative;z-index:2}
+
+  /* ---------- top bar ---------- */
+  .topbar{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(7,4,26,.72);border-bottom:1px solid var(--line-soft)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:1rem}
+  .brand{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:.6rem}
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--pink);box-shadow:0 0 14px var(--pink)}
+  .topnav{display:flex;gap:1.35rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.13em;text-transform:uppercase}
+  .topnav a{color:var(--muted);text-decoration:none}
+  .topnav a:hover{color:var(--cyan)}
+  @media(max-width:680px){.topnav{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(2.8rem,8vw,5.8rem) 0 1.8rem;text-align:center}
+  .hero .kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);margin:0 auto 1.4rem;display:inline-flex;align-items:center;gap:.7rem}
+  .hero .kicker::before,.hero .kicker::after{content:"";width:34px;height:1px;background:var(--cyan)}
+  h1{
+    font-family:var(--display);font-weight:900;font-size:clamp(2.7rem,9.3vw,7rem);line-height:.95;letter-spacing:-.04em;
+    margin:0 auto 1.3rem;text-wrap:balance;max-width:16ch;
+  }
+  h1 em{font-style:italic;font-weight:700;background:linear-gradient(100deg,var(--pink),var(--violet) 45%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+  .lede{max-width:58ch;margin:0 auto;color:#d9d0ef;font-size:clamp(1rem,1.6vw,1.18rem)}
+  .lede b{color:var(--cream);font-weight:500}
+  .hero-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.5rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:1.6rem}
+  .hero-meta span{display:flex;align-items:center;gap:.45rem}
+  .hero-meta span::before{content:"✦";color:var(--gold);font-size:.7rem}
+
+  /* ---------- ads ---------- */
+  .ad-slot{margin:2.2rem 0;border:1px dashed var(--line);padding:.5rem;position:relative;background:rgba(247,241,255,.025)}
+  .ad-label{position:absolute;top:-.62rem;left:.9rem;background:var(--ink);padding:0 .5rem;font-family:var(--mono);font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);z-index:2}
+  .ad-ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--mono);font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:#4a4070;pointer-events:none}
+  .ad-slot ins{display:block;min-height:120px;max-height:200px;overflow:hidden;position:relative;z-index:1;border:0}
+
+  /* ---------- form panel ---------- */
+  .ask{margin:2.4rem 0 1rem;scroll-margin-top:70px}
+  .panel{
+    background:linear-gradient(180deg,rgba(27,18,72,.92),rgba(20,13,54,.92));
+    border:1px solid var(--line);border-radius:20px;padding:clamp(1.4rem,3vw,2.5rem);
+    box-shadow:0 40px 90px -50px rgba(255,79,216,.45), inset 0 1px 0 rgba(255,255,255,.08);
+    position:relative;overflow:hidden;
+  }
+  .panel::before{content:"";position:absolute;inset:-1px;border-radius:20px;padding:1px;background:linear-gradient(120deg,rgba(255,79,216,.5),rgba(89,242,255,.35),rgba(139,107,255,.4));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.5}
+  .panel-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.3rem}
+  .panel-head h2{font-family:var(--display);font-weight:900;font-size:clamp(1.5rem,3.2vw,2.1rem);letter-spacing:-.02em;margin:0;line-height:1.1}
+  .panel-head p{margin:0;font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .fields{display:grid;grid-template-columns:1.1fr .9fr;gap:1rem}
+  @media(max-width:720px){.fields{grid-template-columns:1fr}}
+  .field{display:flex;flex-direction:column;gap:.45rem}
+  .field.full{grid-column:1 / -1}
+  .field label{font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .field input{font-family:var(--ui);font-size:1rem;color:var(--cream);background:#0d0828;border:1px solid var(--line);border-radius:10px;padding:.78rem .9rem;width:100%;appearance:none;-webkit-appearance:none}
+  .field input::placeholder{color:#6c6194}
+  .field input:focus{outline:2px solid var(--pink);outline-offset:1px;border-color:var(--pink)}
+  input[type=date]{color-scheme:dark}
+  .mood-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.2rem}
+  .mood{font-family:var(--ui);font-weight:700;font-size:.8rem;color:var(--muted);background:rgba(13,8,40,.55);border:1px solid var(--line);border-radius:999px;padding:.42rem .85rem;cursor:pointer;transition:all .15s}
+  .mood:hover{color:var(--cream);border-color:rgba(247,241,255,.35)}
+  .mood.active{background:linear-gradient(100deg,var(--pink),var(--violet));color:#fff;border-color:transparent;box-shadow:0 8px 24px -12px var(--pink)}
+  .ask-row{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;margin-top:1.5rem}
+  .btn{font-family:var(--ui);font-weight:700;font-size:.98rem;letter-spacing:.01em;background:linear-gradient(100deg,var(--pink),var(--violet) 55%,var(--cyan));color:#0b0524;border:none;border-radius:999px;padding:1rem 1.9rem;cursor:pointer;transition:transform .12s ease,box-shadow .18s ease;box-shadow:0 14px 34px -16px var(--pink)}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:active{transform:translateY(0)}
+  .btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line);box-shadow:none;font-weight:500}
+  .btn.small{padding:.72rem 1.15rem;font-size:.86rem}
+  .hint{font-size:.8rem;color:var(--muted);margin:0}
+  .err{color:var(--rose);font-size:.88rem;margin:.8rem 0 0;min-height:1.2em}
+
+  /* ---------- result card ---------- */
+  .result{margin-top:2.4rem;scroll-margin-top:70px}
+  .result[hidden]{display:none}
+  .reveal{opacity:0;transform:translateY(16px);animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}html{scroll-behavior:auto}}
+
+  .prophecy{
+    position:relative;border-radius:22px;overflow:hidden;padding:clamp(1.4rem,3.4vw,3rem);
+    background:
+      radial-gradient(40rem 24rem at 88% -10%,rgba(255,79,216,.30),transparent 62%),
+      radial-gradient(36rem 26rem at 0% 110%,rgba(89,242,255,.20),transparent 60%),
+      linear-gradient(158deg,#1d1250 0%,#120a30 52%,#1a0d33 100%);
+    border:1px solid rgba(255,255,255,.18);
+    box-shadow:0 50px 110px -55px rgba(255,79,216,.55), inset 0 1px 0 rgba(255,255,255,.10);
+  }
+  .prophecy::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:
+      radial-gradient(1.3px 1.3px at 8% 18%,#fff 50%,transparent 51%),
+      radial-gradient(1px 1px at 22% 72%,#fff 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 64% 12%,#ffd9fa 50%,transparent 51%),
+      radial-gradient(1px 1px at 82% 54%,#fff 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 38% 38%,#c9fbff 50%,transparent 51%),
+      radial-gradient(1px 1px at 92% 86%,#fff 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 12% 92%,#fff 50%,transparent 51%);
+    background-size:240px 240px;
+  }
+  .prophecy > *{position:relative;z-index:1}
+  .card-top{display:flex;justify-content:space-between;gap:.8rem 1.4rem;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line-soft);padding-bottom:1rem;margin-bottom:1.5rem}
+  .card-brand{font-family:var(--mono);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--cyan)}
+  .card-date{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .card-who{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem .9rem;margin-bottom:.7rem}
+  .card-who .nm{font-family:var(--display);font-weight:700;font-style:italic;font-size:clamp(1.3rem,3vw,1.9rem);letter-spacing:-.01em;color:var(--cream)}
+  .card-who .id{font-family:var(--mono);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+  .card-who .id b{color:var(--gold);font-weight:500}
+  .q-echo{font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(1rem,2.1vw,1.2rem);color:#e4dcff;margin:0 0 1.4rem;padding-left:1rem;border-left:2px solid var(--pink);max-width:60ch}
+  .q-echo span{display:block;font-family:var(--mono);font-style:normal;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}
+  .headline{font-family:var(--display);font-weight:900;font-size:clamp(2rem,5.8vw,4.3rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 1.2rem;text-wrap:balance;
+    background:linear-gradient(100deg,#fff 10%,#ffd7fb 45%,#a9f6ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
+  .body{font-size:clamp(1rem,1.7vw,1.16rem);color:#e2daf5;max-width:64ch;margin:0 0 1.8rem}
+  .body b{color:#fff;font-weight:500}
+
+  .energy{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem;margin:0 0 1.8rem}
+  @media(max-width:680px){.energy{grid-template-columns:1fr 1fr}}
+  .energy .en{border:1px solid var(--line-soft);background:rgba(9,5,28,.5);border-radius:10px;padding:.7rem .75rem}
+  .energy .en span{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
+  .energy .en b{color:var(--cream);font-weight:500;letter-spacing:0}
+  .energy .en .track{height:6px;background:rgba(247,241,255,.10);border-radius:99px;overflow:hidden}
+  .energy .en .fill{height:100%;border-radius:99px;width:0;transition:width .9s cubic-bezier(.2,.7,.2,1);background:linear-gradient(90deg,var(--pink),var(--cyan))}
+
+  .lucky-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-bottom:1.6rem}
+  @media(max-width:760px){.lucky-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.lucky-grid{grid-template-columns:1fr}}
+  .lucky{border:1px solid var(--line-soft);background:rgba(9,5,28,.48);border-radius:12px;padding:.85rem .9rem}
+  .lucky span{display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.35rem}
+  .lucky strong{font-family:var(--display);font-weight:700;font-size:1.12rem;line-height:1.25;display:flex;align-items:center;gap:.5rem}
+  .swatch{width:18px;height:18px;border-radius:50%;border:1px solid rgba(255,255,255,.35);flex:none;box-shadow:0 0 14px -2px currentColor}
+  .lucky .num{font-family:var(--display);font-size:1.6rem;letter-spacing:.01em}
+
+  .move{border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;background:linear-gradient(100deg,rgba(255,209,102,.11),rgba(9,5,28,.4) 55%);margin-bottom:1.4rem}
+  .move span{display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.35rem}
+  .move p{margin:0;font-family:var(--display);font-weight:700;font-size:clamp(1.1rem,2.2vw,1.35rem);line-height:1.35;color:var(--cream)}
+  .whisper{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline;border-top:1px solid var(--line-soft);padding-top:1.1rem}
+  .whisper .kr{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:700;font-size:1.1rem;color:var(--cyan)}
+  .whisper .en{font-size:.88rem;color:#c6bce0}
+
+  .card-actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1.2rem}
+  .toast{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mint);min-height:1.2em}
+  .again{margin-top:1.1rem}
+
+  /* ---------- editorial ---------- */
+  .read{padding:3.8rem 0 .4rem}
+  .read h2{font-family:var(--display);font-weight:900;font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:-.03em;line-height:1.06;margin:0 0 1.2rem}
+  .prose{max-width:68ch}
+  .prose h3{font-family:var(--display);font-weight:700;font-size:1.34rem;margin:2.1rem 0 .55rem;letter-spacing:-.01em}
+  .prose p{margin:0 0 .95rem;color:#d3cae6}
+  .prose strong{color:var(--cream);font-weight:500}
+  .prose ul{margin:0 0 1.1rem;padding-left:1.15rem;color:#d3cae6}
+  .prose li{margin-bottom:.42rem}
+  .prose .note{border-left:2px solid var(--cyan);padding-left:1rem;color:#c0b6dc;font-size:.92rem}
+  .glance{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:1.2rem 0 1.6rem}
+  @media(max-width:720px){.glance{grid-template-columns:1fr}}
+  .glance .g{border:1px solid var(--line-soft);background:rgba(20,13,54,.6);border-radius:12px;padding:.95rem 1rem}
+  .glance .g span{font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);display:block;margin-bottom:.35rem}
+  .glance .g strong{font-family:var(--display);font-weight:700;font-size:1.08rem;display:block;margin-bottom:.25rem}
+  .glance .g p{margin:0;font-size:.83rem;color:#b9afd2}
+
+  details{border-top:1px solid var(--line);padding:1rem 0}
+  details:last-of-type{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:1.06rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;line-height:1.45}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--pink);font-family:var(--mono);font-size:1.1rem;flex:none}
+  details[open] summary::after{content:"–"}
+  details p{margin:.75rem 0 0;color:#cfc5e4;font-size:.94rem;max-width:70ch}
+
+  footer{margin-top:3.6rem;border-top:1px solid var(--line);padding:2.2rem 0 4rem}
+  .foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:flex-start}
+  .foot p{margin:0;font-size:.82rem;color:var(--muted);max-width:54ch}
+  .foot nav{display:flex;gap:1.2rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;flex-wrap:wrap}
+  .foot nav a{color:var(--muted);text-decoration:none}
+  .foot nav a:hover{color:var(--cyan)}
+  .disclaimer{margin-top:1.3rem;font-size:.75rem;color:#7f75a3;max-width:76ch;line-height:1.65}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot"></span> Dealbaek Lab</a>
+    <nav class="topnav">
+      <a href="#ask">Get a prophecy</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="kicker">Daily Cosmic Prophecy · K-Fortune Oracle</p>
+    <h1>WHAT DOES <em>TODAY</em> WANT FROM YOU?</h1>
+    <p class="lede">Give the cosmos your <b>name</b>, <b>birthday</b>, and the <b>mood</b> you are in. It hands back a pop prophecy card — headline, lucky number, lucky colour, power hour, today's move, compatibility, and a <b>K-fortune whisper</b> straight from the Korean stars. New card every day. Zero sign-up.</p>
+    <div class="hero-meta">
+      <span>Personalised by name + birthday</span>
+      <span>Fresh every day</span>
+      <span>Copy &amp; share your card</span>
+      <span>Nothing stored</span>
+    </div>
+  </section>
+
+  <!-- Ad slot: top of page -->
+  <div class="ad-slot" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <span class="ad-ph" aria-hidden="true">ad space</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6324500821646919" data-ad-format="auto" data-full-width-responsive="true" data-ad-slot="8092302807"></ins>
+  </div>
+
+  <section class="ask" id="ask">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Ask the oracle</h2>
+        <p>Step 1 · who's asking?</p>
+      </div>
+      <form id="oracle-form" novalidate>
+        <div class="fields">
+          <div class="field">
+            <label for="p-name">Your name (or a cosmic alias)</label>
+            <input id="p-name" name="name" type="text" maxlength="40" autocomplete="given-name" placeholder="e.g. Jisoo" required>
+          </div>
+          <div class="field">
+            <label for="p-dob">Birthday</label>
+            <input id="p-dob" name="dob" type="date" min="1900-01-01" max="2100-12-31" required>
+          </div>
+          <div class="field full">
+            <label for="p-question">Today's question <span style="text-transform:none;letter-spacing:0;color:#6c6194">— optional, max 90 characters</span></label>
+            <input id="p-question" name="question" type="text" maxlength="90" placeholder="e.g. Should I text them first?">
+          </div>
+          <div class="field full">
+            <label>Today's mood</label>
+            <div class="mood-row" id="mood-row" role="group" aria-label="Today's mood">
+              <button type="button" class="mood active" data-mood="Lucky">Lucky</button>
+              <button type="button" class="mood" data-mood="Bold">Bold</button>
+              <button type="button" class="mood" data-mood="Soft">Soft</button>
+              <button type="button" class="mood" data-mood="Chaotic">Chaotic</button>
+              <button type="button" class="mood" data-mood="Tired">Tired</button>
+              <button type="button" class="mood" data-mood="Flirty">Flirty</button>
+              <button type="button" class="mood" data-mood="Focused">Focused</button>
+              <button type="button" class="mood" data-mood="Mysterious">Mysterious</button>
+            </div>
+          </div>
+        </div>
+        <div class="ask-row">
+          <button class="btn" type="submit">Reveal today's prophecy →</button>
+          <button class="btn ghost" type="button" id="example">Try an example</button>
+          <p class="hint">Your inputs stay in this browser tab. Nothing is sent to a server.</p>
+        </div>
+        <p class="err" id="err" role="alert"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="result" id="result" hidden aria-live="polite"></section>
+
+  <section class="read" id="how">
+    <div class="prose">
+      <h2>How the oracle decides</h2>
+      <p>This is not a random quote generator that spins until something sounds nice. Your name, birthday, mood, question and <strong>today's date</strong> are hashed into a seed, and that seed picks your prophecy, your lucky items and your Korean fortune line. Same inputs on the same day give exactly the same card — come back tomorrow and it changes.</p>
+
+      <div class="glance">
+        <div class="g"><span>01 · Identity</span><strong>Sun sign + K-stem</strong><p>Your birthday gives your Western sun sign and your Korean heavenly stem and zodiac animal (for example, a Metal Horse).</p></div>
+        <div class="g"><span>02 · Today</span><strong>Daily seed</strong><p>Your date in your own timezone is mixed in, so every card is a new "daily" reading rather than a fixed profile.</p></div>
+        <div class="g"><span>03 · The draw</span><strong>Prophecy card</strong><p>The seed picks one headline, one body, one action, lucky number, colour, hour and compatibility from curated pools.</p></div>
+      </div>
+
+      <h3>The K-fortune layer</h3>
+      <p>Korean daily fortune (<em>오늘의 운세</em>) traditionally leans on the <strong>saJu</strong> (four pillars) idea that a birth year carries a heavenly stem and an earthly branch. We use the solar year that starts at <strong>Ipchun</strong> (around 4 February), so a birthday in January belongs to the previous year's stem and animal — the same rule Korean readings use. On top of that we add your Western sun sign for the global audience, then finish with a one-line <em>기운</em> whisper in Korean and English.</p>
+
+      <h3>What the card tells you</h3>
+      <ul>
+        <li><strong>Headline &amp; body</strong> — the theme of your day, written in a pop voice that does not take itself too seriously.</li>
+        <li><strong>Energy bars</strong> — Luck, Love, Money, Nerve and Chaos, all generated from the same daily seed. Chaos is rarely low.</li>
+        <li><strong>Lucky kit</strong> — a number (1–99), a colour with its hex code, a power hour, a direction and your cosmic teammate vs. today's static.</li>
+        <li><strong>Today's move</strong> — one small, concrete action you can actually do before the day ends.</li>
+        <li><strong>K-fortune whisper</strong> — the Korean fortune line with an English translation.</li>
+      </ul>
+
+      <p class="note">The truth: this is a very charming toy built on tradition-shaped storytelling. Use it for a smile, a small nudge, or an icebreaker. Do not use it for medical, legal, financial or relationship decisions that actually matter.</p>
+
+      <h3>Share your card</h3>
+      <p>Press <strong>Copy prophecy</strong> to copy the formatted card as text, or <strong>Share</strong> to open your phone's share sheet. The share link carries your name, birthday, question and mood so the person who opens it sees the exact same prophecy for that day — and nothing is posted anywhere until you choose to share it.</p>
+    </div>
+  </section>
+
+  <section class="read" id="faq">
+    <h2>Questions the universe keeps getting</h2>
+    <details><summary>How does the Daily Cosmic Prophecy oracle work?</summary><p>It combines your name, birthday, mood and today's date into a deterministic seed, then draws from curated pools of prophecies, actions, lucky items and K-fortune lines. The same inputs on the same day always give the same card, and tomorrow gives you a fresh one. Everything is calculated in your browser; nothing is uploaded or stored.</p></details>
+    <details><summary>What is K-fortune in this oracle?</summary><p>K-fortune is a playful take on Korean daily fortune (오늘의 운세). The oracle maps your birth year to its Korean heavenly stem and zodiac animal (for example a Metal Horse) using the solar year that begins at Ipchun in early February, adds your Western sun sign, and gives you a daily '기운' whisper in Korean with an English translation.</p></details>
+    <details><summary>Will my prophecy be the same if I come back later today?</summary><p>Yes. Each card is tied to your local calendar date, so refreshing the page or reopening the shared link gives the same prophecy for that day. Change your question or mood and you will get a different reading; come back tomorrow for a new card.</p></details>
+    <details><summary>Can I share or copy my prophecy card?</summary><p>Yes. Press Copy prophecy to copy the full card as formatted text, or press Share to use your phone's share sheet. The share link contains your name, birthday, question and mood so whoever opens it sees the same card. Nothing is posted publicly unless you share it yourself.</p></details>
+    <details><summary>Is this a real prediction or fortune-telling service?</summary><p>No. Daily Cosmic Prophecy is an entertainment and reflection toy inspired by Korean fortune-telling traditions. It does not predict events and is not medical, legal, financial or psychological advice. Enjoy it as a daily nudge, not a life plan.</p></details>
+    <details><summary>Do I need to sign up or pay?</summary><p>No. The oracle is completely free, needs no account, and stores nothing about you. The page is a static site funded by advertising.</p></details>
+  </section>
+
+  <!-- Ad slot: bottom of article -->
+  <div class="ad-slot" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <span class="ad-ph" aria-hidden="true">ad space</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6324500821646919" data-ad-format="auto" data-full-width-responsive="true" data-ad-slot="8092302807"></ins>
+  </div>
+
+  <footer>
+    <div class="foot">
+      <p><strong>Daily Cosmic Prophecy</strong> — a free K-fortune inspired daily prophecy generator from Dealbaek Lab. Static page, calculated in your browser, nothing stored.</p>
+      <nav>
+        <a href="/">Hub</a>
+        <a href="/korean-saju-oracle/">Saju Oracle</a>
+        <a href="#ask">Get a prophecy</a>
+        <a href="#how">How it works</a>
+      </nav>
+    </div>
+    <p class="disclaimer">Daily Cosmic Prophecy is provided for entertainment and reflection only. It is not a prediction of future events and is not medical, legal, financial or psychological advice. Traditional fortune-telling concepts are used playfully here; different traditions read the same birthday in different ways.</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  var MOODS = ['Lucky', 'Bold', 'Soft', 'Chaotic', 'Tired', 'Flirty', 'Focused', 'Mysterious'];
+  var MOOD_LINES = {
+    Lucky: 'Mood: LUCKY — the cosmos is in a giving mood. Ask generously.',
+    Bold: 'Mood: BOLD — the universe respects a decisive person.',
+    Soft: 'Mood: SOFT — lead with gentleness today; it is a strategy, not a weakness.',
+    Chaotic: 'Mood: CHAOTIC — you are unpredictable, and today that is a feature.',
+    Tired: 'Mood: TIRED — low battery mode is a valid operating system.',
+    Flirty: 'Mood: FLIRTY — charm is your lucky currency today.',
+    Focused: 'Mood: FOCUSED — one thing, done properly, beats five things half-alive.',
+    Mysterious: 'Mood: MYSTERIOUS — say less; let the silence do the marketing.'
+  };
+
+  var HEADLINES = [
+    'THE UNIVERSE JUST LEFT YOU ON READ — AND IT MEANS IT KINDLY.',
+    'YOUR MAIN CHARACTER ERA STARTS IN ABOUT TWENTY MINUTES.',
+    'SOMETHING SMALL IS ABOUT TO GO ABSURDLY RIGHT.',
+    'YOU ARE ONE “YES” AWAY FROM A MUCH BETTER STORY.',
+    'THE VIBES ARE SHIFTING IN YOUR FAVOUR. ACT NORMAL.',
+    'PUT THE PHONE DOWN, THEN PICK IT UP WITH PURPOSE.',
+    'A PLOT TWIST IS ARRIVING. IT BROUGHT SNACKS.',
+    'TODAY REWARDS THE FIRST MOVE, NOT THE PERFECT ONE.',
+    'THE COSMOS IS ROOTING FOR YOU, LOUDLY AND WITHOUT SHAME.',
+    'SOMETHING YOU ALMOST SAID IS THE EXACT RIGHT THING.',
+    'YOUR LUCK IS AWAKE. PLEASE FEED IT.',
+    'BEAUTIFUL THINGS ARE SCHEDULED FOR SOMEONE WHO DID NOT RSVP — YOU.',
+    'THE ENERGY TODAY IS “ACCIDENTALLY ICONIC”.',
+    'A SMALL BOLD MOVE WILL OUT-PERFORM A BIG CAREFUL PLAN.',
+    'GOOD NEWS IS EN ROUTE. IT TOOK THE SCENIC ROUTE.',
+    'YOUR INTUITION CALLED. IT HAS A ONE-LINE TEXT FOR YOU.',
+    'TODAY IS NOT FOR HIDING YOUR LIGHT. IT IS FOR TURNING IT UP.',
+    'A DOOR OPENS IF YOU KNOCK LIKE YOU BELONG THERE.',
+    'THE PLOT THICKENS — IN YOUR FAVOUR, FOR ONCE.',
+    'YOU WILL FIND EXACTLY WHAT YOU WERE NOT LOOKING FOR.',
+    'THE STARS HAVE DECIDED YOU ARE DUE FOR A LITTLE MAIN-CHARACTER MOMENT.',
+    'SLOW DOWN. THE GOOD THING IS ALREADY TAKING THE STAIRS TO YOU.',
+    'SOMETHING ORDINARY TODAY WILL FEEL SUSPICIOUSLY LIKE A SIGN.',
+    'YOUR ENERGY IS CONTAGIOUS. WASH YOUR HANDS, THEN SHARE IT.',
+    'THE COSMOS READ YOUR MESSAGE. IT IS TYPING BACK.',
+    'SMALL LUCK IS COLLECTING AROUND YOU LIKE COINS IN A CUSHION.'
+  ];
+
+  var BODIES = [
+    '{name}, your {animal} chart is loud today — not in a chaotic way, in a “pick up the phone and say the thing” way. Do it before lunch.',
+    'The stars ran the numbers on your {sign} sun and your {animal} year, and the result is annoyingly simple: the next small step you are avoiding is the one that unlocks the rest of the week.',
+    'You have been carrying a question around like a heavy tote bag. Set it down, {name}. Today the answer looks suspiciously like a second opinion you have not asked for yet.',
+    'Nothing in the sky is ruining anything today. Suspicious, so enjoy it: {name}, your {animal} energy is pulling in conversations that feel like plot development.',
+    'Your {sign} sun wants drama; your {animal} year wants progress. Today they compromise: one bold message, one ten-minute walk, one small thing finished.',
+    'There is a version of today where you wait for a sign. There is another where you are the sign. As a {sign} with {animal} energy, you were never good at waiting anyway.',
+    'The universe noticed you doing the unglamorous thing consistently. It is not going to say “well done” directly — it will just send a suspiciously convenient coincidence.',
+    '{name}, you are about to remember something you thought you would never figure out. Write it down before your brain gets shy.',
+    'Today the energy is soft but persistent — like a song you did not like the first time and now cannot stop humming. Let it grow on you.',
+    'Not everything needs a five-year plan, {name}. One small choice today turns into a very good story by next month.',
+    'The people around you are more ready to help than you think. Ask twice as clearly as feels polite.',
+    'Your {animal} chart says: stop rehearsing the conversation. You are one deep breath and one honest sentence away from relief.',
+    'A tiny risk today — a text, a price, a question — will feel like a power-up. Your {sign} sun is watching; do not let it down.',
+    'Somewhere between your first coffee and the thought you keep pushing away is today’s good idea. Be there when it shows up.',
+    'You are allowed to want what you want, {name}. Today the cosmos is less mysterious than usual and simply says: go get the thing.',
+    'Your luck is not a lightning strike today; it is a warm draft under a door. Follow it.',
+    'The universe has been watching your {animal} persistence with mild awe. Today it returns the favour through a small, unexpected win.',
+    'If you have been waiting for permission — the answer is yes, {name}. And no, the outfit is not too much.',
+    'Today’s plot twist is that the sensible option is also the fun option. Rare. Take it.',
+    'Your {sign} sun is loud and your {animal} year is wise. Let the wise part choose the move, then let the loud part send the text.',
+    '{name}, the stars are not asking you to be impressive today. They are asking you to be a person who answers the message.',
+    'Your {animal} year has been quietly rearranging your luck while you were busy worrying about something smaller. Look up.'
+  ];
+
+  var ACTIONS = [
+    'Send the text first. Waiting another hour will not make it more poetic.',
+    'Say yes to the invitation that requires a little outfit effort.',
+    'Close one tab. You know which one.',
+    'Buy the small treat. The budget will survive, and so will you.',
+    'Ask the question you have been rewording for three days.',
+    'Walk around the block before making the decision. Better yet, around two.',
+    'Compliment a stranger on something they chose, not something they were born with.',
+    'Do the ten-minute version of the thing you have been avoiding for a week.',
+    'Order something new from the menu. The universe is watching your habits.',
+    'Reply to the message you opened and pretended to forget.',
+    'Take the photo. Post it later, or never — but take it.',
+    'Say the compliment out loud. Inside your head does not count.',
+    'Do the hardest tiny task first, then spend the day feeling smug.',
+    'Wear the colour you were saving for a special occasion. Surprise: today qualifies.',
+    'Make the call instead of drafting the email.',
+    'Leave your phone in another room for twenty minutes. See what your brain says to you.',
+    'Put on the song that makes you feel unreasonably invincible.',
+    'Pick the bolder option — with only a slightly smaller case of the nerves.',
+    'Write one sentence for the version of you who will read this tomorrow.',
+    'Send the “thinking of you” text without a follow-up joke to hide behind.',
+    'Drink water in a glass that makes you feel like a Renaissance painting.',
+    'Ask for the thing directly. The long hint is not working.'
+  ];
+
+  var COLORS = [
+    ['Electric Tangerine', '#ff7a45'], ['Cosmic Lilac', '#b388ff'], ['Neon Mint', '#5bffb0'],
+    ['Hot Magenta', '#ff4fd8'], ['Sunflower Gold', '#ffd166'], ['Hologram Ocean', '#45d5ff'],
+    ['Cherry Soda', '#ff5c7a'], ['Matcha Glow', '#a8e063'], ['Midnight Indigo', '#5d6bff'],
+    ['Peach Fizz', '#ffb38a'], ['Lime Voltage', '#c8ff3d'], ['Rose Quartz', '#ff9ec7'],
+    ['Cobalt Pop', '#4d7cff'], ['Tangerine Dream', '#ff9f43'], ['Silver Moon', '#dfe6ff'],
+    ['Cherry Blossom', '#ffc2d1'], ['Wild Berry', '#b84dff'], ['Butter Cream', '#ffe9a8']
+  ];
+
+  var HOURS = [
+    '7:00 – 9:00 AM', '9:00 – 11:00 AM', '11:00 AM – 1:00 PM', '1:00 – 3:00 PM',
+    '3:00 – 5:00 PM', '5:00 – 7:00 PM', '7:00 – 9:00 PM', '9:00 – 11:00 PM',
+    'around sunset', 'the first hour after you wake up'
+  ];
+
+  var DIRECTIONS = [
+    'north-east', 'toward the nearest window', 'wherever the coffee smell is coming from',
+    'the scenic route home', 'the aisle you never walk down', 'toward the person who laughs the loudest',
+    'your left', 'the exit that leads somewhere new'
+  ];
+
+  var ANIMALS = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'];
+  var ANIMALS_KR = ['쥐', '소', '호랑이', '토끼', '용', '뱀', '말', '양', '원숭이', '닭', '개', '돼지'];
+  var STEMS = [
+    ['Yang Wood', '갑', '甲'], ['Yin Wood', '을', '乙'], ['Yang Fire', '병', '丙'], ['Yin Fire', '정', '丁'],
+    ['Yang Earth', '무', '戊'], ['Yin Earth', '기', '己'], ['Yang Metal', '경', '庚'], ['Yin Metal', '신', '辛'],
+    ['Yang Water', '임', '壬'], ['Yin Water', '계', '癸']
+  ];
+
+  var TEAMMATE_LINES = [
+    '{a} energy is your backup singer today — they will say the thing you have been circling.',
+    'A {a} in your life has the exact piece of information you need. Text them.',
+    '{a} is your cosmic teammate: let them hype you up, then actually do the thing.',
+    'Pair up with {a} energy today. Their calm makes your chaos look intentional.',
+    '{a} is carrying the good luck today — stick close and share the snacks.',
+    'Your best luck today comes through someone with {a} energy. Say hi first.',
+    '{a} gets your joke today. That is a small miracle; enjoy it.'
+  ];
+  var STATIC_LINES = [
+    'Snake energy may overthink your honest sentence — do not let it edit you.',
+    'Rooster energy wants to critique your plan before it exists. Show them nothing until it does.',
+    'Tiger energy might rush you today. Keep your own pace.',
+    'Rat energy is asking for details you do not owe yet. Stay vague and confident.',
+    'Horse energy wants to gallop past the point; remember to finish one step first.',
+    'Monkey energy may turn your serious moment into a bit. Laugh, then continue anyway.',
+    'Goat energy might make you feel guilty for resting. Rest anyway.'
+  ];
+
+  var WHISPERS = [
+    ['오늘의 기운 — 문을 열고 나가세요', 'Open the door and step outside. The day is waiting politely.'],
+    ['오늘의 기운 — 첫 번째 직감을 믿으세요', 'Trust the first gut feeling. The second one has already been overthought.'],
+    ['오늘의 기운 — 말보다 한 걸음이 먼저', 'One small step beats a thousand words. And a thousand words is a lot.'],
+    ['오늘의 기운 — 작은 용기가 큰 복을 부릅니다', 'Small courage invites big luck.'],
+    ['오늘의 기운 — 기다리는 쪽이 아니라 움직이는 쪽', 'Be the one who moves, not the one who waits.'],
+    ['오늘의 기운 — 밝은 색이 좋은 일을 부릅니다', 'Bright colours invite good news.'],
+    ['오늘의 기운 — 웃으면 복이 먼저 웃습니다', 'Laugh first, and luck laughs back.'],
+    ['오늘의 기운 — 서두르지 않아도 이미 앞서 있습니다', 'You are already ahead. No need to rush.'],
+    ['오늘의 기운 — 정직한 한마디가 문을 엽니다', 'One honest sentence opens the door.'],
+    ['오늘의 기운 — 가까운 사람에게 연락하세요', 'Reach out to someone close today.'],
+    ['오늘의 기운 — 재물운은 저녁에 열립니다', 'Money luck opens in the evening.'],
+    ['오늘의 기운 — 화를 내기 전에 세 번 숨을 쉬세요', 'Take three breaths before you react.'],
+    ['오늘의 기운 — 옛날 사람이 반가운 소식을 가져옵니다', 'Someone from your past brings welcome news.'],
+    ['오늘의 기운 — 식탁을 함께하는 사람이 행운입니다', 'Whoever shares your table today is a lucky charm.'],
+    ['오늘의 기운 — 오늘의 한 걸음이 내일의 문을 엽니다', 'One step today opens tomorrow’s door.'],
+    ['오늘의 기운 — 마음이 가는 곳이 정답입니다', 'Where your heart leans is the right answer.']
+  ];
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+  function hashStr(s) {
+    var h = 2166136261 >>> 0;
+    for (var i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+  function rngFrom(seed) {
+    var a = seed >>> 0;
+    return function () {
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function pick(arr, r) { return arr[Math.floor(r() * arr.length)]; }
+  function pad2(x) { return (x < 10 ? '0' : '') + x; }
+
+  function dateKey(d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+  function prettyDate(d) {
+    try {
+      return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+    } catch (e) {
+      return dateKey(d);
+    }
+  }
+
+  function sunSign(m, d) {
+    var md = m * 100 + d;
+    if (md >= 1222 || md < 120) return 'Capricorn';
+    var starts = [[120, 'Aquarius'], [219, 'Pisces'], [321, 'Aries'], [420, 'Taurus'], [521, 'Gemini'],
+      [621, 'Cancer'], [723, 'Leo'], [823, 'Virgo'], [923, 'Libra'], [1023, 'Scorpio'],
+      [1122, 'Sagittarius'], [1222, 'Capricorn']];
+    var sign = 'Capricorn';
+    for (var j = 0; j < starts.length; j++) {
+      if (md >= starts[j][0]) sign = starts[j][1];
+    }
+    return sign;
+  }
+
+  function kIdentity(y, m, d) {
+    var yy = y;
+    if (m < 2 || (m === 2 && d < 4)) yy = y - 1; // Ipchun falls around Feb 4
+    var idx = ((yy - 1984) % 60 + 60) % 60;
+    var stem = STEMS[idx % 10];
+    var branch = idx % 12;
+    return {
+      stemName: stem[0], stemHan: stem[2], stemKr: stem[1],
+      animal: ANIMALS[branch], animalKr: ANIMALS_KR[branch], branchIndex: branch,
+      solarYear: yy
+    };
+  }
+
+  var state = { mood: 'Lucky' };
+
+  function buildReading(data) {
+    var d = new Date(data.dob + 'T12:00:00');
+    var y = d.getFullYear(), m = d.getMonth() + 1, day = d.getDate();
+    var sign = sunSign(m, day);
+    var k = kIdentity(y, m, day);
+    var today = new Date();
+    var tkey = dateKey(today);
+    var seedStr = [
+      data.name.trim().toLowerCase(), data.dob, tkey,
+      (data.question || '').trim().toLowerCase(), data.mood
+    ].join('|');
+    var seed = hashStr(seedStr);
+    var r = rngFrom(seed);
+
+    var headline = pick(HEADLINES, r);
+    var body = pick(BODIES, r)
+      .replace(/\{name\}/g, data.name)
+      .replace(/\{animal\}/g, k.animal)
+      .replace(/\{sign\}/g, sign);
+    var action = pick(ACTIONS, r);
+    var color = pick(COLORS, r);
+    var hour = pick(HOURS, r);
+    var dir = pick(DIRECTIONS, r);
+    var number = 1 + Math.floor(r() * 99);
+    var episode = 100 + Math.floor(r() * 900);
+
+    var otherIdx = (k.branchIndex + 1 + Math.floor(r() * 11)) % 12;
+    var teammate = ANIMALS[otherIdx];
+    var otherIdx2 = (k.branchIndex + 1 + Math.floor(r() * 11)) % 12;
+    var staticAnimal = ANIMALS[otherIdx2];
+    if (staticAnimal === teammate) staticAnimal = ANIMALS[(otherIdx2 + 5) % 12];
+    var teammateLine = pick(TEAMMATE_LINES, r).replace(/\{a\}/g, teammate);
+    var staticLine = pick(STATIC_LINES, r);
+    // prefer a static line that mentions the chosen static animal if possible
+    for (var i = 0; i < STATIC_LINES.length; i++) {
+      if (STATIC_LINES[i].indexOf(staticAnimal + ' energy') === 0) { staticLine = STATIC_LINES[i]; break; }
+    }
+    var whisper = pick(WHISPERS, r);
+
+    var energies = [
+      { label: 'Luck', v: Math.round(55 + r() * 44) },
+      { label: 'Love', v: Math.round(35 + r() * 60) },
+      { label: 'Money', v: Math.round(40 + r() * 58) },
+      { label: 'Nerve', v: Math.round(35 + r() * 62) },
+      { label: 'Chaos', v: Math.round(20 + r() * 78) }
+    ];
+
+    return {
+      name: data.name, dob: data.dob, question: (data.question || '').trim(), mood: data.mood,
+      todayKey: tkey, todayPretty: prettyDate(today),
+      sign: sign, k: k, headline: headline, body: body, action: action,
+      color: color, hour: hour, dir: dir, number: number, episode: episode,
+      teammate: teammate, teammateLine: teammateLine, staticAnimal: staticAnimal, staticLine: staticLine,
+      whisper: whisper, energies: energies, moodLine: MOOD_LINES[data.mood] || ''
+    };
+  }
+
+  function renderCard(x) {
+    var h = '';
+    h += '<div class="prophecy reveal" id="prophecy-card">';
+    h += '<div class="card-top"><span class="card-brand">✦ Daily Cosmic Prophecy</span><span class="card-date">' + esc(x.todayPretty) + ' · No. ' + x.episode + '</span></div>';
+    h += '<div class="card-who"><span class="nm">' + esc(x.name) + '</span><span class="id"><b>' + esc(x.sign) + '</b> sun · <b>' + esc(x.k.stemName) + ' ' + esc(x.k.animal) + '</b> (' + esc(x.k.solarYear) + ', ' + esc(x.k.stemHan) + esc(x.k.animalKr) + ') · mood: ' + esc(x.mood) + '</span></div>';
+    if (x.question) {
+      h += '<p class="q-echo"><span>You asked</span>“' + esc(x.question) + '”</p>';
+    }
+    h += '<h2 class="headline">' + esc(x.headline) + '</h2>';
+    h += '<p class="body">' + esc(x.body) + '</p>';
+
+    h += '<div class="energy">';
+    x.energies.forEach(function (e) {
+      h += '<div class="en"><span>' + esc(e.label) + '<b>' + e.v + '</b></span><div class="track"><div class="fill" data-w="' + e.v + '"></div></div></div>';
+    });
+    h += '</div>';
+
+    h += '<div class="lucky-grid">';
+    h += '<div class="lucky"><span>Lucky number</span><strong class="num">' + x.number + '</strong></div>';
+    h += '<div class="lucky"><span>Lucky colour</span><strong><i class="swatch" style="background:' + x.color[1] + ';color:' + x.color[1] + '"></i>' + esc(x.color[0]) + '</strong><span style="margin-top:.3rem;letter-spacing:.08em">' + esc(x.color[1].toUpperCase()) + '</span></div>';
+    h += '<div class="lucky"><span>Power hour</span><strong>' + esc(x.hour) + '</strong></div>';
+    h += '<div class="lucky"><span>Direction</span><strong>' + esc(x.dir) + '</strong></div>';
+    h += '<div class="lucky"><span>Cosmic teammate</span><strong>' + esc(x.teammate) + '</strong><span style="margin-top:.3rem;letter-spacing:0;text-transform:none;font-size:.76rem;line-height:1.5">' + esc(x.teammateLine) + '</span></div>';
+    h += '<div class="lucky"><span>Today’s static</span><strong>' + esc(x.staticAnimal) + '</strong><span style="margin-top:.3rem;letter-spacing:0;text-transform:none;font-size:.76rem;line-height:1.5">' + esc(x.staticLine) + '</span></div>';
+    h += '</div>';
+
+    h += '<div class="move"><span>Today’s move</span><p>' + esc(x.action) + '</p></div>';
+    h += '<div class="whisper"><span class="kr">' + esc(x.whisper[0]) + '</span><span class="en">' + esc(x.whisper[1]) + '</span></div>';
+    h += '<p class="hint" style="margin-top:.9rem">' + esc(x.moodLine) + '</p>';
+    h += '</div>';
+
+    h += '<div class="card-actions">';
+    h += '<button class="btn small" type="button" id="copy-btn">Copy prophecy</button>';
+    h += '<button class="btn small ghost" type="button" id="share-btn">Share</button>';
+    h += '<button class="btn small ghost" type="button" id="link-btn">Copy link</button>';
+    h += '<span class="toast" id="toast" role="status"></span>';
+    h += '</div>';
+    h += '<div class="again"><button class="btn ghost small" type="button" id="again">Ask another question ↑</button></div>';
+    return h;
+  }
+
+  function cardText(x) {
+    var lines = [];
+    lines.push('✦ DAILY COSMIC PROPHECY — ' + x.todayPretty);
+    lines.push('For ' + x.name + ' · ' + x.sign + ' sun · ' + x.k.stemName + ' ' + x.k.animal + ' (' + x.k.solarYear + ') · mood: ' + x.mood);
+    if (x.question) lines.push('Question: “' + x.question + '”');
+    lines.push('');
+    lines.push(x.headline);
+    lines.push(x.body);
+    lines.push('');
+    lines.push('Luck ' + x.energies[0].v + ' · Love ' + x.energies[1].v + ' · Money ' + x.energies[2].v + ' · Nerve ' + x.energies[3].v + ' · Chaos ' + x.energies[4].v);
+    lines.push('Lucky number: ' + x.number);
+    lines.push('Lucky colour: ' + x.color[0] + ' (' + x.color[1].toUpperCase() + ')');
+    lines.push('Power hour: ' + x.hour);
+    lines.push('Direction: ' + x.dir);
+    lines.push('Cosmic teammate: ' + x.teammate + ' — ' + x.teammateLine);
+    lines.push('Today’s static: ' + x.staticAnimal + ' — ' + x.staticLine);
+    lines.push('');
+    lines.push('Today’s move: ' + x.action);
+    lines.push(x.whisper[0] + ' — ' + x.whisper[1]);
+    lines.push('');
+    lines.push('— Daily Cosmic Prophecy · https://dealbaek89.github.io/daily-prophecy-oracle/');
+    return lines.join('\n');
+  }
+
+  function shareUrlFor(x) {
+    var base = location.origin + location.pathname;
+    var params = new URLSearchParams();
+    params.set('name', x.name);
+    params.set('dob', x.dob);
+    if (x.question) params.set('q', x.question);
+    params.set('mood', x.mood);
+    return base + '?' + params.toString();
+  }
+
+  var lastReading = null;
+  var resultEl = $('result');
+  var errEl = $('err');
+
+  function toast(msg) {
+    var t = $('toast');
+    if (!t) return;
+    t.textContent = msg;
+    clearTimeout(toast._tm);
+    toast._tm = setTimeout(function () { if ($('toast')) $('toast').textContent = ''; }, 2600);
+  }
+
+  function copyText(text, okMsg) {
+    function fallback() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        toast(ok ? okMsg : 'Copy failed — select the text manually.');
+      } catch (e) {
+        toast('Copy failed — select the text manually.');
+      }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast(okMsg); }, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function bindResultActions() {
+    var copyBtn = $('copy-btn');
+    if (copyBtn) copyBtn.addEventListener('click', function () {
+      if (!lastReading) return;
+      copyText(cardText(lastReading), 'Copied! Go be mysterious.');
+    });
+    var shareBtn = $('share-btn');
+    if (shareBtn) shareBtn.addEventListener('click', function () {
+      if (!lastReading) return;
+      var url = shareUrlFor(lastReading);
+      var text = cardText(lastReading);
+      if (navigator.share) {
+        navigator.share({ title: 'Daily Cosmic Prophecy for ' + lastReading.name, text: text, url: url })
+          .then(function () { toast('Shared!'); })
+          .catch(function (e) {
+            if (e && e.name === 'AbortError') return;
+            copyText(text + '\n' + url, 'Share not available — copied instead.');
+          });
+      } else {
+        copyText(text + '\n' + url, 'Copied with link! Paste it anywhere.');
+      }
+    });
+    var linkBtn = $('link-btn');
+    if (linkBtn) linkBtn.addEventListener('click', function () {
+      if (!lastReading) return;
+      copyText(shareUrlFor(lastReading), 'Link copied!');
+    });
+    var again = $('again');
+    if (again) again.addEventListener('click', function () {
+      $('ask').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      $('p-question').focus();
+    });
+  }
+
+  function reveal(scroll) {
+    errEl.textContent = '';
+    var name = ($('p-name').value || '').trim();
+    var dob = $('p-dob').value;
+    if (!name) { errEl.textContent = 'Give the cosmos a name to work with.'; $('p-name').focus(); return; }
+    if (!dob || !/^\d{4}-\d{2}-\d{2}$/.test(dob)) { errEl.textContent = 'Pick your birthday so the stars know which chart to read.'; $('p-dob').focus(); return; }
+    var dy = +dob.slice(0, 4);
+    if (dy < 1900 || dy > 2100) { errEl.textContent = 'This oracle reads birthdays between 1900 and 2100.'; return; }
+    var question = ($('p-question').value || '').trim().slice(0, 90);
+
+    lastReading = buildReading({ name: name, dob: dob, question: question, mood: state.mood });
+    resultEl.innerHTML = renderCard(lastReading);
+    resultEl.hidden = false;
+    bindResultActions();
+
+    requestAnimationFrame(function () {
+      setTimeout(function () {
+        resultEl.querySelectorAll('.fill').forEach(function (f) {
+          f.style.width = Math.max(3, parseInt(f.getAttribute('data-w'), 10) || 0) + '%';
+        });
+      }, 60);
+    });
+
+    if (scroll) {
+      setTimeout(function () {
+        resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 50);
+    }
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.mood'), function (btn) {
+    btn.addEventListener('click', function () {
+      state.mood = btn.getAttribute('data-mood');
+      Array.prototype.forEach.call(document.querySelectorAll('.mood'), function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+    });
+  });
+
+  $('oracle-form').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    reveal(true);
+  });
+
+  $('example').addEventListener('click', function () {
+    $('p-name').value = 'Jisoo';
+    $('p-dob').value = '1995-08-19';
+    $('p-question').value = 'Should I text them first?';
+    state.mood = 'Flirty';
+    Array.prototype.forEach.call(document.querySelectorAll('.mood'), function (b) {
+      b.classList.toggle('active', b.getAttribute('data-mood') === 'Flirty');
+    });
+    reveal(true);
+  });
+
+  /* load from share link */
+  (function () {
+    try {
+      var params = new URLSearchParams(location.search);
+      var pName = params.get('name');
+      var pDob = params.get('dob');
+      var pQ = params.get('q');
+      var pMood = params.get('mood');
+      if (pName && pDob && /^\d{4}-\d{2}-\d{2}$/.test(pDob)) {
+        $('p-name').value = pName.slice(0, 40);
+        $('p-dob').value = pDob;
+        if (pQ) $('p-question').value = pQ.slice(0, 90);
+        if (pMood && MOODS.indexOf(pMood) >= 0) {
+          state.mood = pMood;
+          Array.prototype.forEach.call(document.querySelectorAll('.mood'), function (b) {
+            b.classList.toggle('active', b.getAttribute('data-mood') === pMood);
+          });
+        }
+        reveal(false);
+      }
+    } catch (e) {}
+  })();
+
+  /* AdSense kick */
+  try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+})();
+</script>
+</body>
+</html>
