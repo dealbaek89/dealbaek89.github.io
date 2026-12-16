@@ -69,6 +69,7 @@
   body{
     margin:0;background:var(--ink);color:var(--cream);font-family:var(--ui);
     font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+    font-synthesis:none;
     background-image:
       radial-gradient(60rem 40rem at 12% -10%,rgba(200,255,61,.10),transparent 60%),
       radial-gradient(50rem 35rem at 92% 4%,rgba(255,46,147,.13),transparent 62%),
@@ -110,7 +111,7 @@
     background:linear-gradient(100deg,var(--lime),#8ef0a8 40%,var(--magenta));
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
-  h1 .kr{font-family:var(--display);font-weight:400;font-style:normal;letter-spacing:0;display:block;font-size:.32em;color:var(--muted);margin-top:.5rem}
+  .kr-sub{font-family:var(--display);font-weight:400;font-size:clamp(.95rem,2.1vw,1.2rem);letter-spacing:.16em;color:var(--muted);margin:.1rem 0 1.5rem}
   .lede{max-width:56ch;font-size:clamp(1.02rem,1.6vw,1.22rem);color:#d9d2c8;margin:0 0 .6rem}
   .lede b{color:var(--cream);font-weight:500}
   .hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:1.6rem}
@@ -118,9 +119,9 @@
   .hero-meta span::before{content:"◆";color:var(--magenta);font-size:.6rem}
 
   /* ---------- ads ---------- */
-  .ad-slot{margin:2.2rem 0;border:1px dashed var(--line);padding:.5rem;position:relative}
+  .ad-slot{margin:2.2rem 0;border:1px dashed var(--line);padding:.5rem;position:relative;max-height:270px;overflow:hidden}
   .ad-label{position:absolute;top:-.62rem;left:.9rem;background:var(--ink);padding:0 .5rem;font-family:var(--mono);font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-  .ad-slot ins{display:block;min-height:90px}
+  .ad-slot ins{display:block;min-height:90px;max-height:250px;overflow:hidden}
 
   /* ---------- form ---------- */
   .cast{margin:2.6rem 0 1rem}
@@ -274,7 +275,8 @@
 
   <section class="hero">
     <p class="kicker">사주 · 四柱 · Four Pillars</p>
-    <h1>KOREAN<br><em>SAJU</em> ORACLE<span class="kr">생년월일로 읽는 동양의 별자리</span></h1>
+    <h1>KOREAN<br><em>SAJU</em> ORACLE</h1>
+    <p class="kr-sub">생년월일로 읽는 동양의 별자리</p>
     <p class="lede">Your birth moment, read in the oldest star-language of East Asia. Enter the date and hour you arrived and this oracle casts your <b>four pillars</b> — the year, month, day and hour characters that Korean readers have used for a thousand years — then translates them into the thing you actually want: what kind of person you are, and what 2027 is asking of you.</p>
     <div class="hero-meta">
       <span>Real stems &amp; branches</span>
