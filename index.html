@@ -51,7 +51,7 @@
   html{scroll-behavior:smooth}
   body{
     margin:0;background:var(--ink);color:var(--cream);font-family:var(--ui);font-size:17px;line-height:1.65;
-    -webkit-font-smoothing:antialiased;
+    -webkit-font-smoothing:antialiased;font-synthesis:none;
     background-image:
       radial-gradient(55rem 38rem at 8% -8%,rgba(200,255,61,.10),transparent 60%),
       radial-gradient(48rem 34rem at 96% 2%,rgba(255,46,147,.14),transparent 62%),
@@ -77,14 +77,14 @@
   .hero{padding:clamp(3rem,9vw,6.5rem) 0 1rem}
   .kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--lime);margin:0 0 1.3rem;display:flex;align-items:center;gap:.7rem}
   .kicker::before{content:"";width:34px;height:1px;background:var(--lime)}
-  h1{font-family:var(--display);font-weight:900;font-size:clamp(2.8rem,9.4vw,7rem);line-height:.88;letter-spacing:-.045em;margin:0 0 1.2rem;text-wrap:balance}
+  h1{font-family:var(--display);font-weight:900;font-size:clamp(2.8rem,9.4vw,7rem);line-height:.92;letter-spacing:-.045em;margin:0 0 1.2rem;text-wrap:balance}
   h1 em{font-style:italic;font-weight:700;background:linear-gradient(100deg,var(--lime),#8ef0a8 42%,var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
   .lede{max-width:54ch;font-size:clamp(1.02rem,1.6vw,1.2rem);color:#d9d2c8;margin:0}
   .lede b{color:var(--cream);font-weight:500}
 
-  .ad-slot{margin:2.4rem 0;border:1px dashed var(--line);padding:.5rem;position:relative}
+  .ad-slot{margin:2.4rem 0;border:1px dashed var(--line);padding:.5rem;position:relative;max-height:270px;overflow:hidden}
   .ad-label{position:absolute;top:-.62rem;left:.9rem;background:var(--ink);padding:0 .5rem;font-family:var(--mono);font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-  .ad-slot ins{display:block;min-height:90px}
+  .ad-slot ins{display:block;min-height:90px;max-height:250px;overflow:hidden}
 
   .idxhead{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin:3rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.8rem}
   .idxhead h2{font-family:var(--mono);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0;font-weight:400}
