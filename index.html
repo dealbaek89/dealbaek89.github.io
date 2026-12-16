@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dealbaek Lab — Small tools for big curiosity</title>
+<meta name="description" content="A small lab of free, genuinely working tools: a Korean saju (four pillars) oracle, and more readers and calculators being built. No sign-ups, nothing stored.">
+<meta name="theme-color" content="#0a0910">
+<link rel="canonical" href="https://dealbaek89.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dealbaek Lab">
+<meta property="og:title" content="Dealbaek Lab — Small tools for big curiosity">
+<meta property="og:description" content="Free calculators, readers and experiments — built to be used, not scrolled past.">
+<meta property="og:url" content="https://dealbaek89.github.io/">
+<meta property="og:image" content="https://dealbaek89.github.io/assets/og-hub.png">
+<meta property="og:image:alt" content="Dealbaek Lab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dealbaek Lab — Small tools for big curiosity">
+<meta name="twitter:description" content="Free calculators, readers and experiments — built to be used, not scrolled past.">
+<meta name="twitter:image" content="https://dealbaek89.github.io/assets/og-hub.png">
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6324500821646919" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Dealbaek Lab",
+  "url": "https://dealbaek89.github.io/",
+  "description": "A small lab of free tools and readers.",
+  "inLanguage": "en"
+}
+</script>
+
+<style>
+  :root{
+    --ink:#0a0910;--surface:#16131f;--surface-2:#1d1929;
+    --line:rgba(245,239,230,.14);--line-soft:rgba(245,239,230,.08);
+    --cream:#f5efe6;--muted:#a49cb2;--lime:#c8ff3d;--magenta:#ff2e93;--blue:#6ea8fe;
+    --display:"Fraunces",Georgia,"Times New Roman",serif;
+    --ui:"Space Grotesk","Helvetica Neue",system-ui,-apple-system,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ink);color:var(--cream);font-family:var(--ui);font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(55rem 38rem at 8% -8%,rgba(200,255,61,.10),transparent 60%),
+      radial-gradient(48rem 34rem at 96% 2%,rgba(255,46,147,.14),transparent 62%),
+      radial-gradient(40rem 40rem at 46% 110%,rgba(61,123,255,.10),transparent 60%);
+    background-attachment:fixed;
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.32;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.28'/%3E%3C/svg%3E");
+    mix-blend-mode:overlay;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1120px,100% - 2.4rem);margin-inline:auto;position:relative;z-index:2}
+
+  .topbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(10,9,16,.72);border-bottom:1px solid var(--line-soft)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:1rem}
+  .brand{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:.6rem}
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+  .topnav{display:flex;gap:1.4rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .topnav a:hover{color:var(--lime)}
+  @media(max-width:640px){.topnav{display:none}}
+
+  .hero{padding:clamp(3rem,9vw,6.5rem) 0 1rem}
+  .kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--lime);margin:0 0 1.3rem;display:flex;align-items:center;gap:.7rem}
+  .kicker::before{content:"";width:34px;height:1px;background:var(--lime)}
+  h1{font-family:var(--display);font-weight:900;font-size:clamp(2.8rem,9.4vw,7rem);line-height:.88;letter-spacing:-.045em;margin:0 0 1.2rem;text-wrap:balance}
+  h1 em{font-style:italic;font-weight:700;background:linear-gradient(100deg,var(--lime),#8ef0a8 42%,var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{max-width:54ch;font-size:clamp(1.02rem,1.6vw,1.2rem);color:#d9d2c8;margin:0}
+  .lede b{color:var(--cream);font-weight:500}
+
+  .ad-slot{margin:2.4rem 0;border:1px dashed var(--line);padding:.5rem;position:relative}
+  .ad-label{position:absolute;top:-.62rem;left:.9rem;background:var(--ink);padding:0 .5rem;font-family:var(--mono);font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+  .ad-slot ins{display:block;min-height:90px}
+
+  .idxhead{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin:3rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.8rem}
+  .idxhead h2{font-family:var(--mono);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0;font-weight:400}
+  .idxhead span{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:#6f6879}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+  @media(max-width:780px){.cards{grid-template-columns:1fr}}
+  .card{
+    position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:1.6rem;
+    background:linear-gradient(175deg,var(--surface-2),var(--surface));
+    border:1px solid var(--line);padding:clamp(1.4rem,3vw,2.1rem);min-height:236px;
+    transition:transform .18s ease,border-color .18s ease,background .18s;
+    overflow:hidden;
+  }
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--accent,var(--line));opacity:.9}
+  .card:hover{transform:translateY(-3px);border-color:rgba(245,239,230,.3)}
+  .card .num{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+  .tag{font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;padding:.28rem .5rem;border:1px solid currentColor;color:var(--lime)}
+  .tag.soon{color:#7d7689}
+  .card h3{font-family:var(--display);font-weight:900;font-size:clamp(1.5rem,3.2vw,2rem);letter-spacing:-.025em;line-height:1.05;margin:1rem 0 .5rem}
+  .card h3 em{font-style:italic;font-weight:400;color:var(--accent,var(--cream))}
+  .card p{margin:0;color:#c9c1cf;font-size:.95rem;max-width:44ch}
+  .card .go{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cream);display:flex;align-items:center;gap:.5rem}
+  .card:hover .go{color:var(--lime)}
+  .card.disabled{opacity:.72;background:linear-gradient(175deg,#151220,#121019)}
+  .card.disabled:hover{transform:none;border-color:var(--line)}
+  .card.big{grid-column:span 1}
+  .card .glyphs{position:absolute;right:1.1rem;top:3.2rem;font-family:var(--display);font-size:2.6rem;line-height:1;color:rgba(245,239,230,.10);letter-spacing:.1em}
+  @media(max-width:520px){.card .glyphs{display:none}}
+
+  .about{padding:3.5rem 0 1rem;max-width:64ch}
+  .about h2{font-family:var(--display);font-weight:900;font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:-.03em;line-height:1.08;margin:0 0 1.2rem}
+  .about p{color:#d0c8be;margin:0 0 1rem}
+  .about strong{color:var(--cream);font-weight:500}
+
+  footer{margin-top:3.5rem;border-top:1px solid var(--line);padding:2.2rem 0 4rem}
+  .foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:flex-start}
+  .foot p{margin:0;font-size:.82rem;color:var(--muted);max-width:52ch}
+  .foot nav{display:flex;gap:1.2rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .foot nav a:hover{color:var(--lime)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot"></span> Dealbaek Lab</a>
+    <nav class="topnav">
+      <a href="#index">Index</a>
+      <a href="/korean-saju-oracle/">Saju Oracle</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="kicker">Hub · index of tools</p>
+    <h1>SMALL TOOLS<br>FOR <em>BIG</em><br> CURIOSITY</h1>
+    <p class="lede">A personal lab of things that actually compute. Each entry here is a self-contained tool — a real engine, a real calculation, no account, nothing stored. <b>One is live today</b>; the rest are in the workshop.</p>
+  </section>
+
+  <div class="ad-slot" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6324500821646919" data-ad-format="auto" data-full-width-responsive="true" data-ad-slot="0000000000"></ins>
+  </div>
+
+  <div class="idxhead" id="index">
+    <h2>Index</h2>
+    <span>001 — 004</span>
+  </div>
+
+  <section class="cards">
+
+    <a class="card big" href="/korean-saju-oracle/" style="--accent:#c8ff3d">
+      <div>
+        <div class="num"><span>001 / FORTUNE</span><span class="tag">Live</span></div>
+        <div class="glyphs">四柱</div>
+        <h3>KOREAN<br><em>SAJU</em> ORACLE</h3>
+        <p>Your birth moment read in the oldest star-language of East Asia: four pillars of heavenly stems and earthly branches, your day master, a five-element balance chart, and a 2027 Fire Goat forecast. Calculated live in your browser.</p>
+      </div>
+      <div class="go">Open the oracle →</div>
+    </a>
+
+    <a class="card disabled" href="#" aria-disabled="true" style="--accent:#ff2e93" onclick="return false">
+      <div>
+        <div class="num"><span>002 / CARDS</span><span class="tag soon">In the workshop</span></div>
+        <div class="glyphs">塔羅</div>
+        <h3>TAROT <em>MIRROR</em></h3>
+        <p>A three-card draw that reads the question you actually typed, not the one in the booklet. Seventy-eight cards, upright and reversed, in a plain-English voice.</p>
+      </div>
+      <div class="go">Coming soon</div>
+    </a>
+
+    <a class="card disabled" href="#" aria-disabled="true" style="--accent:#6ea8fe" onclick="return false">
+      <div>
+        <div class="num"><span>003 / NUMBERS</span><span class="tag soon">In the workshop</span></div>
+        <div class="glyphs">數</div>
+        <h3>NUMEROLOGY <em>GRID</em></h3>
+        <p>Life path, birthday number, and a nine-cell grid that shows which numbers you are missing. The maths is real; the interpretation is honest about being a tradition.</p>
+      </div>
+      <div class="go">Coming soon</div>
+    </a>
+
+    <a class="card disabled" href="#" aria-disabled="true" style="--accent:#e8b33c" onclick="return false">
+      <div>
+        <div class="num"><span>004 / COINS</span><span class="tag soon">In the workshop</span></div>
+        <div class="glyphs">易</div>
+        <h3>I CHING <em>COIN</em></h3>
+        <p>Six tosses, one hexagram, sixty-four possible readings — with the moving lines explained rather than recited.</p>
+      </div>
+      <div class="go">Coming soon</div>
+    </a>
+
+  </section>
+
+  <section class="about" id="about">
+    <h2>Why a hub and not a feed</h2>
+    <p>Most of the internet wants you to stay, scroll and come back tomorrow. This lab is built the other way around: you arrive with a question, a tool answers it in about thirty seconds, and you leave with something you did not know before. Nothing here asks for an email address and nothing is remembered about you.</p>
+    <p><strong>Everything is client-side.</strong> The saju oracle computes solar longitude and the sexagenary cycle in your own browser — the page never sends your birth date anywhere. It is also not a horoscope generator: two people born an hour apart get genuinely different charts.</p>
+    <p>New tools appear here as they are finished, not on a schedule. If one of the four above is what you came for and it says “coming soon”, it is being built in the open in the same lab.</p>
+  </section>
+
+  <div class="ad-slot" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6324500821646919" data-ad-format="auto" data-full-width-responsive="true" data-ad-slot="0000000000"></ins>
+  </div>
+
+  <footer>
+    <div class="foot">
+      <p><strong>Dealbaek Lab</strong> — static pages, real calculations, no tracking of our own. Built and hosted on GitHub Pages.</p>
+      <nav>
+        <a href="/korean-saju-oracle/">Saju Oracle</a>
+        <a href="#index">Index</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </footer>
+</main>
+
+<script>try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}</script>
+</body>
+</html>
