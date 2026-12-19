@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube RPM &amp; AdSense Revenue Calculator 2026–2027</title>
+<meta name="description" content="Free YouTube RPM calculator for 2026–2027: estimate AdSense income from long-form and Shorts views by niche, audience country and video length, and see how many views you need for a monthly income goal.">
+<link rel="canonical" href="https://dealbaek89.github.io/youtube-rpm-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="TubeMath">
+<meta name="theme-color" content="#9c1f1c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TubeMath">
+<meta property="og:title" content="YouTube RPM &amp; AdSense Revenue Calculator 2026–2027">
+<meta property="og:description" content="Estimate what YouTube really pays you per 1,000 views — long-form vs Shorts, niche, Tier-1 audience share and the 8-minute mid-roll line — plus the views needed to hit a monthly income goal.">
+<meta property="og:url" content="https://dealbaek89.github.io/youtube-rpm-calculator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="YouTube RPM &amp; AdSense Revenue Calculator 2026–2027">
+<meta name="twitter:description" content="Long-form RPM, Shorts RPM, YouTube's 55/45 split and a goal reverse calculator — all in one page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c4302b'/%3E%3Ctext x='32' y='45' font-family='Helvetica,Arial,sans-serif' font-size='36' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6324500821646919" crossorigin="anonymous"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f4f5f7;--card:#fff;--ink:#101418;--ink2:#2b3440;--muted:#5c6875;--line:#e2e7ed;
+  --brand:#c4302b;--brand-d:#9c1f1c;--brand-soft:#fdeceb;--brand-ink:#7a1614;
+  --gold:#a9791f;--gold-soft:#fdf6e7;--teal:#0e8a73;--teal-soft:#e3f7f1;
+  --radius:18px;--shadow:0 1px 2px rgba(13,26,38,.05),0 10px 30px -18px rgba(13,26,38,.35);
+  --num:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--num);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--brand-d)}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+.site-head{background:#1c0b0a;color:#f3d9d7;font-size:14px}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.logo{width:26px;height:26px;border-radius:8px;background:linear-gradient(145deg,#f0554f,#9c1f1c);display:grid;place-items:center;font-size:14px;font-weight:800}
+.head-tag{color:#d3a3a0;font-size:12.5px;letter-spacing:.02em}
+
+/* ---------- hero ---------- */
+.hero{background:radial-gradient(120% 150% at 8% 0%,#e0453f 0%,#9c1f1c 44%,#350d0b 100%);color:#fff;padding:38px 0 46px}
+.hero h1{margin:0;font-size:clamp(26px,4.6vw,42px);line-height:1.15;letter-spacing:-.025em;font-weight:800}
+.hero h1 .yr{display:inline-block;font-size:.5em;vertical-align:.32em;background:rgba(255,255,255,.16);padding:2px 9px;border-radius:999px;letter-spacing:0;font-weight:600}
+.hero p.sub{margin:12px 0 18px;max-width:670px;color:#f6d9d7;font-size:clamp(15px,1.9vw,17px)}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;font-size:13.5px}
+.hero-points li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);padding:5px 11px;border-radius:999px;color:#fff1f0}
+.hero-points li::before{content:"✓ ";color:#ffc7c3;font-weight:700}
+
+/* ---------- cards ---------- */
+main{padding-bottom:10px}
+.calc-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;margin-top:-26px;align-items:start}
+@media (max-width:900px){.calc-grid{grid-template-columns:minmax(0,1fr);margin-top:-22px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.card h2,.card h3{margin:0}
+.eyebrow{margin:0;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--brand-d)}
+
+/* ---------- inputs ---------- */
+.inputs h2{font-size:18px;letter-spacing:-.01em;margin-bottom:4px}
+.inputs .hint{margin:0 0 18px;font-size:13.5px;color:var(--muted)}
+.field{margin-bottom:18px}
+.field-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.field label{font-size:14.5px;font-weight:600;color:var(--ink2);min-width:0}
+.field .sub{display:block;font-size:12.5px;font-weight:400;color:var(--muted);margin-top:1px}
+.money{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);background:#fbfcfd;border-radius:10px;padding:0 8px;transition:border-color .15s,box-shadow .15s}
+.money:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(196,48,43,.15)}
+.money span{color:var(--muted);font-size:14px}
+.money input{width:104px;border:0;background:transparent;font:600 16px/1.4 var(--num);color:var(--ink);text-align:right;padding:8px 2px;outline:none;appearance:textfield;-moz-appearance:textfield}
+.money input::-webkit-outer-spin-button,.money input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;margin:6px 0 0;display:block;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:99px;background:linear-gradient(90deg,var(--brand) 0%,var(--brand) var(--p,0%),#e7edf2 var(--p,0%),#e7edf2 100%)}
+input[type=range]::-moz-range-track{height:6px;border-radius:99px;background:#e7edf2}
+input[type=range]::-moz-range-progress{height:6px;border-radius:99px;background:var(--brand)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid var(--brand);margin-top:-7px;box-shadow:0 1px 4px rgba(13,26,38,.25)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:2px solid var(--brand);box-shadow:0 1px 4px rgba(13,26,38,.25)}
+select{width:100%;font:600 15px var(--num);color:var(--ink);padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfcfd;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%235c6875' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(196,48,43,.15)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:420px){.row2{grid-template-columns:1fr}}
+.tip{margin:0;font-size:12.5px;color:var(--muted)}
+.divider{height:1px;background:var(--line);margin:4px 0 18px;border:0}
+
+/* ---------- results ---------- */
+.result-card{padding:0;overflow:hidden;border-color:#efd1cf}
+.res-head{background:linear-gradient(160deg,#fff4f3,#ffffff 70%);padding:22px 22px 18px;border-bottom:1px solid var(--line)}
+.big{margin:4px 0 0;font-size:clamp(34px,6.4vw,48px);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--brand-ink);font-variant-numeric:tabular-nums}
+.big-sub{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.big-sub b{color:var(--ink2)}
+.badge{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--brand-soft);color:var(--brand-ink);vertical-align:1px}
+.stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line)}
+.stat{background:#fff;padding:14px 16px}
+.stat-k{display:block;font-size:12px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--muted)}
+.stat strong{display:block;margin-top:3px;font-size:19px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat strong.pos{color:var(--teal)}
+.ratio{padding:16px 22px 0}
+.ratio-bar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:#eef2f6}
+.ratio-bar i{display:block;height:100%;transition:width .25s ease}
+#barLong{background:linear-gradient(90deg,#e0453f,#9c1f1c)}
+#barShort{background:linear-gradient(90deg,#5cc3b0,#0e8a73)}
+.ratio-key{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:7px}
+.ratio-key b{color:var(--ink2)}
+.breakdown{padding:16px 22px 6px}
+.breakdown h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-bottom:8px}
+.brow{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed #eceff3;font-size:14.5px}
+.brow:last-child{border-bottom:0}
+.brow .k{color:var(--ink2)}
+.brow .k small{display:block;color:var(--muted);font-size:12px;font-weight:400}
+.brow .v{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.brow.sub .k{padding-left:14px;color:var(--muted);font-size:13.5px}
+.brow.sub .k::before{content:"↳ ";color:#b8c4d0}
+.brow.sub .v{font-weight:600;color:var(--muted);font-size:13.5px}
+.brow.total{border-top:2px solid var(--ink);border-bottom:0;margin-top:2px;padding-top:10px}
+.brow.total .k{font-weight:800}
+.brow.keep{border-top:2px solid var(--brand);border-bottom:0;margin-top:2px;padding-top:10px}
+.brow.keep .k{font-weight:800;color:var(--brand-ink)}
+.brow.keep .v{color:var(--brand-ink);font-size:17px}
+.notes{padding:4px 22px 14px}
+.note{display:flex;gap:8px;font-size:13px;color:var(--ink2);background:#f7f9fb;border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin-top:8px}
+.note.alert{background:var(--gold-soft);border-color:#f0dfb5;color:#7a5512}
+.note b{font-weight:700}
+.actions{display:flex;gap:10px;padding:0 22px 18px;flex-wrap:wrap}
+.btn{font:600 14px var(--num);border-radius:10px;padding:10px 14px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer;transition:.15s}
+.btn:hover{border-color:#c8d3de;background:#f8fafc}
+.btn.primary{background:var(--brand-d);border-color:var(--brand-d);color:#fff}
+.btn.primary:hover{background:#821916}
+
+/* ---------- affiliate ---------- */
+.aff{margin:0 22px 22px;border:1px solid #ecd9a8;background:linear-gradient(160deg,#fffdf6,#fdf6e7);border-radius:14px;padding:16px}
+.aff-top{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.aff h4{margin:7px 0 4px;font-size:16.5px;letter-spacing:-.01em;color:#3d2f0c}
+.aff p{margin:0 0 12px;font-size:13.5px;color:#5d4a1c}
+.aff a.go{display:block;text-align:center;text-decoration:none;background:#8a5a12;color:#fff;font-weight:700;font-size:14.5px;padding:11px 14px;border-radius:10px;transition:.15s}
+.aff a.go:hover{background:#714a0e}
+.aff .fine{margin:9px 0 0;font-size:11.5px;color:#8a7440;font-style:italic}
+
+/* ---------- content ---------- */
+.content{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:26px 0 0}
+.prose{max-width:none}
+.prose h2{font-size:22px;letter-spacing:-.02em;margin:0 0 10px}
+.prose h3{font-size:16.5px;margin:20px 0 6px}
+.prose p{margin:0 0 12px;color:var(--ink2)}
+.prose ol,.prose ul{margin:0 0 14px;padding-left:22px;color:var(--ink2)}
+.prose li{margin-bottom:7px}
+.prose li b{color:var(--ink)}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:26px 1fr;gap:11px;padding:11px 0;border-bottom:1px dashed #eceff3}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand-ink);font-size:13px;font-weight:800}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f7f9fb;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.faq details{border:1px solid var(--line);border-radius:12px;padding:0;margin-bottom:9px;background:#fff;overflow:hidden}
+.faq summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:15px;list-style:none;position:relative;padding-right:38px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:11px;font-size:19px;color:var(--brand-d);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0;padding:0 16px 14px;color:var(--ink2);font-size:14.5px}
+.site-foot{background:#1c0b0a;color:#d3aeab;margin-top:34px;padding:26px 0;font-size:13px}
+.site-foot .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-start}
+.site-foot p{margin:0 0 6px;max-width:640px;line-height:1.6}
+.muted-sm{color:#b08784;font-size:12px}
+@media print{.site-head,.hero,.aff,.actions,.site-foot{display:none}.result-card{box-shadow:none}}
+@media (max-width:480px){
+  .card{padding:18px}
+  .res-head{padding:18px 18px 16px}
+  .ratio{padding:14px 18px 0}
+  .breakdown{padding:14px 18px 4px}
+  .notes{padding:2px 18px 12px}
+  .actions{padding:0 18px 16px}
+  .aff{margin:0 18px 18px}
+  .stat{padding:12px 14px}
+  .money input{width:88px}
+  .field-top{gap:8px}
+  .big{font-size:clamp(30px,9vw,40px)}
+  .brow{font-size:14px}
+  .brow .v{font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="https://dealbaek89.github.io/"><span class="logo">T</span> TubeMath</a>
+    <span class="head-tag">2026–2027 creator revenue · estimates in USD</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>YouTube RPM &amp; AdSense Revenue Calculator <span class="yr">2026–2027</span></h1>
+    <p class="sub">Estimate what your views actually pay — after YouTube takes its 45% — across long-form and Shorts, with niche, audience country and the 8-minute mid-roll line built in. Then flip it around and see how many views your income goal needs.</p>
+    <ul class="hero-points">
+      <li>55% long-form · 45% Shorts share</li>
+      <li>Mid-roll effect (8:00+)</li>
+      <li>Tier-1 vs global audience mix</li>
+      <li>Goal → views needed</li>
+      <li>No sign-up</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap">
+  <noscript>
+    <div class="card" style="margin-top:18px;border-color:#f0dfb5;background:#fdf6e7">
+      <h2 style="font-size:17px;margin-bottom:6px">This calculator needs JavaScript</h2>
+      <p style="margin:0;font-size:14.5px;color:#5d4a1c">Turn it on to get your exact estimate. Rule of thumb until then: long-form RPM usually lands between $1 and $12 per 1,000 views depending on niche and audience country, Shorts usually pay under $0.35 per 1,000 views, and creators keep 55% of long-form ad revenue and 45% of their Shorts pool allocation.</p>
+    </div>
+  </noscript>
+  <div class="calc-grid">
+
+    <!-- ================= INPUTS ================= -->
+    <section class="card inputs" aria-labelledby="inputs-h">
+      <p class="eyebrow">Your channel</p>
+      <h2 id="inputs-h">Enter your numbers</h2>
+      <p class="hint">All figures are monthly unless noted. Update any field and the result on the right recalculates instantly.</p>
+
+      <div class="field">
+        <div class="field-top">
+          <label for="views">Monthly views <span class="sub">Long-form and Shorts combined</span></label>
+          <span class="money"><input id="views" type="number" inputmode="numeric" min="0" max="1000000000" step="1000" value="250000" aria-describedby="viewsHelp"></span>
+        </div>
+        <input id="viewsRange" type="range" min="0" max="2000000" step="5000" value="250000" aria-label="Monthly views slider">
+      </div>
+
+      <div class="field">
+        <div class="field-top">
+          <label for="shorts">Shorts share of views <span class="sub">0% = all long-form · 100% = all Shorts</span></label>
+          <span class="money"><input id="shorts" type="number" inputmode="decimal" min="0" max="100" step="1" value="25"><span>%</span></span>
+        </div>
+        <input id="shortsRange" type="range" min="0" max="100" step="1" value="25" aria-label="Shorts share of views slider">
+      </div>
+
+      <div class="field">
+        <div class="field-top"><label for="niche">Niche / content category</label></div>
+        <select id="niche">
+          <option value="finance" selected>Finance &amp; Business</option>
+          <option value="tech">Tech &amp; SaaS</option>
+          <option value="education">Education &amp; How-to</option>
+          <option value="health">Health &amp; Fitness</option>
+          <option value="travel">Travel</option>
+          <option value="lifestyle">Lifestyle &amp; Vlog</option>
+          <option value="food">Food &amp; Cooking</option>
+          <option value="gaming">Gaming</option>
+          <option value="news">News &amp; Politics</option>
+          <option value="entertainment">Entertainment &amp; Comedy</option>
+          <option value="music">Music</option>
+          <option value="kids">Kids &amp; Family</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <div class="field-top">
+          <label for="tier1">Views from Tier-1 countries <span class="sub">US, UK, Canada and Australia share of your audience</span></label>
+          <span class="money"><input id="tier1" type="number" inputmode="decimal" min="0" max="100" step="1" value="40"><span>%</span></span>
+        </div>
+        <input id="tier1Range" type="range" min="0" max="100" step="1" value="40" aria-label="Tier-1 audience share slider">
+      </div>
+
+      <div class="field">
+        <div class="field-top"><label for="len">Typical long-form video length</label></div>
+        <select id="len">
+          <option value="long" selected>8:00 or longer — mid-roll ads on</option>
+          <option value="under8">Under 8:00 — no mid-roll ads</option>
+        </select>
+      </div>
+
+      <hr class="divider">
+
+      <div class="field">
+        <div class="field-top">
+          <label for="bonus">Sponsorships &amp; affiliate income <span class="sub">Optional monthly amount paid directly to you — no YouTube cut</span></label>
+          <span class="money"><span>$</span><input id="bonus" type="number" inputmode="decimal" min="0" max="1000000" step="50" value="0"></span>
+        </div>
+        <input id="bonusRange" type="range" min="0" max="10000" step="100" value="0" aria-label="Sponsorships and affiliate income slider">
+      </div>
+
+      <div class="field" style="margin-bottom:6px">
+        <div class="field-top">
+          <label for="goal">Monthly income goal <span class="sub">Used to work out how many views you need</span></label>
+          <span class="money"><span>$</span><input id="goal" type="number" inputmode="decimal" min="0" max="10000000" step="100" value="5000"></span>
+        </div>
+      </div>
+      <p class="tip" id="viewsHelp">RPM bases follow 2026 planning benchmarks for a Tier-1, mid-roll-enabled channel. Your own YouTube Studio → Revenue tab is the final word once you have 28 days of data.</p>
+    </section>
+
+    <!-- ================= RESULTS ================= -->
+    <section class="card result-card" aria-labelledby="res-h" aria-live="polite">
+      <div class="res-head">
+        <p class="eyebrow" id="res-h">Estimated AdSense payout</p>
+        <p class="big" id="estMonth">$0</p>
+        <p class="big-sub">per month from <b id="viewsEcho">250,000</b> monthly views <span class="badge" id="rpmBadge">$0.00 RPM</span></p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><span class="stat-k">AdSense per year</span><strong id="perYear">$0</strong></div>
+        <div class="stat"><span class="stat-k">Per 100K views</span><strong id="per100k">$0</strong></div>
+        <div class="stat"><span class="stat-k">Per 1M views</span><strong id="per1m">$0</strong></div>
+        <div class="stat"><span class="stat-k">Total monthly (incl. deals)</span><strong id="totalMonth" class="pos">$0</strong></div>
+      </div>
+
+      <div class="ratio">
+        <div class="ratio-bar" role="img" aria-label="Share of ad revenue from long-form versus Shorts">
+          <i id="barLong" style="width:100%"></i><i id="barShort" style="width:0"></i>
+        </div>
+        <div class="ratio-key"><span><b id="keyLong">Long-form 100%</b></span><span><b id="keyShort">Shorts 0%</b></span></div>
+      </div>
+
+      <div class="breakdown">
+        <h3>Line by line</h3>
+        <div class="brow"><span class="k">Long-form views <small><span id="vLongViews">187,500</span> views · RPM <span id="vLongRpm">$0.00</span></small></span><span class="v" id="vLongRev">$0</span></div>
+        <div class="brow"><span class="k">Shorts views <small><span id="vShortViews">62,500</span> views · RPM <span id="vShortRpm">$0.00</span></small></span><span class="v" id="vShortRev">$0</span></div>
+        <div class="brow"><span class="k">Ad revenue before YouTube's cut <small>Implied gross value of those views at advertiser rates</small></span><span class="v" id="vGross">$0</span></div>
+        <div class="brow sub"><span class="k">YouTube's share — 45% of long-form, 55% of Shorts</span><span class="v" id="vCut">− $0</span></div>
+        <div class="brow"><span class="k">Your AdSense payout <small>You keep 55% on long-form and 45% of your Shorts allocation</small></span><span class="v" id="vNet">$0</span></div>
+        <div class="brow" id="rowBonus" hidden><span class="k">Sponsorships &amp; affiliates <small>Paid to you directly — YouTube takes nothing</small></span><span class="v" id="vBonus">$0</span></div>
+        <div class="brow total"><span class="k">Total monthly income</span><span class="v" id="vTotal">$0</span></div>
+        <div class="brow keep"><span class="k">Views needed for <span id="vGoalLabel">$5,000</span>/mo goal</span><span class="v" id="vGoalViews">0</span></div>
+        <div class="brow sub" id="rowGoalLong"><span class="k">If every view were long-form</span><span class="v" id="vGoalLong">0</span></div>
+      </div>
+
+      <div class="notes" id="notes"></div>
+
+      <div class="actions">
+        <button class="btn primary" id="copyBtn" type="button">Copy my numbers</button>
+        <button class="btn" id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <div class="aff">
+        <div class="aff-top">Recommended for creators</div>
+        <h4>Grow the channel without guessing at titles and thumbnails</h4>
+        <p>Tube Magic is a creator toolkit for YouTube titles, descriptions, tags and thumbnail ideas — the kind of packaging work that moves click-through rate and, in turn, the RPM math on this page.</p>
+        <a class="go" href="https://tubemagic.com/ds#aff=dealbaek894f49" target="_blank" rel="nofollow sponsored noopener">See Tube Magic →</a>
+        <p class="fine">*Affiliate Link* — we may earn a commission at no cost to you.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= CONTENT ================= -->
+  <div class="content">
+
+    <section class="card prose">
+      <h2>What RPM actually is — and the cut nobody shows you</h2>
+      <p><b>CPM</b> is what an advertiser pays for 1,000 ad impressions. <b>RPM</b> (revenue per mille) is what you keep per 1,000 <em>views</em>, after YouTube's share, counting every view — including the ones that never saw an ad. Most "YouTube money" estimates quietly replace one with the other and land far too high.</p>
+      <p>Two deductions sit between the two numbers:</p>
+      <ul>
+        <li><b>YouTube's revenue share.</b> On long-form videos you keep <b>55%</b> of net ad revenue and YouTube keeps 45%. On Shorts, ads run in the Shorts feed pool and are allocated by your share of engaged views in each country; you keep <b>45%</b> of that allocation and YouTube keeps 55%. Music licensing comes out of the Shorts pool before your share.</li>
+        <li><b>Views with no ad.</b> Not every view shows an ad — in AIR Media-Tech's 300-channel Studio study (May 2025 – May 2026) the median channel monetized only 53% of its views. That alone cuts the CPM-based expectation roughly in half.</li>
+      </ul>
+      <p>So a $10 advertiser CPM does not become $5.50 of income per 1,000 views. It becomes the RPM you see in YouTube Studio, which is why this calculator starts from RPM benchmarks and shows the implied pre-cut gross separately in the breakdown.</p>
+
+      <h3>Long-form vs Shorts in one line</h3>
+      <p>Shorts are a reach tool; long-form is the revenue. Across 274 channels in AIR's 2025–2026 data, Shorts RPM was $0.01–$0.33 per 1,000 engaged views in almost every niche (Music the exception at $0.97–$1.48) — usually 3%–14% of the same niche's long-form RPM. If Shorts are more than half your views, expect the blended RPM to fall sharply even when total views look great.</p>
+    </section>
+
+    <section class="card prose">
+      <h2>How this calculator estimates your numbers</h2>
+      <ol class="steps">
+        <li><span><b>Split the views.</b> Your monthly views are divided into long-form and Shorts by the Shorts slider.</span></li>
+        <li><span><b>Long-form RPM.</b> Niche base rate (Tier-1 audience, 8:00+) × audience factor (0.25× at 0% Tier-1, rising linearly to 1.00× at 100% Tier-1) × 0.72 if videos are under 8 minutes, because mid-roll ads can only run at 8:00 and longer.</span></li>
+        <li><span><b>Shorts RPM.</b> Niche Shorts base × the same audience factor. Shorts do not get a mid-roll boost.</span></li>
+        <li><span><b>Blend.</b> Long-form share × long-form RPM + Shorts share × Shorts RPM = your blended RPM.</span></li>
+        <li><span><b>Payout.</b> Views ÷ 1,000 × RPM. The breakdown also shows the implied gross before YouTube's cut — long-form revenue ÷ 0.55 + Shorts revenue ÷ 0.45 — so the 45% / 55% split is visible in cash, not just in a footnote.</span></li>
+        <li><span><b>Other income.</b> Sponsorships and affiliate money you enter are paid directly to you with no YouTube cut, and are added after the split.</span></li>
+        <li><span><b>Goal in reverse.</b> (Monthly goal − other income) ÷ blended RPM × 1,000 = views you need each month. The all-long-form row shows how many views the same goal takes with no Shorts dilution.</span></li>
+      </ol>
+      <p class="tip">Estimates are in USD and assume an ad-supported, monetized channel. They do not include YouTube Premium watch-time revenue, memberships or Super Chat.</p>
+    </section>
+
+    <section class="card prose">
+      <h2>2026–2027 benchmark RPM by niche</h2>
+      <p>Base rates assume a Tier-1 audience (US, UK, Canada, Australia) and long-form videos of 8 minutes or more with mid-roll ads. Use the Tier-1 slider to scale down for a more global audience.</p>
+      <div class="tblwrap">
+        <table>
+          <caption class="muted-sm" style="caption-side:bottom;text-align:left;padding:8px 12px">Planning benchmarks, USD · per 1,000 views · Tier-1 audience · 8:00+ long-form</caption>
+          <thead><tr><th>Niche</th><th class="n">Base long-form RPM</th><th class="n">Base Shorts RPM</th><th class="n">1M long-form views</th></tr></thead>
+          <tbody>
+            <tr><td>Finance &amp; Business</td><td class="n">$12.00</td><td class="n">$0.32</td><td class="n">$12,000</td></tr>
+            <tr><td>Tech &amp; SaaS</td><td class="n">$9.00</td><td class="n">$0.28</td><td class="n">$9,000</td></tr>
+            <tr><td>Education &amp; How-to</td><td class="n">$6.50</td><td class="n">$0.22</td><td class="n">$6,500</td></tr>
+            <tr><td>Health &amp; Fitness</td><td class="n">$5.00</td><td class="n">$0.18</td><td class="n">$5,000</td></tr>
+            <tr><td>Travel</td><td class="n">$5.00</td><td class="n">$0.18</td><td class="n">$5,000</td></tr>
+            <tr><td>Lifestyle &amp; Vlog</td><td class="n">$4.00</td><td class="n">$0.15</td><td class="n">$4,000</td></tr>
+            <tr><td>Food &amp; Cooking</td><td class="n">$3.50</td><td class="n">$0.13</td><td class="n">$3,500</td></tr>
+            <tr><td>Gaming</td><td class="n">$3.00</td><td class="n">$0.10</td><td class="n">$3,000</td></tr>
+            <tr><td>News &amp; Politics</td><td class="n">$3.00</td><td class="n">$0.14</td><td class="n">$3,000</td></tr>
+            <tr><td>Entertainment &amp; Comedy</td><td class="n">$2.50</td><td class="n">$0.10</td><td class="n">$2,500</td></tr>
+            <tr><td>Music</td><td class="n">$1.50</td><td class="n">$0.25</td><td class="n">$1,500</td></tr>
+            <tr><td>Kids &amp; Family</td><td class="n">$1.00</td><td class="n">$0.06</td><td class="n">$1,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><b>Reality check.</b> Measured channel data runs lower than headline CPM guides, because ad load varies by channel. In AIR Media-Tech's 300-channel Studio study (May 2025 – May 2026), the all-channel median long-form RPM was <b>$2.30</b>, with Education &amp; Science at $10.22, Transport $5.69, Lifestyle $2.98, Gaming $2.05 and Kids &amp; Teens $0.33; Business &amp; Finance came in at $2.01 on a small sample of three channels. Treat the table above as a <em>planning ceiling</em> for a well-monetized Tier-1 channel, and replace it with your own Studio RPM once you have 28 days of revenue data.</p>
+    </section>
+
+    <section class="card prose">
+      <h2>Why Tier-1 viewers pay 4–12× more</h2>
+      <p>Advertisers bid the most for viewers in the US, UK, Canada and Australia. The gap is far wider than most creators expect — and Shorts show the same pattern.</p>
+      <div class="tblwrap">
+        <table>
+          <caption class="muted-sm" style="caption-side:bottom;text-align:left;padding:8px 12px">Long-video advertiser CPM (2024 uploads, one how-to channel) and 2025 Shorts RPM (AIR Media-Tech network data)</caption>
+          <thead><tr><th>Country</th><th class="n">Long-video CPM</th><th class="n">Shorts RPM</th></tr></thead>
+          <tbody>
+            <tr><td>United States</td><td class="n">$11.95</td><td class="n">$0.328</td></tr>
+            <tr><td>Australia</td><td class="n">$8.93</td><td class="n">$0.193</td></tr>
+            <tr><td>United Kingdom</td><td class="n">$7.60</td><td class="n">$0.166</td></tr>
+            <tr><td>Canada</td><td class="n">$6.65</td><td class="n">$0.165</td></tr>
+            <tr><td>Germany</td><td class="n">$6.43</td><td class="n">$0.163</td></tr>
+            <tr><td>Japan</td><td class="n">$3.41</td><td class="n">$0.144</td></tr>
+            <tr><td>South Korea</td><td class="n">$2.91</td><td class="n">$0.185</td></tr>
+            <tr><td>Brazil</td><td class="n">$1.33</td><td class="n">$0.045</td></tr>
+            <tr><td>India</td><td class="n">$0.96</td><td class="n">$0.008</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>CPM is per 1,000 impressions before YouTube's cut; RPM is what the creator keeps per 1,000 views. Moving from a 40% Tier-1 audience to 100% lifts the modeled RPM by about 1.8× (audience factor 0.55× → 1.00×), which is often a bigger swing than changing niche.</p>
+    </section>
+
+    <section class="card prose">
+      <h2>What this estimate leaves out</h2>
+      <ul>
+        <li><b>YouTube Premium and fan funding.</b> Real Studio RPM bundles ads with Premium watch time, memberships, Super Chat and Super Stickers. This tool models ad revenue plus whatever sponsorships you enter.</li>
+        <li><b>Seasonality.</b> Advertiser budgets peak in Q4 (October–December) and fall in January. A 12-month average hides both.</li>
+        <li><b>Ad load by channel.</b> The share of views that show an ad ranged from 32% (Kids) to 61% (Lifestyle) in the 300-channel study. Your own ad load moves RPM more than any slider here.</li>
+        <li><b>Music licensing on Shorts.</b> Using one licensed track sends half of that Short's allocated share to rights holders; two tracks, two-thirds.</li>
+        <li><b>Demonetized or made-for-kids videos.</b> Made-for-kids videos cannot show personalized ads and earn a fraction of the rates above (Kids median RPM: $0.33).</li>
+        <li><b>Taxes, withholding and currency.</b> AdSense pays in USD; local tax rules and exchange rates are yours to apply.</li>
+      </ul>
+      <p>For a rough number in under a minute, it gets you within a sensible band. For a budget or a loan application, use your Studio Revenue tab average over the last 28 days.</p>
+    </section>
+
+    <section class="card prose faq">
+      <h2>Questions people ask</h2>
+      <details>
+        <summary>What is a good RPM on YouTube in 2026?</summary>
+        <p>It depends on niche and audience. Planning benchmarks in this calculator run from about $1.50 (Music, Tier-1 audience, 8:00+ videos) up to $12.00 (Finance &amp; Business). Measured medians from 300 monetized channels in AIR Media-Tech's 2025–2026 Studio study were lower — all-channel median $2.30, Education &amp; Science $10.22, Kids &amp; Teens $0.33 — because not every view shows an ad. Use a range for planning, then check YouTube Studio → Revenue for your own RPM.</p>
+      </details>
+      <details>
+        <summary>How much does YouTube keep from ad revenue?</summary>
+        <p>On long-form videos, creators keep 55% of net ad revenue and YouTube keeps 45%. On Shorts, ads run in the Shorts feed pool: you get 45% of your allocated share and YouTube keeps 55%. Sponsorships and affiliate income paid directly to you are not subject to this cut.</p>
+      </details>
+      <details>
+        <summary>How much do YouTube Shorts pay per 1,000 views?</summary>
+        <p>Typically $0.01–$0.33 per 1,000 engaged views depending on country and niche. In AIR Media-Tech's 2025 data, US Shorts RPM averaged $0.328, the UK $0.166, and India $0.008. Most niches land at 3%–14% of their long-form RPM; Music is the exception because Content ID pays rights holders when Shorts use their music.</p>
+      </details>
+      <details>
+        <summary>Why is my RPM lower than my CPM × 55%?</summary>
+        <p>Because RPM is per 1,000 views and CPM is per 1,000 ad impressions. Many views never see an ad — the median channel in the 300-channel study monetized 53% of its views — so the creator's share of CPM, adjusted for unfilled impressions, lands well below 55% of the headline CPM.</p>
+      </details>
+      <details>
+        <summary>Do videos under 8 minutes earn less?</summary>
+        <p>Yes, usually. Mid-roll ads can only be placed on videos 8 minutes or longer, and they are the largest ad slot on most long videos. The calculator applies a 0.72 multiplier to long-form RPM when you pick "Under 8:00" to reflect pre-roll and post-roll only.</p>
+      </details>
+      <details>
+        <summary>Does YouTube pay more if my audience is in the US, UK, Canada or Australia?</summary>
+        <p>Yes. Advertisers bid the most in those markets: median long-video CPM was $11.95 in the US versus $0.96 in India and $1.33 in Brazil in the 2024 dataset. The Tier-1 share slider moves the modeled RPM from 0.25× (0% Tier-1) to 1.00× (100% Tier-1).</p>
+      </details>
+      <details>
+        <summary>How many views do I need to make $5,000 a month?</summary>
+        <p>Monthly views = (goal − other income) ÷ blended RPM × 1,000. At the default mix — Finance &amp; Business, 40% Tier-1, 25% Shorts, 8:00+ videos — the blended RPM is about $4.99, so $5,000 a month takes roughly 1,001,000 views, or about 33,400 a day. The calculator computes this from your own niche, audience mix and Shorts ratio.</p>
+      </details>
+      <details>
+        <summary>Does this calculator include YouTube Premium, memberships and Super Chat?</summary>
+        <p>No. It models ad revenue (long-form and Shorts) plus the sponsorships and affiliate amount you enter. Studio's headline RPM also includes Premium watch-time revenue, memberships and Super Chat, so your real Studio RPM may come out a little higher than the ad-only estimate here.</p>
+      </details>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <p><b>TubeMath</b> — free calculators for video creators.</p>
+      <p class="muted-sm">Estimates only, for 2026–2027 planning, in USD. Benchmarks are compiled from public creator-economy studies (AIR Media-Tech 2025–2026 channel data, Digiday creator interviews, published CPM tables) and YouTube's published revenue-share terms. Not financial advice — your YouTube Studio revenue report is the source of truth for your channel.</p>
+    </div>
+    <div class="muted-sm">Last updated December 20, 2026</div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "YouTube RPM & AdSense Revenue Calculator 2026–2027",
+      "url": "https://dealbaek89.github.io/youtube-rpm-calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Estimate YouTube RPM and AdSense income for 2026–2027 from monthly views, long-form vs Shorts share, niche, Tier-1 audience share and video length, plus the views needed to reach a monthly income goal.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": "Long-form and Shorts RPM, YouTube 55/45 revenue share, Tier-1 vs global audience mix, mid-roll 8-minute effect, sponsorships and affiliate income, goal-to-views reverse calculator"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a good RPM on YouTube in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It depends on niche and audience. Planning benchmarks in this calculator run from about $1.50 (Music, Tier-1 audience, 8:00+ videos) up to $12.00 (Finance & Business). Measured medians from 300 monetized channels in AIR Media-Tech's 2025–2026 Studio study were lower, with an all-channel median of $2.30, because not every view shows an ad. Check YouTube Studio Revenue for your own RPM." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does YouTube keep from ad revenue?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On long-form videos, creators keep 55% of net ad revenue and YouTube keeps 45%. On Shorts, you get 45% of your allocated share of the Shorts ad pool and YouTube keeps 55%. Sponsorships and affiliate income paid directly to you are not subject to this cut." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do YouTube Shorts pay per 1,000 views?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Typically $0.01 to $0.33 per 1,000 engaged views depending on country and niche. In AIR Media-Tech's 2025 data, US Shorts RPM averaged $0.328, the UK $0.166 and India $0.008. Most niches land at 3% to 14% of their long-form RPM." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my RPM lower than my CPM × 55%?",
+          "acceptedAnswer": { "@type": "Answer", "text": "RPM is per 1,000 views while CPM is per 1,000 ad impressions. Many views never see an ad; the median channel in the 300-channel study monetized 53% of its views, so the creator's share of CPM lands well below 55% of the headline CPM." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do videos under 8 minutes earn less?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Usually yes. Mid-roll ads can only be placed on videos 8 minutes or longer, and they are the largest ad slot on most long videos. The calculator applies a 0.72 multiplier to long-form RPM for videos under 8:00." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does YouTube pay more if my audience is in the US, UK, Canada or Australia?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Median long-video CPM was $11.95 in the US versus $0.96 in India and $1.33 in Brazil in the 2024 dataset used here. The Tier-1 audience slider moves the modeled RPM from 0.25x at 0% Tier-1 to 1.00x at 100% Tier-1." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many views do I need to make $5,000 a month?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Monthly views equals (goal minus other income) divided by blended RPM times 1,000. At the default mix the blended RPM is about $4.99, so $5,000 a month takes roughly 1,001,000 views, or about 33,400 a day." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator include YouTube Premium, memberships and Super Chat?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. It models ad revenue from long-form and Shorts plus the sponsorships and affiliate amount you enter. Studio's headline RPM also includes Premium watch-time revenue, memberships and Super Chat, so real Studio RPM may be slightly higher." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ==ENGINE START== */
+  var YEAR = '2026–2027';
+
+  var NICHES = {
+    finance:       { name: 'Finance & Business',      longRpm: 12.00, shortRpm: 0.32 },
+    tech:          { name: 'Tech & SaaS',             longRpm: 9.00,  shortRpm: 0.28 },
+    education:     { name: 'Education & How-to',      longRpm: 6.50,  shortRpm: 0.22 },
+    health:        { name: 'Health & Fitness',        longRpm: 5.00,  shortRpm: 0.18 },
+    travel:        { name: 'Travel',                  longRpm: 5.00,  shortRpm: 0.18 },
+    lifestyle:     { name: 'Lifestyle & Vlog',        longRpm: 4.00,  shortRpm: 0.15 },
+    food:          { name: 'Food & Cooking',          longRpm: 3.50,  shortRpm: 0.13 },
+    gaming:        { name: 'Gaming',                  longRpm: 3.00,  shortRpm: 0.10 },
+    news:          { name: 'News & Politics',         longRpm: 3.00,  shortRpm: 0.14 },
+    entertainment: { name: 'Entertainment & Comedy',  longRpm: 2.50,  shortRpm: 0.10 },
+    music:         { name: 'Music',                   longRpm: 1.50,  shortRpm: 0.25 },
+    kids:          { name: 'Kids & Family',           longRpm: 1.00,  shortRpm: 0.06 }
+  };
+
+  var LONG_SHARE = 0.55;    // creator's share of long-form ad revenue (YouTube keeps 45%)
+  var SHORTS_SHARE = 0.45;  // creator's share of allocated Shorts pool (YouTube keeps 55%)
+  var GEO_FLOOR = 0.25;     // relative RPM at 0% Tier-1 audience, 1.00 at 100%
+  var UNDER8_FACTOR = 0.72; // no mid-roll ads on videos under 8 minutes
+
+  function clamp(v, lo, hi) {
+    v = Number(v);
+    if (!isFinite(v)) return lo;
+    return Math.min(hi, Math.max(lo, v));
+  }
+
+  function calc(input) {
+    var key = NICHES[input.niche] ? input.niche : 'finance';
+    var n = NICHES[key];
+    var views = clamp(input.views, 0, 1e12);
+    var shortsShare = clamp(input.shorts, 0, 100) / 100;
+    var tier1Share = clamp(input.tier1, 0, 100) / 100;
+    var under8 = input.len === 'under8';
+    var midrollFactor = under8 ? UNDER8_FACTOR : 1;
+    var bonus = clamp(input.bonus, 0, 1e9);
+    var goal = clamp(input.goal, 0, 1e12);
+
+    var geo = GEO_FLOOR + (1 - GEO_FLOOR) * tier1Share;
+    var longRpm = n.longRpm * geo * midrollFactor;
+    var shortRpm = n.shortRpm * geo;
+    var blendedRpm = longRpm * (1 - shortsShare) + shortRpm * shortsShare;
+
+    var longViews = views * (1 - shortsShare);
+    var shortViews = views * shortsShare;
+    var longRevenue = longViews / 1000 * longRpm;
+    var shortRevenue = shortViews / 1000 * shortRpm;
+    var adMonth = longRevenue + shortRevenue;
+    var adYear = adMonth * 12;
+    var totalMonth = adMonth + bonus;
+    var totalYear = totalMonth * 12;
+
+    // Implied advertiser-side value before YouTube's revenue share.
+    var grossMonth = longRevenue / LONG_SHARE + shortRevenue / SHORTS_SHARE;
+    var cutMonth = grossMonth - adMonth;
+
+    var goalRemaining = Math.max(0, goal - bonus);
+    var goalViews = blendedRpm > 0 ? goalRemaining / blendedRpm * 1000 : 0;
+    var goalViewsLong = longRpm > 0 ? goalRemaining / longRpm * 1000 : 0;
+
+    return {
+      niche: key, nicheName: n.name,
+      views: views, shortsShare: shortsShare, tier1Share: tier1Share, under8: under8,
+      geo: geo, midrollFactor: midrollFactor,
+      longRpm: longRpm, shortRpm: shortRpm, blendedRpm: blendedRpm,
+      longViews: longViews, shortViews: shortViews,
+      longRevenue: longRevenue, shortRevenue: shortRevenue,
+      adMonth: adMonth, adYear: adYear,
+      bonus: bonus, totalMonth: totalMonth, totalYear: totalYear,
+      grossMonth: grossMonth, cutMonth: cutMonth,
+      per100k: blendedRpm * 100, per1m: blendedRpm * 1000,
+      goal: goal, goalRemaining: goalRemaining, goalViews: goalViews, goalViewsLong: goalViewsLong,
+      longRevShare: adMonth > 0 ? longRevenue / adMonth : 0,
+      shortRevShare: adMonth > 0 ? shortRevenue / adMonth : 0
+    };
+  }
+  /* ==ENGINE END== */
+
+  // ---------------- formatting ----------------
+  var USD0 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  var USD2 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function usd(v) { if (!isFinite(v)) v = 0; return USD0.format(v); }
+  function usd2(v) { if (!isFinite(v)) v = 0; return USD2.format(v); }
+  function fmtInt(v) {
+    if (!isFinite(v)) v = 0;
+    return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function pct1(v) { return (v * 100).toFixed(1) + '%'; }
+
+  // ---------------- ui ----------------
+  var $ = function (id) { return document.getElementById(id); };
+  var NUM_FIELDS = ['views', 'shorts', 'tier1', 'bonus'];
+  var DEFAULTS = { views: 250000, shorts: 25, tier1: 40, niche: 'finance', len: 'long', bonus: 0, goal: 5000 };
+
+  function readState() {
+    return {
+      views: Math.max(0, Number($('views').value) || 0),
+      shorts: Math.min(100, Math.max(0, Number($('shorts').value) || 0)),
+      niche: $('niche').value,
+      tier1: Math.min(100, Math.max(0, Number($('tier1').value) || 0)),
+      len: $('len').value,
+      bonus: Math.max(0, Number($('bonus').value) || 0),
+      goal: Math.max(0, Number($('goal').value) || 0)
+    };
+  }
+
+  function paintRange(input) {
+    var min = Number(input.min) || 0;
+    var max = Number(input.max) || 100;
+    var v = Math.min(max, Math.max(min, Number(input.value) || 0));
+    input.style.setProperty('--p', ((v - min) / (max - min) * 100) + '%');
+  }
+
+  function syncPair(numberEl, rangeEl) {
+    var v = Math.max(0, Number(numberEl.value) || 0);
+    rangeEl.value = Math.min(Number(rangeEl.max) || v, v);
+    paintRange(rangeEl);
+  }
+
+  var lastSummary = '';
+
+  function render() {
+    var s = readState();
+    var r = calc(s);
+
+    $('estMonth').textContent = usd(r.adMonth);
+    $('viewsEcho').textContent = fmtInt(s.views);
+    $('rpmBadge').textContent = usd2(r.blendedRpm) + ' RPM';
+    $('perYear').textContent = usd(r.adYear);
+    $('per100k').textContent = usd2(r.per100k);
+    $('per1m').textContent = usd(r.per1m);
+    $('totalMonth').textContent = usd(r.totalMonth);
+
+    $('barLong').style.width = (r.longRevShare * 100).toFixed(1) + '%';
+    $('barShort').style.width = (r.shortRevShare * 100).toFixed(1) + '%';
+    $('keyLong').textContent = 'Long-form ' + (r.longRevShare * 100).toFixed(1) + '%';
+    $('keyShort').textContent = 'Shorts ' + (r.shortRevShare * 100).toFixed(1) + '%';
+
+    $('vLongViews').textContent = fmtInt(r.longViews);
+    $('vLongRpm').textContent = usd2(r.longRpm);
+    $('vLongRev').textContent = usd(r.longRevenue);
+    $('vShortViews').textContent = fmtInt(r.shortViews);
+    $('vShortRpm').textContent = usd2(r.shortRpm);
+    $('vShortRev').textContent = usd(r.shortRevenue);
+    $('vGross').textContent = usd(r.grossMonth);
+    $('vCut').textContent = '− ' + usd(r.cutMonth);
+    $('vNet').textContent = usd(r.adMonth);
+    $('rowBonus').hidden = r.bonus <= 0;
+    $('vBonus').textContent = usd(r.bonus);
+    $('vTotal').textContent = usd(r.totalMonth);
+    $('vGoalLabel').textContent = usd(r.goal);
+    $('vGoalViews').textContent = r.goal > 0 ? fmtInt(r.goalViews) : '—';
+    $('rowGoalLong').hidden = !(r.goal > 0 && r.shortViews > 0);
+    $('vGoalLong').textContent = r.goal > 0 ? fmtInt(r.goalViewsLong) : '—';
+
+    // ---------------- contextual notes ----------------
+    var notes = [];
+    if (s.views === 0) {
+      notes.push({ cls: '', html: 'Add your monthly views on the left to see a real estimate. The default example uses <b>250,000</b> monthly views and a <b>25%</b> Shorts share.' });
+    }
+    if (r.shortsShare >= 0.5 && s.views > 0) {
+      notes.push({ cls: 'alert', html: 'Shorts are <b>' + Math.round(r.shortsShare * 100) + '%</b> of your views but only <b>' + (r.shortRevShare * 100).toFixed(1) + '%</b> of your ad revenue — Shorts usually pay 3%–14% of the long-form RPM in the same niche.' });
+    }
+    if (r.under8 && s.views > 0) {
+      notes.push({ cls: 'alert', html: 'Videos under <b>8:00</b> cannot run mid-roll ads, so the modeled long-form RPM is <b>28% lower</b> (pre-roll and post-roll only).' });
+    }
+    if (r.tier1Share >= 0.7) {
+      notes.push({ cls: '', html: 'A Tier-1-heavy audience (<b>' + Math.round(r.tier1Share * 100) + '%</b> from the US, UK, Canada and Australia) puts the modeled RPM at <b>' + pct1(r.geo) + '</b> of the Tier-1 benchmark.' });
+    } else if (r.tier1Share <= 0.15 && s.views > 0) {
+      notes.push({ cls: '', html: 'With only <b>' + Math.round(r.tier1Share * 100) + '%</b> Tier-1 viewers, the modeled RPM is <b>' + pct1(r.geo) + '</b> of the Tier-1 benchmark — CPMs in many countries run 3–12× lower.' });
+    }
+    if (r.bonus > 0 && r.adMonth > 0) {
+      notes.push({ cls: '', html: 'Sponsorships and affiliates add <b>' + usd(r.bonus) + '/mo</b> — <b>' + (r.bonus / r.adMonth * 100).toFixed(0) + '%</b> on top of AdSense, with no YouTube cut.' });
+    }
+    if (r.goal > 0) {
+      if (r.goalRemaining === 0) {
+        notes.push({ cls: '', html: 'Your sponsorships and affiliates already cover the <b>' + usd(r.goal) + '/mo</b> goal — AdSense is extra on top.' });
+      } else {
+        notes.push({ cls: '', html: 'For <b>' + usd(r.goal) + '/mo</b> from ads you need about <b>' + fmtInt(r.goalViews) + '</b> views a month (≈ <b>' + fmtInt(r.goalViews / 30) + '</b> a day) at the current mix.' });
+      }
+    }
+    if (r.bonus === 0 && r.adMonth > 0) {
+      notes.push({ cls: '', html: 'This estimate counts AdSense only. Brand deals, affiliate links and memberships go in the sponsorships &amp; affiliates field above.' });
+    }
+    $('notes').innerHTML = notes.map(function (n) {
+      return '<div class="note ' + n.cls + '">' + n.html + '</div>';
+    }).join('');
+
+    lastSummary = 'YouTube RPM ' + YEAR + ' — ' + fmtInt(s.views) + ' views/mo (' + Math.round(r.shortsShare * 100) + '% Shorts), blended RPM ' + usd2(r.blendedRpm) +
+      ': AdSense ' + usd(r.adMonth) + '/mo (' + usd(r.adYear) + '/yr)' +
+      (r.bonus > 0 ? ', other income ' + usd(r.bonus) + '/mo, total ' + usd(r.totalMonth) + '/mo' : '') +
+      '. Per 1M views ' + usd(r.per1m) + '. Goal ' + usd(r.goal) + '/mo needs ' + fmtInt(r.goalViews) + ' views/mo.';
+  }
+
+  NUM_FIELDS.forEach(function (id) {
+    $(id).addEventListener('input', function () {
+      syncPair($(id), $(id + 'Range'));
+      render();
+    });
+    $(id + 'Range').addEventListener('input', function () {
+      $(id).value = $(id + 'Range').value;
+      paintRange($(id + 'Range'));
+      render();
+    });
+  });
+  $('niche').addEventListener('change', render);
+  $('len').addEventListener('change', render);
+  $('goal').addEventListener('input', render);
+
+  $('copyBtn').addEventListener('click', function () {
+    var btn = this;
+    var done = function () {
+      btn.textContent = 'Copied';
+      setTimeout(function () { btn.textContent = 'Copy my numbers'; }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, done);
+    } else {
+      var t = document.createElement('textarea');
+      t.value = lastSummary;
+      document.body.appendChild(t);
+      t.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(t);
+      done();
+    }
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    $('views').value = DEFAULTS.views; $('shorts').value = DEFAULTS.shorts;
+    $('niche').value = DEFAULTS.niche; $('tier1').value = DEFAULTS.tier1;
+    $('len').value = DEFAULTS.len; $('bonus').value = DEFAULTS.bonus; $('goal').value = DEFAULTS.goal;
+    NUM_FIELDS.forEach(function (id) { syncPair($(id), $(id + 'Range')); });
+    render();
+  });
+
+  NUM_FIELDS.forEach(function (id) { syncPair($(id), $(id + 'Range')); });
+  render();
+})();
+</script>
+</body>
+</html>
