@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1099 Tax Calculator 2026 &amp; 2027 — Self-Employment Tax, QBI &amp; Quarterly Estimates</title>
+<meta name="description" content="Free 1099 tax calculator for 2026 and 2027. Enter your freelance income and expenses to get self-employment tax, QBI deduction, federal income tax, take-home pay, your balance due and the exact quarterly estimate to send the IRS. No sign-up, nothing stored.">
+<meta name="keywords" content="1099 tax calculator, self employment tax calculator, 2026 tax calculator, 2027 tax calculator, freelance tax calculator, quarterly estimated taxes, QBI deduction calculator, 1099 freelancer taxes, independent contractor tax, SE tax 15.3%, how much to set aside for taxes">
+<meta name="theme-color" content="#08080d">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dealbaek89.github.io/1099-tax-calculator/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dealbaek Lab · 1099 Tax Calculator">
+<meta property="og:title" content="1099 Tax Calculator 2026 &amp; 2027 — What You Really Owe">
+<meta property="og:description" content="Self-employment tax, QBI deduction, federal income tax, take-home pay and your quarterly IRS estimate — computed live in your browser for tax years 2026 and 2027.">
+<meta property="og:url" content="https://dealbaek89.github.io/1099-tax-calculator/">
+<meta property="og:image" content="https://dealbaek89.github.io/assets/og-1099.png">
+<meta property="og:image:alt" content="1099 Tax Calculator 2026–2027 — Dealbaek Lab">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="1099 Tax Calculator 2026 &amp; 2027 — What You Really Owe">
+<meta name="twitter:description" content="Freelance income in, real federal tax out: SE tax, QBI, brackets, take-home and quarterly estimates. Free, no sign-up.">
+<meta name="twitter:image" content="https://dealbaek89.github.io/assets/og-1099.png">
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6324500821646919" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "1099 Tax Calculator 2026 & 2027",
+  "url": "https://dealbaek89.github.io/1099-tax-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "description": "Free calculator for US 1099 freelancers and independent contractors: self-employment tax, QBI deduction, federal income tax, child tax credit, take-home pay and quarterly estimated tax payments for tax years 2026 and 2027.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Self-employment tax (15.3% on 92.35% of net profit) with the Social Security wage base",
+    "Section 199A QBI deduction with the 2026 $400 minimum",
+    "2026 and 2027 federal bracket tables",
+    "Child tax credit and credit for other dependents with phase-out",
+    "Additional Medicare tax",
+    "Quarterly estimated tax schedule with safe-harbor rules",
+    "SEP-IRA and Solo 401(k) contribution limits"
+  ],
+  "publisher": { "@type": "Organization", "name": "Dealbaek Lab", "url": "https://dealbaek89.github.io/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much should a 1099 worker set aside for taxes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most US freelancers should set aside 25–30% of net profit for federal tax, plus their state rate. The federal piece is self-employment tax (15.3% of 92.35% of net profit, about 14.1% of profit) minus the half-SE-tax deduction, plus income tax at your marginal bracket after the standard deduction and the 20% QBI deduction. On $85,000 of 1099 income with a few thousand dollars of business expenses, a single filer in 2026 usually lands near 21% of net profit in federal tax. Enter your own numbers above for the exact figure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the self-employment tax rate for 2026 and 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "15.3%: 12.4% for Social Security plus 2.9% for Medicare, charged on 92.35% of your net profit. The Social Security part stops at the wage base — $184,500 for 2026 and $192,300 for 2027 — while the 2.9% Medicare part has no cap. You owe nothing if net earnings from self-employment are under $400, and half of the self-employment tax is deductible against your income."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to make quarterly estimated tax payments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes if you expect to owe $1,000 or more in federal tax after withholding. The four due dates are April 15, June 15, September 15 and January 15 of the following year — for the 2027 tax year the last one moves to January 18, 2028. You avoid an underpayment penalty if your payments reach 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can a 1099 freelancer deduct?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ordinary and necessary business costs: software and subscriptions, equipment, contract labor, advertising, bank and platform fees, business miles at 72.5 cents per mile for 2026, a home office at $5 per square foot up to 300 square feet, business insurance, education, and the employer half of your own retirement contributions. The calculator also applies the deductions that are not business expenses: half of self-employment tax, self-employed health insurance, HSA contributions, and the standard or itemized deduction plus the 20% QBI deduction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the QBI deduction and the new $400 minimum?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Section 199A lets most owners of a sole proprietorship deduct up to 20% of qualified business income, capped at 20% of taxable income. The One Big Beautiful Bill Act made it permanent and, from 2026, guarantees a minimum $400 deduction for anyone with at least $1,000 of QBI in a business they materially participate in. Above the threshold ($201,750 single, $403,500 married filing jointly for 2026) the wage-and-property limits and the SSTB phase-out begin to apply, and Form 8995-A is used."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much can I put in a SEP-IRA or Solo 401(k) from 1099 income?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A SEP-IRA allows up to 25% of net self-employment earnings, which works out to 20% of net profit after the half-SE-tax deduction, capped at $72,000 for 2026 and $75,000 for 2027. A Solo 401(k) can hold more at modest incomes because it adds an employee deferral — $24,500 for 2026 and $25,500 for 2027 — on top of the same 20% employer piece, up to the same overall cap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this calculator include state tax?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Federal tax is computed in full. State income tax is shown as a separate, optional line: enter your state's effective rate and the calculator multiplies it by your adjusted gross income. Nine states have no wage income tax, and local city taxes are not modelled."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this 1099 tax calculator accurate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The bracket tables, standard deduction, Social Security wage base, child tax credit and QBI minimum come from IRS Revenue Procedure 2025-32 (tax year 2026) and Revenue Procedure 2026-35 (tax year 2027); the wage base is from the Social Security Administration. The calculator is an estimate, not tax advice: it assumes a single business, no capital gains, no AMT, no credits beyond the child tax credit and the credit for other dependents, and a full-year US resident. Always confirm with Form 1040 instructions or a tax professional before filing."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#08080d;
+    --ink-2:#0c0d14;
+    --surface:#101219;
+    --surface-2:#151827;
+    --line:rgba(232,226,214,.13);
+    --line-2:rgba(232,226,214,.28);
+    --cream:#f3ece0;
+    --muted:#a29aa9;
+    --amber:#ffb43d;
+    --amber-dim:rgba(255,180,61,.14);
+    --blue:#7aa2ff;
+    --green:#6ee7a8;
+    --red:#ff6b6b;
+    --display:"Fraunces",Georgia,serif;
+    --sans:"Space Grotesk",system-ui,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(900px 500px at 85% -10%,rgba(255,180,61,.10),transparent 70%),radial-gradient(700px 460px at 5% 8%,rgba(122,162,255,.08),transparent 70%);
+    background-repeat:no-repeat;
+  }
+  a{color:inherit}
+  .wrap{width:min(1140px,92vw);margin:0 auto}
+
+  /* ---------- top bar ---------- */
+  .topbar{position:sticky;top:0;z-index:40;background:rgba(8,8,13,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .brand{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:.55rem;white-space:nowrap}
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 14px var(--amber)}
+  .topnav{display:flex;gap:1.15rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);flex-wrap:wrap;justify-content:flex-end}
+  .topnav a{text-decoration:none}
+  .topnav a:hover{color:var(--amber)}
+  @media(max-width:720px){.topnav{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(2.4rem,6vw,4.4rem) 0 1rem}
+  .kicker{font-family:var(--mono);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);margin:0 0 1.1rem}
+  .hero h1{font-family:var(--display);font-weight:900;font-size:clamp(2.35rem,6.2vw,4.3rem);line-height:.98;letter-spacing:-.03em;margin:0 0 1.1rem}
+  .hero h1 em{font-style:italic;font-weight:400;color:var(--amber)}
+  .lede{font-size:clamp(1rem,1.6vw,1.16rem);color:#cfc7d4;max-width:62ch;margin:0}
+  .lede b{color:var(--cream);font-weight:500}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 0}
+  .chip{font-family:var(--mono);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:.35rem .7rem;color:var(--muted)}
+  .chip b{color:var(--cream);font-weight:500}
+
+  /* ---------- ad ---------- */
+  .ad-slot{margin:2rem 0;border:1px dashed var(--line);padding:.5rem;position:relative;background:rgba(243,236,224,.02)}
+  .ad-label{position:absolute;top:-.62rem;left:.9rem;background:var(--ink);padding:0 .5rem;font-family:var(--mono);font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);z-index:2}
+  .ad-ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--mono);font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:#3b3744;pointer-events:none}
+  .ad-slot ins{display:block;min-height:110px;max-height:200px;overflow:hidden;position:relative;z-index:1;border:0}
+
+  /* ---------- calculator layout ---------- */
+  .calc{margin:1rem 0 2rem;scroll-margin-top:70px}
+  .panel{background:linear-gradient(180deg,var(--surface-2),var(--surface));border:1px solid var(--line);border-radius:4px;padding:clamp(1.1rem,2.6vw,2rem);box-shadow:0 34px 80px -60px #000}
+  .panel-top{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.4rem;padding-bottom:1.1rem;border-bottom:1px solid var(--line)}
+  .panel-top h2{margin:0;font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+  .panel-top p{margin:.2rem 0 0;font-size:.8rem;color:var(--muted)}
+  .tabs{display:flex;gap:.4rem;flex-wrap:wrap}
+  .tab{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:2px;padding:.5rem .8rem;cursor:pointer;transition:.16s}
+  .tab:hover{color:var(--cream);border-color:var(--line-2)}
+  .tab[aria-selected="true"],.tab.active{background:var(--amber);border-color:var(--amber);color:#181206;font-weight:500}
+
+  .grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(1rem,2.4vw,2rem);align-items:start}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+
+  fieldset.group{border:0;border-top:1px solid var(--line);margin:0 0 1.15rem;padding:1.05rem 0 0}
+  fieldset.group:first-of-type{border-top:0;padding-top:0}
+  .legend{display:flex;align-items:baseline;gap:.6rem;font-family:var(--mono);font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);padding:0;margin-bottom:.75rem}
+  .legend span{color:var(--muted);letter-spacing:.06em;text-transform:none;font-size:.7rem;font-family:var(--sans)}
+
+  .field{margin-bottom:.85rem}
+  .field label{display:block;font-size:.82rem;color:#d7cfdd;margin-bottom:.28rem}
+  .field .hint{display:block;font-size:.7rem;color:var(--muted);margin-top:.22rem}
+  .money{position:relative}
+  .money::before{content:"$";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:.86rem;color:var(--muted);pointer-events:none}
+  .money input{padding-left:1.5rem}
+  .suffix{position:relative}
+  .suffix::after{content:attr(data-suffix);position:absolute;right:.7rem;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:.72rem;color:var(--muted);pointer-events:none}
+  input[type=number],input[type=text],select{
+    width:100%;background:rgba(8,8,13,.6);border:1px solid var(--line);border-radius:2px;color:var(--cream);
+    font-family:var(--mono);font-size:.92rem;padding:.58rem .68rem;transition:.16s;
+  }
+  input[type=number]:focus,select:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(255,180,61,.14)}
+  select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:2rem}
+  .field-pair{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  @media(max-width:420px){.field-pair{grid-template-columns:1fr}}
+
+  .checkline{display:flex;align-items:flex-start;gap:.55rem;font-size:.8rem;color:#d7cfdd;margin:.4rem 0 .2rem;cursor:pointer}
+  .checkline input{width:15px;height:15px;margin:.22rem 0 0;accent-color:var(--amber);flex:0 0 auto}
+
+  .examples{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 1.2rem}
+  .ex{font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;background:transparent;border:1px dashed var(--line-2);color:var(--muted);border-radius:999px;padding:.38rem .7rem;cursor:pointer}
+  .ex:hover{color:var(--amber);border-color:var(--amber)}
+
+  /* ---------- results ---------- */
+  .results{position:sticky;top:74px}
+  @media(max-width:900px){.results{position:static}}
+  .headline-card{background:radial-gradient(600px 240px at 80% -30%,rgba(255,180,61,.18),transparent 70%),linear-gradient(180deg,#191b26,#111219);border:1px solid var(--line-2);border-radius:3px;padding:clamp(1.1rem,2.4vw,1.6rem);position:relative;overflow:hidden}
+  .headline-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--amber)}
+  .receipt-top{display:flex;justify-content:space-between;gap:.6rem;font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
+  .big-amount{font-family:var(--display);font-weight:900;font-size:clamp(2.4rem,6vw,3.5rem);line-height:1;letter-spacing:-.035em;margin:0}
+  .big-amount.owe{color:var(--amber)}
+  .big-amount.refund{color:var(--green)}
+  .big-label{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:.55rem 0 0}
+  .verdict{display:inline-block;margin-top:.85rem;font-family:var(--mono);font-size:.63rem;letter-spacing:.16em;text-transform:uppercase;padding:.34rem .62rem;border:1px solid var(--line-2);border-radius:2px}
+  .verdict.owe{color:var(--amber);border-color:var(--amber);background:var(--amber-dim)}
+  .verdict.refund{color:var(--green);border-color:rgba(110,231,168,.5);background:rgba(110,231,168,.1)}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.15rem;border-top:1px solid var(--line);padding-top:1rem}
+  @media(max-width:430px){.kpis{grid-template-columns:1fr 1fr}}
+  .kpi .k{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:.18rem}
+  .kpi .v{font-family:var(--mono);font-size:.95rem;color:var(--cream)}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:1.1rem 1.15rem;margin-top:.9rem}
+  .card h3{margin:0 0 .85rem;font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);font-weight:500}
+  .card h3 small{display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:0;text-transform:none;color:var(--muted);letter-spacing:.02em;margin-top:.2rem}
+
+  .lines{width:100%;border-collapse:collapse;font-size:.84rem}
+  .lines td{padding:.34rem 0;border-bottom:1px dotted rgba(232,226,214,.1);vertical-align:baseline}
+  .lines tr:last-child td{border-bottom:0}
+  .lines td.amt{text-align:right;font-family:var(--mono);white-space:nowrap;padding-left:.8rem}
+  .lines td.lbl{color:#cfc7d4}
+  .lines td.lbl .sub{display:block;font-size:.7rem;color:var(--muted)}
+  .lines tr.total td{border-top:1px solid var(--line-2);border-bottom:0;padding-top:.55rem;font-weight:500;color:var(--cream)}
+  .lines tr.total td.amt{font-size:1rem;color:var(--amber)}
+  .neg{color:var(--green)}
+  .pos{color:var(--cream)}
+
+  .bracketbar{display:flex;height:8px;border-radius:99px;overflow:hidden;margin:.2rem 0 .75rem;background:rgba(243,236,224,.08)}
+  .bracketbar span{display:block;height:100%}
+  .bracket-legend{display:flex;flex-wrap:wrap;gap:.35rem .8rem;font-family:var(--mono);font-size:.62rem;color:var(--muted);margin-bottom:.5rem}
+  .bracket-legend i{display:inline-block;width:7px;height:7px;border-radius:1px;margin-right:.32rem;vertical-align:middle}
+
+  .quarter-row{display:grid;grid-template-columns:auto 1fr auto;gap:.7rem;align-items:center;padding:.5rem 0;border-bottom:1px dotted rgba(232,226,214,.1);font-size:.82rem}
+  .quarter-row:last-child{border-bottom:0}
+  .quarter-row .q{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:var(--muted)}
+  .quarter-row .d{color:#cfc7d4}
+  .quarter-row .a{font-family:var(--mono);text-align:right;white-space:nowrap}
+  .quarter-row.past{opacity:.42}
+  .quarter-row.now{background:rgba(255,180,61,.07);border-radius:2px;padding-left:.45rem;padding-right:.45rem;border-bottom-color:transparent}
+  .quarter-row.now .a{color:var(--amber)}
+
+  .tip{font-size:.78rem;color:#c6bdcf;margin:.7rem 0 0;padding-left:.8rem;border-left:2px solid var(--line-2)}
+  .tip b{color:var(--cream)}
+
+  .toggle-row{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;margin-bottom:.4rem}
+
+  /* affiliate */
+  .affil{margin-top:1rem;border:1px solid rgba(255,180,61,.34);background:linear-gradient(170deg,rgba(255,180,61,.10),rgba(255,180,61,.02));border-radius:3px;padding:1.1rem 1.15rem}
+  .affil .tag{font-family:var(--mono);font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:.45rem}
+  .affil p{margin:0 0 .9rem;font-size:.88rem;color:#d9d1e0}
+  .affil p b{color:var(--cream)}
+  .btn-affil{display:inline-flex;align-items:center;gap:.5rem;background:var(--amber);color:#181206;text-decoration:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;padding:.72rem 1rem;border-radius:2px;transition:.16s}
+  .btn-affil:hover{background:#ffc768;transform:translateY(-1px)}
+  .affil .fine{display:block;margin-top:.6rem;font-size:.64rem;color:var(--muted)}
+
+  .btn-ghost{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;background:transparent;border:1px solid var(--line-2);color:var(--muted);padding:.45rem .8rem;border-radius:2px;cursor:pointer}
+  .btn-ghost:hover{color:var(--cream);border-color:var(--amber)}
+
+  /* ---------- article ---------- */
+  article{padding:1.4rem 0 1rem}
+  article h2{font-family:var(--display);font-weight:900;font-size:clamp(1.5rem,3.2vw,2.1rem);letter-spacing:-.02em;margin:2.6rem 0 .8rem}
+  article h2 em{font-style:italic;font-weight:400;color:var(--amber)}
+  article h3{font-size:1.02rem;margin:1.6rem 0 .4rem;color:var(--cream)}
+  article p{color:#c3bac9;max-width:74ch}
+  article ul,article ol{color:#c3bac9;max-width:74ch;padding-left:1.2rem}
+  article li{margin:.3rem 0}
+  article strong{color:var(--cream)}
+  article a{color:var(--amber)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:.8rem;margin:1.3rem 0}
+  .step{border:1px solid var(--line);border-radius:3px;padding:.95rem 1rem;background:rgba(243,236,224,.02)}
+  .step .n{font-family:var(--mono);font-size:.6rem;letter-spacing:.2em;color:var(--amber)}
+  .step h4{margin:.35rem 0 .3rem;font-size:.94rem}
+  .step p{margin:0;font-size:.82rem;color:var(--muted);max-width:none}
+
+  table.plain{width:100%;border-collapse:collapse;font-size:.85rem;margin:1rem 0;color:#c9c0d0}
+  table.plain th,table.plain td{border-bottom:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+  table.plain th{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+  table.plain td.num{font-family:var(--mono);white-space:nowrap}
+
+  details.faq{border-bottom:1px solid var(--line);padding:.85rem 0}
+  details.faq summary{cursor:pointer;font-weight:500;color:var(--cream);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-family:var(--mono);color:var(--amber)}
+  details.faq[open] summary::after{content:"–"}
+  details.faq p{margin:.6rem 0 0;font-size:.87rem;color:#bcb3c2}
+
+  .disclaimer{border:1px solid var(--line);border-radius:3px;padding:1rem 1.1rem;margin:2rem 0 1rem;background:rgba(243,236,224,.02)}
+  .disclaimer p{margin:0;font-size:.78rem;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);margin-top:2rem}
+  .foot{display:flex;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;padding:1.6rem 0 2.6rem}
+  .foot p{margin:0;font-size:.8rem;color:var(--muted);max-width:52ch}
+  .foot nav{display:flex;gap:1.1rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);flex-wrap:wrap}
+  .foot nav a{text-decoration:none}
+  .foot nav a:hover{color:var(--amber)}
+
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);background:var(--cream);color:#141018;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;padding:.6rem 1rem;border-radius:2px;transition:transform .28s ease;z-index:60}
+  .toast.show{transform:translate(-50%,0)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot"></span> Dealbaek Lab</a>
+    <nav class="topnav">
+      <a href="/">Hub</a>
+      <a href="/#index">All tools</a>
+      <a href="#calc">Calculator</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="kicker">Tool 004 · Calculator · Tax years 2026 &amp; 2027</p>
+    <h1>WHAT YOU <em>REALLY</em> OWE ON 1099</h1>
+    <p class="lede">Freelance income arrives gross. The IRS takes its cut in two rounds — self-employment tax first, income tax second — and the little QBI discount in between is easy to miss. Put your numbers in and see the whole chain: <b>net profit, SE tax, AGI, brackets, take-home and the quarterly payment</b> you should actually send. Everything is computed in your browser; nothing you type leaves the page.</p>
+    <div class="hero-stats">
+      <span class="chip"><b>15.3%</b> SE tax on 92.35% of profit</span>
+      <span class="chip"><b>$184,500</b> 2026 / <b>$192,300</b> 2027 wage base</span>
+      <span class="chip"><b>$16,100</b> 2026 / <b>$16,600</b> 2027 standard deduction</span>
+      <span class="chip"><b>20%</b> QBI, now permanent</span>
+    </div>
+  </section>
+
+  <div class="ad-slot" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <span class="ad-ph" aria-hidden="true">ad space</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6324500821646919" data-ad-format="auto" data-full-width-responsive="true" data-ad-slot="8092302807"></ins>
+  </div>
+
+  <section class="calc" id="calc">
+    <div class="panel">
+      <div class="panel-top">
+        <div>
+          <h2>The 1099 tax calculator</h2>
+          <p>Results update as you type. Dollars are annual, US federal, one business, full-year resident.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Tax year">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-year="2026">2026 tax year</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-year="2027">2027 tax year</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <!-- ============ INPUTS ============ -->
+        <form id="tax-form" autocomplete="off" novalidate>
+          <div class="examples" aria-label="Load an example">
+            <button type="button" class="ex" data-ex="starter">Full-time freelancer · $85k</button>
+            <button type="button" class="ex" data-ex="sidegig">Side gig · $25k + W-2</button>
+            <button type="button" class="ex" data-ex="creator">Creator · $180k, family</button>
+          </div>
+
+          <fieldset class="group">
+            <legend class="legend">01 · Your business <span>Schedule C</span></legend>
+
+            <div class="field">
+              <label for="gross">1099 / freelance income received</label>
+              <div class="money"><input id="gross" type="number" inputmode="decimal" min="0" step="100" value="85000"></div>
+              <span class="hint">Gross payments from clients and platforms before fees and expenses.</span>
+            </div>
+
+            <div class="field-pair">
+              <div class="field">
+                <label for="miles">Business miles driven</label>
+                <div class="suffix" data-suffix="mi"><input id="miles" type="number" inputmode="decimal" min="0" step="50" value="1800"></div>
+                <span class="hint" id="milehint">At 72.5¢ per mile</span>
+              </div>
+              <div class="field">
+                <label for="sqft">Home office (sq ft)</label>
+                <div class="suffix" data-suffix="ft²"><input id="sqft" type="number" inputmode="decimal" min="0" max="300" step="5" value="120"></div>
+                <span class="hint">Simplified method, $5/ft² up to 300</span>
+              </div>
+            </div>
+
+            <div class="field-pair">
+              <div class="field">
+                <label for="equip">Equipment &amp; software</label>
+                <div class="money"><input id="equip" type="number" inputmode="decimal" min="0" step="100" value="3000"></div>
+                <span class="hint">Deducted in full this year</span>
+              </div>
+              <div class="field">
+                <label for="otherexp">Other business expenses</label>
+                <div class="money"><input id="otherexp" type="number" inputmode="decimal" min="0" step="100" value="2500"></div>
+                <span class="hint">Contractors, ads, fees, insurance</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="group">
+            <legend class="legend">02 · Other income &amp; adjustments <span>Form 1040 lines</span></legend>
+
+            <div class="field">
+              <label for="wages">W-2 wages (you + spouse if joint)</label>
+              <div class="money"><input id="wages" type="number" inputmode="decimal" min="0" step="100" value="0"></div>
+              <span class="hint">Counts toward the Social Security wage base and the additional Medicare threshold.</span>
+            </div>
+
+            <div class="field-pair">
+              <div class="field">
+                <label for="health">Self-employed health insurance</label>
+                <div class="money"><input id="health" type="number" inputmode="decimal" min="0" step="100" value="0"></div>
+              </div>
+              <div class="field">
+                <label for="hsa">HSA contribution</label>
+                <div class="money"><input id="hsa" type="number" inputmode="decimal" min="0" step="100" value="0"></div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="retire">Retirement contribution (SEP / Solo 401(k))</label>
+              <div class="money"><input id="retire" type="number" inputmode="decimal" min="0" step="500" value="0"></div>
+              <span class="hint" id="retire-hint">Deductible maximum for you: —</span>
+            </div>
+          </fieldset>
+
+          <fieldset class="group">
+            <legend class="legend">03 · Household <span>Deductions &amp; credits</span></legend>
+
+            <div class="field">
+              <label for="status">Filing status</label>
+              <select id="status">
+                <option value="single" selected>Single</option>
+                <option value="mfj">Married filing jointly</option>
+                <option value="mfs">Married filing separately</option>
+                <option value="hoh">Head of household</option>
+              </select>
+            </div>
+
+            <div class="field-pair">
+              <div class="field">
+                <label for="kids">Children under 17</label>
+                <div class="suffix" data-suffix="kids"><input id="kids" type="number" inputmode="numeric" min="0" max="10" step="1" value="0"></div>
+                <span class="hint" id="ctc-hint">$2,200 each for 2026</span>
+              </div>
+              <div class="field">
+                <label for="others">Other dependents</label>
+                <div class="suffix" data-suffix="ppl"><input id="others" type="number" inputmode="numeric" min="0" max="10" step="1" value="0"></div>
+                <span class="hint">$500 credit each</span>
+              </div>
+            </div>
+
+            <div class="field-pair">
+              <div class="field">
+                <label for="itemized">Itemized deductions</label>
+                <div class="money"><input id="itemized" type="number" inputmode="decimal" min="0" step="100" value="0"></div>
+                <span class="hint">Use whichever is larger — mortgage interest, state taxes, charity</span>
+              </div>
+              <div class="field">
+                <label for="staterate">State income tax rate</label>
+                <div class="suffix" data-suffix="%"><input id="staterate" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="0"></div>
+                <span class="hint">Optional, applied to AGI</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="group">
+            <legend class="legend">04 · Payments already made <span>Safe harbor</span></legend>
+
+            <div class="field-pair">
+              <div class="field">
+                <label for="withheld">Federal tax withheld</label>
+                <div class="money"><input id="withheld" type="number" inputmode="decimal" min="0" step="100" value="0"></div>
+                <span class="hint">From W-2 or 1099 withholding</span>
+              </div>
+              <div class="field">
+                <label for="paid">Estimated payments made</label>
+                <div class="money"><input id="paid" type="number" inputmode="decimal" min="0" step="100" value="0"></div>
+                <span class="hint">1040-ES sent so far this year</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="priortax">Last year's total federal tax</label>
+              <div class="money"><input id="priortax" type="number" inputmode="decimal" min="0" step="100" value="0"></div>
+              <span class="hint">From last year's return, for the 100% / 110% safe harbor.</span>
+            </div>
+
+            <label class="checkline" for="highagi">
+              <input id="highagi" type="checkbox">
+              <span>Last year's AGI was over $150,000 ($75,000 if married filing separately) — the safe harbor rises to 110%.<span class="hint" style="display:block">Required payment = the smaller of 90% of this year's tax or 100%/110% of last year's.</span></span>
+            </label>
+          </fieldset>
+
+          <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem">
+            <button type="button" class="btn-ghost" id="reset">Reset</button>
+            <button type="button" class="btn-ghost" id="copy">Copy summary</button>
+          </div>
+        </form>
+
+        <!-- ============ RESULTS ============ -->
+        <div class="results" id="results" aria-live="polite">
+          <div class="headline-card">
+            <div class="receipt-top">
+              <span id="stamp">Tax year 2026 · Single</span>
+              <span>ESTIMATE</span>
+            </div>
+            <p class="big-amount owe" id="big-amount">$0</p>
+            <p class="big-label" id="big-label">Federal tax still due</p>
+            <span class="verdict owe" id="verdict">Balance due</span>
+            <div class="kpis">
+              <div class="kpi"><span class="k">Total federal tax</span><span class="v" id="kpi-total">—</span></div>
+              <div class="kpi"><span class="k">Effective rate</span><span class="v" id="kpi-eff">—</span></div>
+              <div class="kpi"><span class="k">Keep per month</span><span class="v" id="kpi-keep">—</span></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>The chain <small>How gross income becomes taxable income</small></h3>
+            <table class="lines" id="chain"></table>
+          </div>
+
+          <div class="card">
+            <h3>Income tax by bracket <small id="bracket-sub">2026 federal rates</small></h3>
+            <div class="bracketbar" id="bracketbar"></div>
+            <div class="bracket-legend" id="bracketlegend"></div>
+            <table class="lines" id="brackets"></table>
+          </div>
+
+          <div class="card">
+            <h3>Total federal tax <small>SE tax, income tax, credits</small></h3>
+            <table class="lines" id="total-lines"></table>
+          </div>
+
+          <div class="card">
+            <h3>Quarterly estimated tax <small>1040-ES due dates</small></h3>
+            <div class="toggle-row">
+              <span class="hint" id="safe-sub" style="font-size:.72rem;color:var(--muted)">Safe harbor: 90% of this year</span>
+              <button type="button" class="btn-ghost" id="quarter-mode">Use safe harbor</button>
+            </div>
+            <div id="quarters"></div>
+            <p class="tip" id="quarter-tip"></p>
+          </div>
+
+          <div class="card">
+            <h3>Ways to shrink the bill <small>What one more deductible dollar is worth</small></h3>
+            <table class="lines" id="levers"></table>
+            <p class="tip" id="lever-tip"></p>
+          </div>
+
+          <div class="affil">
+            <span class="tag">Recommended · sponsored</span>
+            <p><b>Clients are the ceiling.</b> Most freelancers hit a wall at the number of hours they can sell. If you want a second income stream that does not trade hours for dollars, this free training on building an evergreen offer is the one we point to.</p>
+            <a class="btn-affil" href="https://perpetualincome365.convertri.com/7figure-everwebinar-registration#aff=dealbaek894f49" target="_blank" rel="sponsored noopener nofollow">Watch the free training →</a>
+            <span class="fine">Affiliate link: we may earn a commission at no extra cost to you. The calculator above is free either way.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <article id="how">
+    <h2>How the 1099 tax math <em>actually</em> works</h2>
+    <p>An employee's tax is mostly invisible: the employer withholds it, pays half the payroll tax, and hands over a W-2 in January. A 1099 worker is both employee and employer, so the same income produces a noticeably bigger bill — and a longer chain of deductions that most people never finish. This calculator runs the whole chain in order.</p>
+
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h4>Net profit</h4><p>Gross payments minus ordinary and necessary business expenses. This is the number on Schedule C line 31, and every later step uses it.</p></div>
+      <div class="step"><span class="n">02</span><h4>Self-employment tax</h4><p>15.3% of 92.35% of net profit — 12.4% Social Security up to the wage base, 2.9% Medicare on everything. Half of it becomes a deduction.</p></div>
+      <div class="step"><span class="n">03</span><h4>AGI &amp; deductions</h4><p>Subtract the half-SE-tax deduction, health insurance, HSA and retirement, then the standard or itemized deduction, then the 20% QBI deduction.</p></div>
+      <div class="step"><span class="n">04</span><h4>Brackets &amp; credits</h4><p>Only the slice of taxable income inside each bracket is taxed at that rate. Child credits come off the result, and any refundable part comes back.</p></div>
+    </div>
+
+    <h3>The self-employment tax, in one paragraph</h3>
+    <p>Take net profit × 0.9235 — the IRS pretends 7.65% of your profit was the employer's share it never actually paid, so you are not taxed on it. On that base you owe 12.4% for Social Security and 2.9% for Medicare. In 2026 the Social Security piece stops once the base reaches <strong>$184,500</strong> of combined wages and self-employment earnings; in 2027 the ceiling rises to <strong>$192,300</strong>. Medicare never stops, and above $200,000 of combined earnings ($250,000 married filing jointly) an extra 0.9% applies. The effective bite on profit is about 14.1% until you pass the wage base, and you get half of it back as an above-the-line deduction — which is why the calculator shows both the tax and the deduction.</p>
+
+    <div class="ad-slot" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <span class="ad-ph" aria-hidden="true">ad space</span>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6324500821646919" data-ad-format="auto" data-full-width-responsive="true" data-ad-slot="8092302807"></ins>
+    </div>
+
+    <h2>What changed for <em>2026</em> and 2027</h2>
+    <p>The One Big Beautiful Bill Act (July 2025) made the 2017 rate tables permanent and changed several numbers a 1099 filer feels directly. This tool uses the IRS figures from Revenue Procedure 2025-32 for 2026 and Revenue Procedure 2026-35 for 2027.</p>
+
+    <table class="plain">
+      <thead><tr><th>Item</th><th>2026</th><th>2027</th><th>Why it matters to you</th></tr></thead>
+      <tbody>
+        <tr><td>Standard deduction (single)</td><td class="num">$16,100</td><td class="num">$16,600</td><td>The first slice of AGI that is never taxed.</td></tr>
+        <tr><td>Standard deduction (joint)</td><td class="num">$32,200</td><td class="num">$33,200</td><td>Same, doubled for couples.</td></tr>
+        <tr><td>Top of the 12% bracket (single)</td><td class="num">$50,400</td><td class="num">$52,025</td><td>Where your marginal rate jumps from 12% to 22%.</td></tr>
+        <tr><td>Social Security wage base</td><td class="num">$184,500</td><td class="num">$192,300</td><td>Above it, the 12.4% part of SE tax disappears.</td></tr>
+        <tr><td>QBI deduction</td><td>20%, min $400</td><td>20%, min indexed</td><td>Free deduction on profit, now permanent.</td></tr>
+        <tr><td>QBI phase-in width</td><td class="num">$75,000 / $150,000</td><td class="num">indexed</td><td>Wider band before wage limits bite.</td></tr>
+        <tr><td>Child tax credit</td><td class="num">$2,200</td><td class="num">$2,300</td><td>Refundable portion $1,700 → $1,800.</td></tr>
+        <tr><td>401(k) deferral limit</td><td class="num">$24,500</td><td class="num">$25,500</td><td>Employee half of a Solo 401(k).</td></tr>
+        <tr><td>SEP / DC plan cap</td><td class="num">$72,000</td><td class="num">$75,000</td><td>Ceiling on the employer contribution.</td></tr>
+        <tr><td>Business mileage rate</td><td class="num">72.5¢</td><td class="num">72.5¢*</td><td>*2027 rate not yet announced at build time; edit the hint when the IRS publishes it.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Quarterly taxes without the <em>panic</em></h2>
+    <p>The US runs a pay-as-you-go system. If you owe $1,000 or more at filing time and did not pay through withholding, the IRS charges an underpayment penalty even though you paid in full on April 15. The escape hatch is a safe harbor: pay the smaller of <strong>90% of this year's tax</strong> or <strong>100% of last year's tax</strong> (110% if last year's AGI was above $150,000, or $75,000 filing separately). Pick the safe harbor and split it into four equal payments — the calculator does exactly that and tells you what is left to send in each remaining quarter.</p>
+    <table class="plain">
+      <thead><tr><th>Payment</th><th>Covers income earned</th><th>2026 tax year due</th><th>2027 tax year due</th></tr></thead>
+      <tbody>
+        <tr><td>Q1</td><td class="num">Jan – Mar</td><td class="num">Apr 15, 2026</td><td class="num">Apr 15, 2027</td></tr>
+        <tr><td>Q2</td><td class="num">Apr – May</td><td class="num">Jun 15, 2026</td><td class="num">Jun 15, 2027</td></tr>
+        <tr><td>Q3</td><td class="num">Jun – Aug</td><td class="num">Sep 15, 2026</td><td class="num">Sep 15, 2027</td></tr>
+        <tr><td>Q4</td><td class="num">Sep – Dec</td><td class="num">Jan 15, 2027</td><td class="num">Jan 18, 2028</td></tr>
+      </tbody>
+    </table>
+    <p>The quarters are not even — the second covers two months and the fourth covers four. That is a quirk of the schedule, not a mistake in the math, and it is why an annualized-income method sometimes lowers the penalty for a lumpy year.</p>
+
+    <h2>Five mistakes that cost 1099 filers <em>money</em></h2>
+    <ol>
+      <li><strong>Setting aside the wrong percentage.</strong> "20% for taxes" is the folk rule, but it ignores self-employment tax entirely. On modest profit the true federal rate lands around 20–25%; add state tax on top.</li>
+      <li><strong>Forgetting the half-SE-tax deduction.</strong> It quietly lowers AGI by thousands and most people never enter it because it is automatic on a real return.</li>
+      <li><strong>Skipping the QBI deduction.</strong> 20% of profit off taxable income is worth thousands at the 22–24% rates. From 2026 there is even a $400 minimum for small businesses.</li>
+      <li><strong>Leaving mileage on the table.</strong> At 72.5¢ a mile, 4,000 business miles is a $2,900 deduction — and the deduction also reduces SE tax, not just income tax.</li>
+      <li><strong>Ignoring the safe harbor, then paying a penalty.</strong> Matching last year's tax in four payments is often cheaper than matching this year's, especially in a growth year.</li>
+    </ol>
+
+    <h2 id="faq">1099 tax questions, <em>answered</em></h2>
+    <details class="faq" open><summary>How much should I set aside from each payment?</summary><p>The calculator's big number is split into a monthly figure, but the practical rule is per invoice: set aside the effective rate shown in the top card. Most single filers with $40,000–$120,000 of profit land between 22% and 28% federal, plus their state rate.</p></details>
+    <details class="faq"><summary>Does a 1099 filing change if I also have a W-2 job?</summary><p>Only in two ways that matter: your W-2 wages fill up the Social Security wage base first (so less of your 1099 profit pays the 12.4% piece), and withholding from the job counts toward your payments. Enter the wages in section 02 and the withheld tax in section 04 and the calculator handles both.</p></details>
+    <details class="faq"><summary>Why is my SE tax bigger than 15.3% of my profit?</summary><p>It should not be — it is 15.3% of 92.35% of profit, so about 14.13% of profit, or less once you pass the wage base. If the line looks bigger, check whether you entered a profit figure that already includes the employer-side deductions you intended to subtract.</p></details>
+    <details class="faq"><summary>Can I deduct my home office and my mileage in the same year?</summary><p>Yes. They are separate deductions: the simplified home-office method is $5 per square foot up to 300 square feet, and business miles are deductible at the standard rate. You cannot deduct commuting miles, and you cannot double-count a room you also claim as a home office and as a business storage expense.</p></details>
+    <details class="faq"><summary>What if I make an S-corp election?</summary><p>Then part of your profit becomes salary subject to payroll tax and the rest is a distribution, which can cut self-employment tax. This calculator models sole-proprietor and single-member LLC income, not S-corp payroll splits — the numbers above would overstate tax for a profitable S-corp.</p></details>
+    <details class="faq"><summary>Are platform fees deductible?</summary><p>Yes. Marketplace commissions, payment processing fees, and subscription costs are ordinary business expenses. Most platforms report gross on a 1099-NEC or 1099-K, so enter gross income and list the fees under other business expenses.</p></details>
+    <details class="faq"><summary>Is the 1099-K threshold relevant to me?</summary><p>The reporting threshold for third-party settlement organizations has bounced around through several delays; what you owe has never depended on it. Report all income whether or not a form arrives, and do not wait for a 1099-K to file.</p></details>
+    <details class="faq"><summary>How accurate is this estimate?</summary><p>Brackets, standard deduction, wage base, child credit and QBI rules come straight from the IRS and SSA publications cited below. It is still an estimate: it assumes one business, no capital gains, no AMT, a full year of US residency, and no credits other than the child tax credit and credit for other dependents. It replaces a rough guess, not a filing.</p></details>
+    <details class="faq"><summary>What about state tax?</summary><p>Nine states levy no wage income tax, and the rest range from about 1% to over 13% at the top. Enter an effective rate in section 03 to see the combined burden; the federal numbers never change from it.</p></details>
+
+    <div class="disclaimer">
+      <p><strong>Not tax advice.</strong> Figures: IRS Rev. Proc. 2025-32 (tax year 2026), IRS Rev. Proc. 2026-35 (tax year 2027), SSA contribution and benefit base (2026–2027), IRS Notice 2026-10 (2026 standard mileage rate), IRS Notice 2026-66 / IR-2026-136 (2027 retirement limits). Estimates assume a sole proprietor or single-member LLC, no capital gains, no AMT, full-year US residency, and no credits beyond the child tax credit and the credit for other dependents. State and local taxes are simplified to a flat rate. Confirm with the current Form 1040 and Schedule C instructions or a licensed tax professional before you file. Nothing you type on this page is transmitted or stored — the whole calculation runs in your browser.</p>
+    </div>
+  </article>
+
+  <footer>
+    <div class="foot">
+      <p><strong>Dealbaek Lab</strong> — static pages, real calculations, nothing tracked on our side. Part of a small hub of free tools.</p>
+      <nav>
+        <a href="/">Hub</a>
+        <a href="/korean-saju-oracle/">Saju Oracle</a>
+        <a href="/korea-tax-refund/">Korea Tax Refund</a>
+        <a href="/daily-prophecy-oracle/">Prophecy</a>
+      </nav>
+    </div>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ------------------------------------------------------------------
+     Tax year parameter tables.
+     2026: IRS Rev. Proc. 2025-32.  2027: IRS Rev. Proc. 2026-35.
+     Wage base: SSA.  Retirement caps: IRS Notice 2026-66.
+  ------------------------------------------------------------------ */
+  var YEARS = {
+    2026: {
+      brackets: {
+        single: [[12400,.10],[50400,.12],[105700,.22],[201775,.24],[256225,.32],[640600,.35],[Infinity,.37]],
+        mfj:    [[24800,.10],[100800,.12],[211400,.22],[403550,.24],[512450,.32],[768700,.35],[Infinity,.37]],
+        hoh:    [[17700,.10],[67450,.12],[105700,.22],[201750,.24],[256200,.32],[640600,.35],[Infinity,.37]],
+        mfs:    [[12400,.10],[50400,.12],[105700,.22],[201775,.24],[256225,.32],[384350,.35],[Infinity,.37]]
+      },
+      std: { single: 16100, mfj: 32200, hoh: 24150, mfs: 16100 },
+      ssBase: 184500,
+      ctc: 2200, actc: 1700, odc: 500,
+      ctcPhase: { single: 200000, hoh: 200000, mfs: 200000, mfj: 400000 },
+      addlMed: { single: 200000, hoh: 200000, mfj: 250000, mfs: 125000 },
+      qbiThreshold: { single: 201750, hoh: 201750, mfj: 403500, mfs: 201775 },
+      qbiWidth: { single: 75000, hoh: 75000, mfj: 150000, mfs: 75000 },
+      qbiMin: 400,
+      sepCap: 72000, dcCap: 72000, deferral: 24500,
+      mileage: 0.725,
+      quarters: [
+        { q: "Q1", covers: "Jan – Mar", due: "Apr 15, 2026", iso: "2026-04-15" },
+        { q: "Q2", covers: "Apr – May", due: "Jun 15, 2026", iso: "2026-06-15" },
+        { q: "Q3", covers: "Jun – Aug", due: "Sep 15, 2026", iso: "2026-09-15" },
+        { q: "Q4", covers: "Sep – Dec", due: "Jan 15, 2027", iso: "2027-01-15" }
+      ]
+    },
+    2027: {
+      brackets: {
+        single: [[12800,.10],[52025,.12],[109125,.22],[208325,.24],[264550,.32],[661375,.35],[Infinity,.37]],
+        mfj:    [[25600,.10],[104050,.12],[218250,.22],[416650,.24],[529100,.32],[793650,.35],[Infinity,.37]],
+        hoh:    [[18250,.10],[69650,.12],[109100,.22],[208300,.24],[264550,.32],[661350,.35],[Infinity,.37]],
+        mfs:    [[12800,.10],[52025,.12],[109125,.22],[208325,.24],[264550,.32],[396825,.35],[Infinity,.37]]
+      },
+      std: { single: 16600, mfj: 33200, hoh: 24925, mfs: 16600 },
+      ssBase: 192300,
+      ctc: 2300, actc: 1800, odc: 500,
+      ctcPhase: { single: 200000, hoh: 200000, mfs: 200000, mfj: 400000 },
+      addlMed: { single: 200000, hoh: 200000, mfj: 250000, mfs: 125000 },
+      qbiThreshold: { single: 201750, hoh: 201750, mfj: 403500, mfs: 201775 }, /* 2026 thresholds: 2027 §199A amounts not confirmed here */
+      qbiWidth: { single: 75000, hoh: 75000, mfj: 150000, mfs: 75000 },
+      qbiMin: 400,
+      sepCap: 75000, dcCap: 75000, deferral: 25500,
+      mileage: 0.725, /* 2027 IRS rate not yet announced */
+      quarters: [
+        { q: "Q1", covers: "Jan – Mar", due: "Apr 15, 2027", iso: "2027-04-15" },
+        { q: "Q2", covers: "Apr – May", due: "Jun 15, 2027", iso: "2027-06-15" },
+        { q: "Q3", covers: "Jun – Aug", due: "Sep 15, 2027", iso: "2027-09-15" },
+        { q: "Q4", covers: "Sep – Dec", due: "Jan 18, 2028", iso: "2028-01-18" }
+      ]
+    }
+  };
+
+  var LABEL = { single: "Single", mfj: "Married filing jointly", mfs: "Married filing separately", hoh: "Head of household" };
+  var SHORT = { single: "Single", mfj: "Joint", mfs: "Separate", hoh: "Head of household" };
+  var BR_COLOR = ["#4d5a80", "#5d6f9c", "#6f8fc4", "#7aa2ff", "#a68cff", "#ffb43d", "#ff6b6b"];
+
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { year: 2026, quarterMode: "safe" };
+
+  function num(id) {
+    var v = parseFloat(($(id) || {}).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function int(id) {
+    var v = parseInt(($(id) || {}).value, 10);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function usd(n, cents) {
+    if (!isFinite(n)) n = 0;
+    return (n < 0 ? "-" : "") + "$" + Math.abs(n).toLocaleString("en-US", {
+      minimumFractionDigits: cents ? 2 : 0, maximumFractionDigits: cents ? 2 : 0
+    });
+  }
+  function pct(n) { return (n * 100).toFixed(1) + "%"; }
+
+  /* ---------- federal income tax from a bracket table ---------- */
+  function bracketTax(taxable, table) {
+    var rows = [], lower = 0, tax = 0;
+    for (var i = 0; i < table.length; i++) {
+      var hi = table[i][0], rate = table[i][1];
+      if (taxable > lower) {
+        var amount = Math.min(taxable, hi) - lower;
+        var t = amount * rate;
+        rows.push({ rate: rate, from: lower, to: Math.min(taxable, hi), amount: amount, tax: t });
+        tax += t;
+      }
+      lower = hi;
+      if (taxable <= hi) break;
+    }
+    return { tax: tax, rows: rows };
+  }
+
+  /* ---------- the whole engine, pure: inputs -> result ---------- */
+  function compute(Y) {
+    var t = YEARS[state.year];
+    var f = Y.status;
+    var gross = Y.gross;
+    var expenses = Y.miles * t.mileage + Math.min(Y.sqft, 300) * 5 + Y.equip + Y.otherexp;
+    var net = Math.max(0, gross - expenses);
+
+    var seBase = net * 0.9235;
+    var ssRoom = Math.max(0, t.ssBase - Math.min(Y.wages, t.ssBase));
+    var seTax = net >= 400 ? (0.124 * Math.min(seBase, ssRoom) + 0.029 * seBase) : 0;
+    var halfSE = seTax / 2;
+
+    var sepMax = Math.min(t.sepCap, 0.20 * Math.max(0, net - halfSE));
+    var retire = Math.min(Y.retire, sepMax);
+    var health = Y.health, hsa = Y.hsa;
+
+    var agi = Math.max(0, net + Y.wages - halfSE - health - hsa - retire);
+
+    var std = t.std[f];
+    var deduction = Math.max(std, Y.itemized);
+
+    var preQBI = Math.max(0, agi - deduction);
+    var qbiRaw = Math.max(0, net - halfSE - health - hsa - retire);
+    var qbiDed = Math.min(0.20 * qbiRaw, 0.20 * preQBI);
+    if (qbiRaw >= 1000) qbiDed = Math.max(qbiDed, Math.min(t.qbiMin, preQBI));
+    var qbiLimited = preQBI > t.qbiThreshold[f];
+
+    var taxable = Math.max(0, preQBI - qbiDed);
+    var bt = bracketTax(taxable, t.brackets[f]);
+    var incomeTax = bt.tax;
+
+    /* child tax credit + credit for other dependents, phased out $50 per $1,000 over MAGI */
+    var over = Math.max(0, agi - t.ctcPhase[f]);
+    var cut = Math.ceil(over / 1000) * 50;
+    var ctcBase = Y.kids * t.ctc;
+    var ctcAllowed = Math.max(0, ctcBase - cut);
+    var odcAllowed = Math.max(0, Y.others * t.odc - Math.max(0, cut - ctcBase));
+
+    var usedCTC = Math.min(incomeTax, ctcAllowed);
+    var usedODC = Math.min(incomeTax - usedCTC, odcAllowed);
+    var actcRoom = Math.min(Y.kids * t.actc, 0.15 * Math.max(0, net + Y.wages - 2500));
+    var actc = Math.min(Math.max(0, ctcAllowed - usedCTC), actcRoom);
+
+    var earned = seBase + Y.wages;
+    var addlMed = 0.009 * Math.max(0, earned - t.addlMed[f]);
+
+    var incomeTaxAfterCredits = Math.max(0, incomeTax - usedCTC - usedODC);
+    var totalTax = Math.max(0, incomeTaxAfterCredits + seTax + addlMed - actc);
+    var payments = Y.withheld + Y.paid;
+    var balance = totalTax - payments;
+
+    var stateTax = Y.stateRate > 0 ? Math.max(0, agi) * Y.stateRate / 100 : 0;
+
+    /* safe harbor */
+    var requiredByCurrent = 0.90 * totalTax;
+    var requiredByPrior = Y.priorTax > 0 ? Y.priorTax * (Y.highAGI ? 1.10 : 1.00) : Infinity;
+    var required = Math.min(requiredByCurrent, requiredByPrior);
+    if (!isFinite(required)) required = requiredByCurrent;
+    var remainingDue = Math.max(0, required - payments);
+    var todayISO = new Date().toISOString().slice(0, 10);
+    var remainingQuarters = t.quarters.filter(function (q) { return q.iso >= todayISO; }).length;
+
+    return {
+      t: t, f: f, expenses: expenses, net: net, seBase: seBase, seTax: seTax, halfSE: halfSE,
+      sepMax: sepMax, retire: retire, agi: agi, std: std, deduction: deduction, preQBI: preQBI,
+      qbiRaw: qbiRaw, qbiDed: qbiDed, qbiLimited: qbiLimited, taxable: taxable, bt: bt,
+      incomeTax: incomeTax, ctcAllowed: ctcAllowed, ctcBase: ctcBase, odcAllowed: odcAllowed,
+      usedCTC: usedCTC, usedODC: usedODC, actc: actc, addlMed: addlMed, totalTax: totalTax,
+      payments: payments, balance: balance, stateTax: stateTax,
+      required: required, remainingDue: remainingDue, remainingQuarters: remainingQuarters,
+      marginal: bt.rows.length ? bt.rows[bt.rows.length - 1].rate : 0.10
+    };
+  }
+
+  function readInputs() {
+    return {
+      status: $("status").value,
+      gross: num("gross"), miles: num("miles"), sqft: num("sqft"),
+      equip: num("equip"), otherexp: num("otherexp"),
+      wages: num("wages"), health: num("health"), hsa: num("hsa"), retire: num("retire"),
+      kids: int("kids"), others: int("others"), itemized: num("itemized"),
+      stateRate: num("staterate"), withheld: num("withheld"), paid: num("paid"),
+      priorTax: num("priortax"), highAGI: $("highagi").checked
+    };
+  }
+
+  /* ---------- rendering ---------- */
+  function render() {
+    var Y = readInputs();
+    var R = compute(Y);
+    var t = R.t;
+
+    $("milehint").textContent = "At " + (t.mileage * 100).toFixed(1) + "¢ per mile" + (state.year === 2027 ? " (2026 rate; 2027 not announced)" : "");
+    $("ctc-hint").textContent = usd(t.ctc) + " each for " + state.year;
+    $("retire-hint").textContent = "Deductible maximum for you: " + usd(R.sepMax);
+    $("stamp").textContent = "Tax year " + state.year + " · " + SHORT[R.f];
+
+    /* headline */
+    var owes = R.balance > 0;
+    var big = $("big-amount");
+    big.textContent = usd(Math.abs(R.balance));
+    big.className = "big-amount " + (owes ? "owe" : "refund");
+    $("big-label").textContent = owes ? "Federal tax still due" : (R.balance < 0 ? "Estimated refund" : "Fully covered");
+    var verdict = $("verdict");
+    verdict.textContent = R.balance > 0 ? "Balance due — set it aside" : (R.balance < 0 ? "Refund due" : "Fully covered");
+    verdict.className = "verdict " + (owes ? "owe" : "refund");
+
+    $("kpi-total").textContent = usd(R.totalTax);
+    var incomeBase = R.net + Y.wages;
+    $("kpi-eff").textContent = incomeBase > 0 ? pct(R.totalTax / incomeBase) + " of income" : "—";
+    $("kpi-keep").textContent = usd((incomeBase - R.totalTax) / 12);
+
+    /* chain */
+    var rows = [
+      ["Gross 1099 income", R.net + R.expenses, ""],
+      ["Business expenses", -R.expenses, "mileage, home office, equipment, other", true],
+      ["Net profit", R.net, "Schedule C line 31", null, "total-inline"],
+      ["Self-employment tax", R.seTax, "15.3% × 92.35% of profit", true],
+      ["Half SE tax deduction", -R.halfSE, "adjustment to income", true],
+      ["W-2 wages", Y.wages, Y.wages ? "" : "none", true],
+      ["Health insurance / HSA", -(Y.health + Y.hsa), "", true],
+      ["Retirement contribution", -R.retire, R.retire < Y.retire ? "capped at your allowed maximum" : "", true],
+      ["Adjusted gross income", R.agi, "", null, "total-inline"],
+      [(Y.itemized > R.std ? "Itemized deductions" : "Standard deduction"), -R.deduction, Y.itemized > R.std ? "itemized, larger than standard" : "2026/2027 standard amount", true],
+      ["QBI deduction (20%)", -R.qbiDed, R.qbiLimited ? "may be limited above the threshold — check Form 8995-A" : "Section 199A", true],
+      ["Taxable income", R.taxable, "", null, "total-inline"]
+    ];
+    var html = "";
+    rows.forEach(function (r) {
+      var v = r[1];
+      var cls = r[3] ? "neg" : "";
+      var tr = r[4] === "total-inline" ? ' class="total"' : "";
+      html += "<tr" + tr + '><td class="lbl">' + r[0] + (r[2] ? '<span class="sub">' + r[2] + "</span>" : "") +
+        '</td><td class="amt ' + cls + '">' + (v < 0 ? "−" + usd(Math.abs(v)) : usd(v)) + "</td></tr>";
+    });
+    $("chain").innerHTML = html;
+
+    /* brackets */
+    $("bracket-sub").textContent = state.year + " federal rates · " + LABEL[R.f];
+    var bar = "", legend = "", brows = "";
+    R.bt.rows.forEach(function (row, i) {
+      var w = R.taxable > 0 ? (row.amount / R.taxable) * 100 : 0;
+      var col = BR_COLOR[i % BR_COLOR.length];
+      bar += '<span style="width:' + w.toFixed(3) + "%;background:" + col + '"></span>';
+      legend += '<span><i style="background:' + col + '"></i>' + Math.round(row.rate * 100) + "%</span>";
+      brows += '<tr><td class="lbl">' + Math.round(row.rate * 100) + "%" +
+        '<span class="sub">' + usd(row.from) + " – " + (row.to === Infinity ? "above" : usd(row.to)) + " · taxed on " + usd(row.amount) + "</span></td>" +
+        '<td class="amt">' + usd(row.tax) + "</td></tr>";
+    });
+    if (!R.bt.rows.length) {
+      brows = '<tr><td class="lbl">No taxable income<span class="sub">Deductions cover everything</span></td><td class="amt">$0</td></tr>';
+    }
+    $("bracketbar").innerHTML = bar || '<span style="width:100%;background:rgba(243,236,224,.1)"></span>';
+    $("bracketlegend").innerHTML = legend;
+    $("brackets").innerHTML = brows;
+
+    /* total tax */
+    var trows = "";
+    function line(lbl, val, sub, neg) {
+      trows += '<tr><td class="lbl">' + lbl + (sub ? '<span class="sub">' + sub + "</span>" : "") + "</td>" +
+        '<td class="amt ' + (neg ? "neg" : "") + '">' + (neg ? "−" + usd(Math.abs(val)) : usd(val)) + "</td></tr>";
+    }
+    line("Self-employment tax", R.seTax, "Social Security + Medicare");
+    line("Federal income tax", R.incomeTax, R.marginal <= 0.12 ? "12% bracket or lower" : Math.round(R.marginal * 100) + "% marginal bracket", false);
+    if (R.addlMed > 0) line("Additional Medicare tax", R.addlMed, "0.9% over the threshold");
+    if (R.usedCTC > 0) line("Child tax credit", R.usedCTC, Y.kids + " qualifying child" + (Y.kids === 1 ? "" : "ren"), true);
+    if (R.usedODC > 0) line("Credit for other dependents", R.usedODC, Y.others + " dependent" + (Y.others === 1 ? "" : "s"), true);
+    trows += '<tr class="total"><td class="lbl">Total federal tax</td><td class="amt">' + usd(R.totalTax) + "</td></tr>";
+    if (R.actc > 0) {
+      trows += '<tr><td class="lbl">Refundable child credit<span class="sub">paid out even if tax is zero</span></td><td class="amt neg">+' + usd(R.actc) + "</td></tr>";
+    }
+    if (R.stateTax > 0) {
+      trows += '<tr><td class="lbl">State income tax<span class="sub">estimated at ' + Y.stateRate + '% of AGI</span></td><td class="amt">' + usd(R.stateTax) + '</td></tr>';
+      trows += '<tr><td class="lbl">All-in (federal + state)</td><td class="amt">' + usd(R.totalTax + R.stateTax) + "</td></tr>";
+    }
+    trows += '<tr><td class="lbl">Payments &amp; withholding</td><td class="amt neg">−' + usd(R.payments) + "</td></tr>";
+    trows += '<tr class="total"><td class="lbl">' + (R.balance >= 0 ? "Still due" : "Refund") + '</td><td class="amt">' + usd(Math.abs(R.balance)) + "</td></tr>";
+    $("total-lines").innerHTML = trows;
+
+    /* quarters */
+    var qhtml = "";
+    var perQuarter = state.quarterMode === "safe"
+      ? (R.remainingQuarters > 0 ? R.remainingDue / R.remainingQuarters : 0)
+      : R.totalTax / 4;
+    var paidPerQuarter = R.payments / 4;
+    if (state.quarterMode !== "safe") perQuarter = Math.max(0, perQuarter - paidPerQuarter);
+    R.t.quarters.forEach(function (q) {
+      var past = q.iso < new Date().toISOString().slice(0, 10);
+      var isNext = !past && q.iso === nextDue(R.t);
+      qhtml += '<div class="quarter-row ' + (past ? "past" : "") + (isNext ? " now" : "") + '">' +
+        '<span class="q">' + q.q + "</span>" +
+        '<span class="d">' + q.due + '<span style="color:var(--muted);font-size:.7rem"> · ' + q.covers + "</span></span>" +
+        '<span class="a">' + (past ? "past" : usd(perQuarter)) + "</span></div>";
+    });
+    $("quarters").innerHTML = qhtml;
+    $("safe-sub").textContent = state.quarterMode === "safe"
+      ? "Safe harbor: smaller of 90% of this year or 100%/110% of last year → " + usd(R.required) + " total"
+      : "Straight split of this year's total tax → " + usd(R.totalTax) + " total";
+    $("quarter-mode").textContent = state.quarterMode === "safe" ? "Split this year instead" : "Use safe harbor";
+    $("quarter-tip").innerHTML = R.totalTax < 1000
+      ? "<b>Under $1,000 of tax:</b> no estimated payments are required — you can settle up at filing. Keeping the habit anyway makes the spring filing painless."
+      : (R.remainingDue <= 0
+        ? "<b>Already covered.</b> Your withholding and payments meet the safe harbor for this year, so no further estimate is strictly required. Anything extra just moves next April's refund forward."
+        : (R.remainingQuarters > 0
+          ? "<b>" + usd(perQuarter) + "</b> per remaining quarter across " + R.remainingQuarters + " payment" + (R.remainingQuarters === 1 ? "" : "s") + " clears " + (state.quarterMode === "safe" ? "the safe harbor" : "this year's bill") + ". Payments are credited when received, so sending early is free insurance."
+          : "<b>No quarterly deadlines left this year</b> — the balance is due with your return by April 15. Paying online with IRS Direct Pay avoids third-party fees."));
+
+    /* levers */
+    var saveExpense = R.totalTax - compute(Object.assign({}, Y, { otherexp: Y.otherexp + 1000 })).totalTax;
+    var costIncome = compute(Object.assign({}, Y, { gross: Y.gross + 1000 })).totalTax - R.totalTax;
+    var saveRetire = Math.min(5000, Math.max(0, R.sepMax - R.retire));
+    var saveRetireAmt = saveRetire > 0 ? R.totalTax - compute(Object.assign({}, Y, { retire: R.retire + saveRetire })).totalTax : 0;
+    var soloMax = Math.min(t.dcCap, t.deferral + 0.20 * Math.max(0, R.net - R.halfSE), Math.max(0, R.net - R.halfSE));
+
+    var lrows = "";
+    lrows += '<tr><td class="lbl">Each $1,000 more expense<span class="sub">software, mileage, contractors — subject to SE tax too</span></td><td class="amt neg">saves ' + usd(saveExpense) + "</td></tr>";
+    lrows += '<tr><td class="lbl">Each $1,000 more income<span class="sub">what the next invoice really nets after tax</span></td><td class="amt">costs ' + usd(costIncome) + "</td></tr>";
+    lrows += '<tr><td class="lbl">SEP-IRA room left<span class="sub">up to ' + usd(R.sepMax) + " of your profit (cap " + usd(t.sepCap) + ")</span></td><td class=\"amt\">" + usd(Math.max(0, R.sepMax - R.retire)) + "</td></tr>";
+    if (saveRetire > 0) {
+      lrows += '<tr><td class="lbl">Filling ' + usd(saveRetire) + " of it" + '<span class="sub">retirement contributions cut income tax, not SE tax</span></td><td class="amt neg">saves ' + usd(saveRetireAmt) + "</td></tr>";
+    }
+    lrows += '<tr><td class="lbl">Solo 401(k) total capacity<span class="sub">deferral ' + usd(t.deferral) + " + 20% of net, capped at " + usd(t.dcCap) + "</span></td><td class=\"amt\">" + usd(soloMax) + "</td></tr>";
+    $("levers").innerHTML = lrows;
+    $("lever-tip").innerHTML = "<b>Marginal bracket:</b> " + Math.round(R.marginal * 100) + "% income tax, plus self-employment tax on 92.35% of the next dollar of profit until the wage base. Deductions that are business expenses dodge both; retirement and HSA contributions dodge only income tax.";
+
+    window.__lastSummary = buildSummary(R, Y);
+  }
+
+  function nextDue(t) {
+    var today = new Date().toISOString().slice(0, 10);
+    for (var i = 0; i < t.quarters.length; i++) if (t.quarters[i].iso >= today) return t.quarters[i].iso;
+    return "";
+  }
+
+  function buildSummary(R, Y) {
+    var L = [];
+    L.push("1099 tax estimate — tax year " + state.year + " · " + LABEL[R.f]);
+    L.push("Gross income: " + usd(R.net + R.expenses) + " · expenses " + usd(R.expenses) + " · net profit " + usd(R.net));
+    L.push("Self-employment tax: " + usd(R.seTax) + " (half deductible: " + usd(R.halfSE) + ")");
+    L.push("AGI: " + usd(R.agi) + " · taxable income: " + usd(R.taxable) + " (QBI deduction " + usd(R.qbiDed) + ")");
+    L.push("Federal income tax: " + usd(R.incomeTax) + " · total federal tax: " + usd(R.totalTax));
+    L.push("Payments: " + usd(R.payments) + " · " + (R.balance >= 0 ? "still due " : "refund ") + usd(Math.abs(R.balance)));
+    L.push("Effective federal rate on income: " + (R.net + Y.wages > 0 ? pct(R.totalTax / (R.net + Y.wages)) : "—"));
+    L.push("Estimated in your browser at https://dealbaek89.github.io/1099-tax-calculator/ — an estimate, not tax advice.");
+    return L.join("\n");
+  }
+
+  /* ---------- events ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".tab[data-year]"), function (btn) {
+    btn.addEventListener("click", function () {
+      state.year = parseInt(btn.getAttribute("data-year"), 10);
+      Array.prototype.forEach.call(document.querySelectorAll(".tab[data-year]"), function (b) {
+        var on = b === btn;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      render();
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll("#tax-form input, #tax-form select"), function (el) {
+    el.addEventListener("input", render);
+    el.addEventListener("change", render);
+  });
+
+  $("quarter-mode").addEventListener("click", function () {
+    state.quarterMode = state.quarterMode === "safe" ? "total" : "safe";
+    render();
+  });
+
+  var EXAMPLES = {
+    starter: { gross: 85000, miles: 1800, sqft: 120, equip: 3000, otherexp: 2500, wages: 0, health: 0, hsa: 0, retire: 0, kids: 0, others: 0, itemized: 0, staterate: 0, withheld: 0, paid: 0, priortax: 0, status: "single", highagi: false },
+    sidegig: { gross: 25000, miles: 600, sqft: 0, equip: 800, otherexp: 600, wages: 60000, health: 0, hsa: 0, retire: 0, kids: 0, others: 0, itemized: 0, staterate: 5, withheld: 6500, paid: 0, priortax: 5200, status: "single", highagi: false },
+    creator: { gross: 180000, miles: 4000, sqft: 200, equip: 6000, otherexp: 18000, wages: 0, health: 8400, hsa: 4400, retire: 20000, kids: 2, others: 0, itemized: 18000, staterate: 6, withheld: 0, paid: 12000, priortax: 24000, status: "mfj", highagi: true }
+  };
+
+  Array.prototype.forEach.call(document.querySelectorAll(".ex"), function (btn) {
+    btn.addEventListener("click", function () {
+      var ex = EXAMPLES[btn.getAttribute("data-ex")];
+      Object.keys(ex).forEach(function (k) {
+        var el = $(k);
+        if (!el) return;
+        if (k === "status") el.value = ex[k];
+        else if (k === "highagi") el.checked = ex[k];
+        else el.value = ex[k];
+      });
+      render();
+    });
+  });
+
+  $("reset").addEventListener("click", function () {
+    state.year = 2026; state.quarterMode = "safe";
+    $("tax-form").reset();
+    Array.prototype.forEach.call(document.querySelectorAll(".tab[data-year]"), function (b) {
+      var on = b.getAttribute("data-year") === "2026";
+      b.classList.toggle("active", on); b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    $("gross").value = 85000; $("miles").value = 1800; $("sqft").value = 120;
+    $("equip").value = 3000; $("otherexp").value = 2500;
+    render();
+  });
+
+  var toastTimer;
+  function toast(msg) {
+    var t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("show"); }, 2400);
+  }
+
+  $("copy").addEventListener("click", function () {
+    var text = window.__lastSummary || "";
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast("Summary copied"); },
+        function () { toast("Copy blocked by the browser"); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast("Summary copied"); } catch (e) { toast("Copy blocked by the browser"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  render();
+
+  /* AdSense: one push per ad unit */
+  try {
+    Array.prototype.forEach.call(document.querySelectorAll(".adsbygoogle"), function () {
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    });
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
