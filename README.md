@@ -21,6 +21,8 @@ Small tools for big curiosity — free, client-side calculators and readers. No 
   2027 Fire Goat / 2026 Fire Horse fortune scores by Korean zodiac sign with the exact 입춘 cutoff and 삼합·육합·상충 compatibility.
 - **Compound Interest & FIRE Calculator** — https://dealbaek89.github.io/compound-interest-fire-calculator/
   4% rule FIRE number (25× spending), time to financial independence, Coast FIRE age and a compound growth chart.
+- **YouTube RPM & AdSense Revenue Calculator** — https://dealbaek89.github.io/youtube-rpm-calculator/
+  YouTube RPM estimate for 2026–2027: long-form vs Shorts, niche, Tier-1 audience share, 8-minute mid-roll line and a views-to-income-goal reverse calculator.
 
 ## In the workshop
 
@@ -39,6 +41,7 @@ I Ching Coin
 | `/kpop-destiny-oracle/` | K-POP destiny oracle (`index.html`, `app.js`, `style.css`, `favicon.svg`, `og.png`) |
 | `/korean-zodiac-fortune/` | Korean zodiac (tti) fortune calculator (single-file HTML + inline JS) |
 | `/compound-interest-fire-calculator/` | Compound interest & FIRE calculator (`index.html`, `app.js`, `style.css`, `favicon.svg`, `og.png`) |
+| `/youtube-rpm-calculator/` | YouTube RPM & AdSense revenue calculator (single-file HTML + inline JS/CSS) |
 | `/assets/` | Favicon and social preview images (`og-hub.png`, `og-saju.png`, `og-tax.png`, `og-prophecy.png`, `og-1099.png`, `og-name.png`) |
 | `/ads.txt` | AdSense authorisation (`pub-6324500821646919`) |
 | `/robots.txt`, `/sitemap.xml` | Crawler files |
