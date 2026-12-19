@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compound Interest &amp; FIRE Calculator – Your 4% Rule Retirement Number</title>
+<meta name="description" content="Free FIRE calculator: your 4% rule FIRE number (25× spending), the age you reach financial independence, Coast FIRE age and a growth chart.">
+<link rel="canonical" href="https://dealbaek89.github.io/compound-interest-fire-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Compound Interest &amp; FIRE Calculator">
+<meta name="theme-color" content="#0b2634">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Compound Interest &amp; FIRE Calculator">
+<meta property="og:title" content="Compound Interest &amp; FIRE Calculator – Your 4% Rule Retirement Number">
+<meta property="og:description" content="Type in your savings, monthly contribution and spending: see your FIRE number (25× rule), the age your portfolio gets there, the income it can safely pay and your Coast FIRE age. Free, instant, nothing stored.">
+<meta property="og:url" content="https://dealbaek89.github.io/compound-interest-fire-calculator/">
+<meta property="og:image" content="https://dealbaek89.github.io/compound-interest-fire-calculator/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Compound Interest &amp; FIRE Calculator – Your 4% Rule Retirement Number">
+<meta name="twitter:description" content="Your FIRE number, years to financial independence, safe monthly income and Coast FIRE age — all from four numbers you already know.">
+<meta name="twitter:image" content="https://dealbaek89.github.io/compound-interest-fire-calculator/og.png">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6324500821646919" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Compound Interest & FIRE Calculator",
+      "url": "https://dealbaek89.github.io/compound-interest-fire-calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "description": "A free FIRE and compound interest calculator: the 25× rule (4% withdrawal rate), the age a portfolio reaches financial independence, the safe income it can pay, the Coast FIRE number, the extra monthly contribution needed to close a gap, and a year-by-year growth chart. Runs entirely in the browser with no data stored.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "FIRE number from annual spending, other income and withdrawal rate (25× rule)",
+        "Monthly compound growth projection with inflation-adjusted targets",
+        "Financial independence age and years from today",
+        "Safe withdrawal income in nominal and today's dollars",
+        "Coast FIRE number and Coast FI age",
+        "Extra monthly contribution needed to hit the target on time",
+        "Withdrawal-rate table from 3% to 6%",
+        "Five-year milestone table and projection chart",
+        "Shareable link that rebuilds the same scenario"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is my FIRE number calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Annual retirement spending minus other income (Social Security, pension, rent) is divided by your withdrawal rate. At 4% that is 25 times the gap. If you spend $48,000 a year and receive nothing else, the portfolio you need is $1,200,000 in today's dollars. The target also rises with inflation each year until your retirement age."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the 4% rule still safe in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 4% rule is a rule of thumb drawn from US market history over 30-year retirements, not a guarantee. Many planners now suggest 3.3% to 3.8% for very long or early retirements, especially when stock valuations are high. Stress-test your plan at a lower rate: if the numbers still work, 4% becomes your margin of safety rather than your hope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Coast FIRE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Coast FIRE is the moment your existing investments can grow into your FIRE number by your retirement age without another contribution. You still pay your bills, but you no longer need to save for retirement. The calculator shows the Coast FIRE number for today and the age you reach it at your current saving rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What return and inflation should I enter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A broad US or global stock index has returned roughly 7% to 10% a year before inflation over long periods, and bonds considerably less; a blended portfolio often lands near 6% to 8% nominal. Use about 2% to 2.5% for inflation. If you are unsure, run the plan at 5% and at 7% and see whether it still works at the lower one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Social Security count toward my FIRE number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter the annual amount you expect, in today's dollars, in the other income field. The calculator reduces the spending your portfolio must cover, so the FIRE number drops by about 25 times that income at a 4% withdrawal rate: a $20,000 a year benefit lowers the target by roughly $500,000. Leave it at zero to see the most conservative case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't my balance match my brokerage or 401(k) projection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This is an assumption-driven projection, not a forecast. It assumes the same return every month, contributions fixed in nominal dollars, inflation raising your target smoothly, and no fees or taxes. Real markets zigzag, your contributions probably rise with your income, and fees take a slice. Treat the result as a planning range rather than a promise."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calculator">Skip to the calculator</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="topnav" aria-label="Main">
+      <a class="mark" href="#top">
+        <span class="mark-badge" aria-hidden="true">FIRE</span>
+        <span class="mark-text">Compound&nbsp;Calc <em>4% rule</em></span>
+      </a>
+      <div class="topnav-links">
+        <a href="#calculator">Calculator</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
+
+    <div class="hero-copy" id="top">
+      <p class="eyebrow">Financial independence · compound interest · safe withdrawal rate</p>
+      <h1>Compound Interest &amp; FIRE Calculator</h1>
+      <p class="lede">
+        Type in what you have saved, what you add each month and what you want to spend.
+        See your FIRE number, the age your portfolio gets there, the income it can safely pay
+        and how far compounding can carry you.
+      </p>
+      <ul class="chips">
+        <li>25× rule &amp; 4% withdrawals</li>
+        <li>Coast FIRE age</li>
+        <li>Updates as you type · nothing stored</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="wrap page" id="calculator">
+
+  <div class="app-grid">
+
+    <!-- ───────────── FORM ───────────── -->
+    <section class="card form-card" aria-labelledby="form-title">
+      <div class="card-head">
+        <h2 id="form-title">Your numbers</h2>
+        <p class="card-sub">Everything recalculates as you type.</p>
+      </div>
+
+      <p class="form-errors" id="form-errors" role="alert" hidden></p>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="age">Current age</label>
+          <input id="age" type="text" inputmode="numeric" autocomplete="off" value="28">
+        </div>
+        <div class="field">
+          <label for="ret-age">Target retirement age</label>
+          <input id="ret-age" type="text" inputmode="numeric" autocomplete="off" value="60">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="savings">Invested today</label>
+        <p class="hint" id="savings-hint">401(k), IRA, brokerage and cash set aside for retirement.</p>
+        <div class="money">
+          <span class="cur" aria-hidden="true">$</span>
+          <input id="savings" type="text" inputmode="decimal" autocomplete="off" value="50,000" aria-describedby="savings-hint">
+        </div>
+        <div class="quick" role="group" aria-label="Quick invested amounts">
+          <button type="button" data-target="savings" data-preset="0">$0</button>
+          <button type="button" data-target="savings" data-preset="25000">$25k</button>
+          <button type="button" data-target="savings" data-preset="100000">$100k</button>
+          <button type="button" data-target="savings" data-preset="250000">$250k</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="monthly">Monthly contribution</label>
+        <p class="hint" id="monthly-hint">What you add every month, including any employer match.</p>
+        <div class="money">
+          <span class="cur" aria-hidden="true">$</span>
+          <input id="monthly" type="text" inputmode="decimal" autocomplete="off" value="1,500" aria-describedby="monthly-hint">
+        </div>
+        <div class="quick" role="group" aria-label="Quick monthly amounts">
+          <button type="button" data-target="monthly" data-preset="250">$250</button>
+          <button type="button" data-target="monthly" data-preset="500">$500</button>
+          <button type="button" data-target="monthly" data-preset="1000">$1k</button>
+          <button type="button" data-target="monthly" data-preset="2500">$2.5k</button>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="rate">Expected annual return</label>
+          <div class="num">
+            <input id="rate" type="text" inputmode="decimal" autocomplete="off" value="7" aria-describedby="rate-hint">
+            <span class="unit" aria-hidden="true">%</span>
+          </div>
+          <p class="hint" id="rate-hint">Nominal, before inflation. A global stock index has averaged roughly 7–10%.</p>
+        </div>
+        <div class="field">
+          <label for="inflation">Inflation</label>
+          <div class="num">
+            <input id="inflation" type="text" inputmode="decimal" autocomplete="off" value="2.5">
+            <span class="unit" aria-hidden="true">%</span>
+          </div>
+          <p class="hint">The long-run central bank target is about 2%.</p>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="withdraw">Withdrawal rate</label>
+          <div class="num">
+            <input id="withdraw" type="text" inputmode="decimal" autocomplete="off" value="4" aria-describedby="withdraw-hint">
+            <span class="unit" aria-hidden="true">%</span>
+          </div>
+          <p class="hint" id="withdraw-hint">The 4% rule means 25× your spending.</p>
+        </div>
+        <div class="field">
+          <label for="spending">Retirement spending / yr</label>
+          <div class="money">
+            <span class="cur" aria-hidden="true">$</span>
+            <input id="spending" type="text" inputmode="decimal" autocomplete="off" value="40,000">
+          </div>
+          <p class="hint">In today’s dollars — today’s spending is the easiest place to start.</p>
+        </div>
+      </div>
+      <div class="quick" role="group" aria-label="Quick annual spending">
+        <button type="button" data-target="spending" data-preset="30000">$30k</button>
+        <button type="button" data-target="spending" data-preset="40000">$40k</button>
+        <button type="button" data-target="spending" data-preset="60000">$60k</button>
+        <button type="button" data-target="spending" data-preset="100000">$100k</button>
+      </div>
+
+      <details class="more">
+        <summary>Other income in retirement <span class="opt">optional</span></summary>
+        <div class="more-body">
+          <div class="field">
+            <label for="other">Social Security / pension / rent income / yr</label>
+            <p class="hint">In today’s dollars. Only the part of your spending that your portfolio must cover counts toward the FIRE number.</p>
+            <div class="money">
+              <span class="cur" aria-hidden="true">$</span>
+              <input id="other" type="text" inputmode="decimal" autocomplete="off" value="0">
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-ghost" id="btn-reset">Reset to defaults</button>
+        <button type="button" class="btn btn-ghost" id="btn-copy">Copy link to this scenario</button>
+      </div>
+      <p class="micro" id="copy-status" aria-live="polite"></p>
+      <p class="form-foot">Runs entirely in your browser. No account, no server, and your numbers are never stored.</p>
+    </section>
+
+    <!-- ───────────── RESULTS ───────────── -->
+    <section class="card result-card" aria-labelledby="result-title" id="results">
+      <div class="card-head">
+        <h2 id="result-title">Your FIRE number</h2>
+        <p class="card-sub" id="result-sub">—</p>
+      </div>
+
+      <div class="total" aria-live="polite">
+        <span class="total-label">Portfolio you need, in today’s dollars</span>
+        <span class="total-value" id="fire-number">—</span>
+        <span class="total-meta" id="fire-sub">—</span>
+      </div>
+
+      <div class="prog">
+        <div class="bar" role="img" aria-label="Progress toward your FIRE number">
+          <span class="seg seg-prog" id="prog-fill" style="width:0"></span>
+        </div>
+        <p class="micro" id="progress-pct">—</p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat">
+          <p class="stat-label">Financial independence</p>
+          <p class="stat-value" id="stat-fi-age">—</p>
+          <p class="stat-sub" id="stat-fi-sub">—</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label">Portfolio at retirement</p>
+          <p class="stat-value" id="stat-ret-balance">—</p>
+          <p class="stat-sub" id="stat-ret-sub">—</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label">Safe income it pays</p>
+          <p class="stat-value" id="stat-monthly">—</p>
+          <p class="stat-sub" id="stat-monthly-sub">—</p>
+        </div>
+      </div>
+
+      <figure class="chart-box">
+        <figcaption class="chart-title">Portfolio projection</figcaption>
+        <canvas id="chart" role="img" aria-label="Line chart of projected portfolio value by age compared with the FIRE target"></canvas>
+        <p class="micro" id="chart-caption">—</p>
+      </figure>
+
+      <div class="funded">
+        <div class="bar-row">
+          <span class="bar-label">Funded at retirement</span>
+          <span class="bar-val" id="funded-pct">—</span>
+        </div>
+        <div class="bar"><span class="seg seg-prog" id="funded-fill" style="width:0"></span></div>
+      </div>
+
+      <div class="funded">
+        <div class="bar-row">
+          <span class="bar-label">Where the money comes from</span>
+          <span class="bar-val" id="growth-pct">—</span>
+        </div>
+        <div class="bar">
+          <span class="seg seg-contrib" id="contrib-fill" style="width:0"></span>
+          <span class="seg seg-growth" id="growth-fill" style="width:100%"></span>
+        </div>
+        <ul class="legend">
+          <li><i class="dot dot-contrib"></i>Contributions <b id="lg-contrib">—</b></li>
+          <li><i class="dot dot-growth"></i>Investment growth <b id="lg-growth">—</b></li>
+        </ul>
+      </div>
+
+      <dl class="rows">
+        <div><dt>Projected portfolio at retirement <span>(today’s $)</span></dt><dd id="r-real">—</dd></div>
+        <div><dt>Projected portfolio at retirement <span>(nominal)</span></dt><dd id="r-nominal">—</dd></div>
+        <div><dt>FIRE target at retirement <span>(nominal)</span></dt><dd id="r-target">—</dd></div>
+        <div><dt>Funded</dt><dd id="r-funded">—</dd></div>
+        <div><dt id="gap-label">Shortfall to target</dt><dd id="r-gap">—</dd></div>
+        <div id="row-extra" hidden><dt id="extra-label">Extra monthly contribution needed</dt><dd id="r-extra">—</dd></div>
+        <div><dt>Total contributed</dt><dd id="r-contrib">—</dd></div>
+        <div class="row-strong"><dt>Investment growth</dt><dd id="r-growth">—</dd></div>
+      </dl>
+      <p class="micro" id="extra-note"></p>
+
+      <div class="callout">
+        <p class="callout-title">Coast FIRE number today: <strong id="coast-number">—</strong></p>
+        <p class="callout-text" id="coast-status">—</p>
+        <p class="callout-text" id="coast-detail">—</p>
+      </div>
+
+      <h3 class="sub-head">The withdrawal-rate menu</h3>
+      <p class="micro">Same spending, different safety margins. Multiplier = 100 ÷ rate.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Rate</th>
+              <th scope="col">Multiplier</th>
+              <th scope="col">FIRE number (today’s $)</th>
+              <th scope="col">Income at retirement (today’s $/yr)</th>
+            </tr>
+          </thead>
+          <tbody id="rule-body"></tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-head">Milestones on the way</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Age</th>
+              <th scope="col">Portfolio (nominal)</th>
+              <th scope="col">Today’s $</th>
+              <th scope="col">Contributed</th>
+              <th scope="col">Growth</th>
+              <th scope="col">% of target</th>
+            </tr>
+          </thead>
+          <tbody id="mile-body"></tbody>
+        </table>
+      </div>
+
+      <!-- Affiliate -->
+      <aside class="promo" aria-label="Recommended resource">
+        <p class="promo-eyebrow">While you are here</p>
+        <h3>Your money follows your habits before it follows your spreadsheet</h3>
+        <p class="promo-text">
+          The math only works if you stick with it for twenty years. The Subconscious Millionaire System
+          is a guided audio program on the money mindset, fear and quiet habits that keep people from
+          reaching the number they calculated.
+        </p>
+        <a class="promo-btn" href="http://www.betterdailyguide.site/ds24/the-subconscious-millionaire-system#aff=dealbaek894f49"
+           target="_blank" rel="noopener noreferrer">See the program<span aria-hidden="true"> →</span></a>
+        <p class="promo-note">Affiliate disclosure: if you sign up through this link we may earn a commission, at no extra cost to you.</p>
+      </aside>
+    </section>
+  </div>
+
+  <!-- ───────────── HOW IT WORKS ───────────── -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">How compound interest builds your FIRE number</h2>
+    <p class="section-lede">
+      FIRE stands for Financial Independence, Retire Early. The idea is simple: once your investments can pay
+      for your life without a paycheck, work becomes a choice. The calculator answers three questions — how big
+      the pile needs to be, how fast yours gets there, and what it can safely pay you.
+    </p>
+    <div class="cards3">
+      <article class="mini">
+        <span class="step">1</span>
+        <h3>Set the target: spending ÷ withdrawal rate</h3>
+        <p>
+          Your FIRE number is the portfolio that covers your spending. At the classic <strong>4% withdrawal
+          rate</strong> that is 25 times your yearly spending: $48,000 a year needs about $1.2 million. Add
+          Social Security or a pension and only the gap your portfolio must cover counts toward the target.
+        </p>
+      </article>
+      <article class="mini">
+        <span class="step">2</span>
+        <h3>Let the math compound</h3>
+        <p>
+          Each month your balance earns a return, and the next month’s return is earned on the old return too.
+          At 7% a year money roughly doubles every decade. The later years do the heaviest lifting — the growth
+          line on the chart pulls away from the contribution line a little more every year.
+        </p>
+      </article>
+      <article class="mini">
+        <span class="step">3</span>
+        <h3>Close the gap if there is one</h3>
+        <p>
+          If the projection lands under your target at your retirement age, the calculator solves the compounding
+          equation backwards for the monthly amount that closes the gap. Raising your contribution by $200 a
+          month early in your career can be worth more than $1,000 a month in your fifties.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ───────────── THE RULES ───────────── -->
+  <section class="section" id="rules" aria-labelledby="rules-title">
+    <h2 id="rules-title">The 4% rule, the 25× rule and Coast FIRE</h2>
+    <div class="prose">
+      <p>
+        The 4% rule comes from a 1994 study by financial planner William Bengen, who tested how much a US
+        retiree could withdraw from a stock-and-bond portfolio without running out of money inside 30 years.
+        The answer was a little over 4% a year, adjusted for inflation. The 1998 Trinity study reached a
+        similar conclusion: a portfolio of 50–75% stocks and the rest bonds survived a 4% starting withdrawal
+        in most historical periods.
+      </p>
+      <p>
+        Turned around, that rule of thumb becomes the <strong>25× rule</strong>: multiply your annual spending
+        by 25 (100 divided by 4) to get the portfolio you need. A 3% rate is more cautious and needs 33.3 times
+        spending, while 5% needs just 20 times but leaves much less room for a bad market to hit in the first
+        few years of retirement. Long retirements — 40 or 50 years for an early retiree — are the main reason
+        many planners today suggest 3.3% to 3.8% for a FIRE plan, treating 4% as the optimistic edge rather
+        than the middle.
+      </p>
+      <p>
+        Three risks sit outside the spreadsheet. <strong>Sequence of returns</strong> matters more than the
+        average return: a crash early in retirement hurts more than the same crash later, because withdrawals
+        at low prices sell more shares. <strong>Fees</strong> compound just like returns and always against you:
+        a 1% fund fee on a $1 million portfolio costs $10,000 a year. And <strong>inflation</strong> is in this
+        tool as the line that makes your target rise year after year — which is why the results show both
+        nominal and today’s-dollar values.
+      </p>
+      <p>
+        <strong>Coast FIRE</strong> is the point where you can stop adding money and the portfolio you already
+        have will grow to your FIRE number by your retirement age on its own. The Coast FIRE number is your
+        target discounted back at your real return: at 7% nominal and 2.5% inflation the real return is about
+        4.4% a year, so the amount you need today is roughly a third of the target 25 years out. Once you pass
+        that line, you only have to cover your expenses; compounding does the rest.
+      </p>
+      <p>
+        The results also separate <strong>nominal dollars</strong> (the actual number on a statement in 2050)
+        from <strong>today’s dollars</strong> (what that money would buy right now at the assumed inflation
+        rate). A projected balance of $2.4 million at age 55 sounds enormous until you learn it buys about as
+        much as $1.3 million today. Because the target in this tool rises with inflation every year, the
+        comparison against your FIRE number stays apples to apples.
+      </p>
+      <p>
+        <strong>A worked example.</strong> A 28-year-old with $50,000 invested who adds $1,500 a month and earns
+        7% a year with 2.5% inflation and a 4% withdrawal rate ends up with a FIRE number of $1,000,000 in
+        today’s dollars (25 × $40,000 of spending). By age 60 the same lifestyle costs about $2.2 million nominal,
+        and the projection lands around $1.18 million in today’s dollars — 118% funded. Financial independence
+        arrives at about age 56.8, and the Coast FIRE line is crossed at 47.8, when the portfolio alone would
+        grow to the target by 60 even with no new contributions. Of the $2.6 million on the statement at 60,
+        roughly $626,000 is money contributed and $1.98 million is growth.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="accounts" aria-labelledby="accounts-title">
+    <h2 id="accounts-title">Where to point the monthly contribution</h2>
+    <div class="prose">
+      <p>
+        Most people get their biggest guaranteed return from the first dollars they save, not from picking the
+        perfect fund. The usual order goes like this: contribute enough to a workplace 401(k) to capture the full
+        employer match (an instant 50–100% return), fund an HSA if you have a high-deductible health plan, fill a
+        Roth or traditional IRA up to the annual limit, then go back to the 401(k) up to its contribution cap, and
+        finally use a taxable brokerage account.
+      </p>
+      <p>
+        The calculator does not care which bucket the money sits in — it only cares that the contribution is
+        invested, automatic and left alone through the ugly years. Keep an eye on expense ratios while you are at
+        it: an index fund at 0.03% to 0.10% a year leaves far more of the return compounding for you than an
+        actively managed fund charging 1%.
+      </p>
+    </div>
+  </section>
+
+  <!-- ───────────── READING RESULTS ───────────── -->
+  <section class="section" id="reading" aria-labelledby="reading-title">
+    <h2 id="reading-title">Reading your results</h2>
+    <div class="cards2">
+      <article class="mini">
+        <h3>FIRE age vs. target retirement age</h3>
+        <p>
+          Financial independence age is the first year your portfolio crosses the growing target while you keep
+          contributing at the current pace. If it lands before your target retirement age you will arrive
+          early; the years in between are the buffer that makes the plan resilient. If it never crosses before
+          age 100, the calculator says so instead of showing a fake number.
+        </p>
+      </article>
+      <article class="mini">
+        <h3>Funded % and the extra monthly amount</h3>
+        <p>
+          Funded percentage compares your projected balance at your retirement age with the inflation-adjusted
+          target. Anything at or above 100% is surplus. Below 100%, the “extra monthly” figure solves the
+          compounding equation backwards for the contribution that closes the gap — a concrete number to put in
+          a 401(k) or an automatic brokerage transfer.
+        </p>
+      </article>
+      <article class="mini">
+        <h3>Safe income it pays</h3>
+        <p>
+          The monthly income line multiplies your projected retirement balance by your withdrawal rate and shows
+          it in today’s dollars. Want more security? Drop the withdrawal rate to 3.5% and watch both the FIRE
+          number and the income move in the withdrawal-rate table above.
+        </p>
+      </article>
+      <article class="mini">
+        <h3>Milestones table</h3>
+        <p>
+          The milestone rows show the portfolio at each five-year mark, split into the money you contributed and
+          the growth you earned on it. Watching the growth column overtake the contribution column is the
+          clearest sign that compounding has become the main engine of your plan.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ───────────── ASSUMPTIONS ───────────── -->
+  <section class="section" id="assumptions" aria-labelledby="assess-title">
+    <h2 id="assess-title">What the calculator includes — and leaves out</h2>
+    <div class="two-col">
+      <div>
+        <h3 class="list-head good">Included</h3>
+        <ul class="ticks yes">
+          <li>Monthly compounding at your annual return</li>
+          <li>Monthly contributions, fixed in nominal dollars</li>
+          <li>Inflation growing your spending target every year</li>
+          <li>The 4% rule and any withdrawal rate from 0.5% to 20%</li>
+          <li>Coast FIRE number and the age you can stop contributing</li>
+          <li>Other retirement income (Social Security, pension, rent) in today’s dollars</li>
+          <li>The extra monthly amount needed to hit the target on time</li>
+          <li>A projection chart and five-year milestone table</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="list-head no">Not included</h3>
+        <ul class="ticks no">
+          <li>Fund fees and advisor fees (subtract roughly 0.1–1% from the return)</li>
+          <li>Taxes on withdrawals, dividends and tax-advantaged accounts</li>
+          <li>Raises, bonuses and inflation-indexed contributions</li>
+          <li>Sequence-of-returns risk and actual market crashes</li>
+          <li>Health care, long-term care and one-off big expenses</li>
+          <li>Variable spending or part-time work during retirement</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note">
+      <p>
+        <strong>A useful habit:</strong> run the same numbers three times — at 5%, 7% and 9% returns, and at
+        3.5% and 4% withdrawal rates. The spread tells you how much of the plan depends on the market being
+        kind, and how much depends simply on how much you save.
+      </p>
+    </div>
+  </section>
+
+  <!-- ───────────── FAQ ───────────── -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions about FIRE and compound interest</h2>
+
+    <details class="faq">
+      <summary>How is my FIRE number calculated?</summary>
+      <p>
+        Annual retirement spending minus other income (Social Security, pension, rent) is divided by your
+        withdrawal rate. At 4% that is 25 times the gap. If you spend $48,000 a year and receive nothing else,
+        the portfolio you need is $1,200,000 in today’s dollars. The target also rises with inflation each year
+        until your retirement age.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>Is the 4% rule still safe in 2026?</summary>
+      <p>
+        The 4% rule is a rule of thumb drawn from US market history over 30-year retirements, not a guarantee.
+        Many planners now suggest 3.3% to 3.8% for very long or early retirements, especially when stock
+        valuations are high. Stress-test your plan at a lower rate: if the numbers still work, 4% becomes your
+        margin of safety rather than your hope.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>What is Coast FIRE?</summary>
+      <p>
+        Coast FIRE is the moment your existing investments can grow into your FIRE number by your retirement age
+        without another contribution. You still pay your bills, but you no longer need to save for retirement.
+        The calculator shows the Coast FIRE number for today and the age you reach it at your current saving
+        rate.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>What return and inflation should I enter?</summary>
+      <p>
+        A broad US or global stock index has returned roughly 7% to 10% a year before inflation over long
+        periods, and bonds considerably less; a blended portfolio often lands near 6% to 8% nominal. Use about
+        2% to 2.5% for inflation. If you are unsure, run the plan at 5% and at 7% and see whether it still
+        works at the lower one.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>Does Social Security count toward my FIRE number?</summary>
+      <p>
+        Yes. Enter the annual amount you expect, in today’s dollars, in the other income field. The calculator
+        reduces the spending your portfolio must cover, so the FIRE number drops by about 25 times that income
+        at a 4% withdrawal rate: a $20,000 a year benefit lowers the target by roughly $500,000. Leave it at
+        zero to see the most conservative case.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>Why doesn’t my balance match my brokerage or 401(k) projection?</summary>
+      <p>
+        This is an assumption-driven projection, not a forecast. It assumes the same return every month,
+        contributions fixed in nominal dollars, inflation raising your target smoothly, and no fees or taxes.
+        Real markets zigzag, your contributions probably rise with your income, and fees take a slice. Treat the
+        result as a planning range rather than a promise.
+      </p>
+    </details>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p class="foot-brand">Compound Interest &amp; FIRE Calculator</p>
+    <p class="foot-note">
+      An educational planning calculator for general information only. It is not financial, investment or tax
+      advice. Projections depend entirely on the assumptions you enter and do not predict market returns.
+      Consider consulting a licensed financial professional before acting on the results.
+    </p>
+    <p class="foot-links">
+      <a href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" target="_blank" rel="noopener noreferrer">SEC Investor.gov: compound interest</a>
+      <span aria-hidden="true">·</span>
+      <a href="#calculator">Back to the calculator</a>
+    </p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
