@@ -19,6 +19,8 @@ Small tools for big curiosity — free, client-side calculators and readers. No 
   Korean saju destiny card for K-pop fans: zodiac animal, day master, idol position, stage name, lucky track and 2027 comeback forecast.
 - **Korean Zodiac (Tti) Fortune Calculator** — https://dealbaek89.github.io/korean-zodiac-fortune/
   2027 Fire Goat / 2026 Fire Horse fortune scores by Korean zodiac sign with the exact 입춘 cutoff and 삼합·육합·상충 compatibility.
+- **Compound Interest & FIRE Calculator** — https://dealbaek89.github.io/compound-interest-fire-calculator/
+  4% rule FIRE number (25× spending), time to financial independence, Coast FIRE age and a compound growth chart.
 
 ## In the workshop
 
@@ -36,6 +38,7 @@ I Ching Coin
 | `/daily-prophecy-oracle/` | Daily prophecy generator (single-file HTML + inline JS) |
 | `/kpop-destiny-oracle/` | K-POP destiny oracle (`index.html`, `app.js`, `style.css`, `favicon.svg`, `og.png`) |
 | `/korean-zodiac-fortune/` | Korean zodiac (tti) fortune calculator (single-file HTML + inline JS) |
+| `/compound-interest-fire-calculator/` | Compound interest & FIRE calculator (`index.html`, `app.js`, `style.css`, `favicon.svg`, `og.png`) |
 | `/assets/` | Favicon and social preview images (`og-hub.png`, `og-saju.png`, `og-tax.png`, `og-prophecy.png`, `og-1099.png`, `og-name.png`) |
 | `/ads.txt` | AdSense authorisation (`pub-6324500821646919`) |
 | `/robots.txt`, `/sitemap.xml` | Crawler files |
